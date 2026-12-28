@@ -1,0 +1,49 @@
+name: Refresh Upstream Metrics
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --frozen || uv sync
+      - name: Refresh GitHub metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: uv run python scripts/refresh_metrics.py
+      - name: Validate and re-render generated docs
+        run: |
+          uv run python scripts/validate_catalog.py
+          uv run python scripts/render_docs.py
+      - name: Commit telemetry updates if changed
+        run: |
+          if [ -n "$(git status --porcelain catalog/ CREDITS.md CREDITS.pt-BR.md docs/generated/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add catalog/ CREDITS.md CREDITS.pt-BR.md docs/generated/
+            git commit -m "chore(catalog): weekly upstream metrics refresh"
+            git push
+          else
+            echo "No telemetry changes."
+          fi
+
+  deploy-pages:
+    needs: refresh
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

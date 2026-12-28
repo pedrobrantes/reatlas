@@ -1,0 +1,44 @@
+name: Suggest a Tool / Repository
+description: Propose a reverse-engineering repository, MCP server, skill, or research project for REAtlas.
+title: "[tool] owner/repo"
+labels: ["catalog", "triage"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository (`owner/repo`)
+      placeholder: morluto/rea
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - awesome-lists
+        - agent-frameworks
+        - disasm-mcp
+        - runtime-mobile-mcp
+        - llm-decompilation
+        - skills
+        - analysis-diffing
+        - web-js-wasm
+        - ecosystems-dynamic
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: How does it improve inference accuracy?
+      description: Explain concretely what bottleneck it solves (unpacking, IR lifting, type recovery, verification, runtime observation, etc.).
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Hygiene Checks
+      options:
+        - label: Repository is public, active (or historically significant), and has an explicit upstream URL.
+          required: true
+        - label: Any safety/security cautions are noted (e.g. untrusted scripts, full-auto execution).
+          required: false

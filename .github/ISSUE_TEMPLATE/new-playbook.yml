@@ -1,0 +1,19 @@
+name: Propose a Playbook or Tutorial
+description: Suggest a practical workflow or target routing rule for REAtlas.
+title: "[playbook] short title"
+labels: ["docs", "playbook"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Target Archetype
+      placeholder: native, electron-js, android-apk, firmware-iot, ...
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Steps, Tools & Verification Checks
+      description: Describe the step-by-step workflow and how each claim is deterministically verified.
+    validations:
+      required: true

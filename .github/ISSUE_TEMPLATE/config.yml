@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse REAtlas Explorer & API
+    url: https://pedrobrantes.github.io/reatlas/
+    about: Search indexed tools, targets, playbooks, and API v1 endpoints.
+  - name: Security Vulnerability Reporting
+    url: https://github.com/pedrobrantes/reatlas/blob/main/SECURITY.md
+    about: Please review SECURITY.md before opening public security reports.
