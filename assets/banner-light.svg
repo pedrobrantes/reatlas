@@ -23,5 +23,5 @@
   </g>
 
   <text x="366" y="226" fill="#171717" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" font-weight="300">Reverse-Engineering Atlas, Cloud JSON API &amp; MCP Server for AI Agents</text>
-  <text x="366" y="274" fill="#525252" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14">187 repos  |  12 targets  |  6 playbooks  |  GitHub Pages + Actions  |  MIT / CC-BY-4.0</text>
+  <text x="366" y="274" fill="#525252" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14">187 repos  |  12 targets  |  6 playbooks  |  Static JSON API v1  |  MIT / CC-BY-4.0</text>
 </svg>
