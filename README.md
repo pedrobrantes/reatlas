@@ -12,9 +12,9 @@
   <a href="https://github.com/pedrobrantes/reatlas/actions/workflows/ci.yml"><img src="https://github.com/pedrobrantes/reatlas/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="https://github.com/pedrobrantes/reatlas/actions/workflows/pages.yml"><img src="https://github.com/pedrobrantes/reatlas/actions/workflows/pages.yml/badge.svg" alt="Pages Deploy" /></a>
   <a href="https://github.com/pedrobrantes/reatlas/actions/workflows/refresh.yml"><img src="https://github.com/pedrobrantes/reatlas/actions/workflows/refresh.yml/badge.svg" alt="Metrics Refresh" /></a>
-  <a href="https://pedrobrantes.github.io/reatlas/api/v1/index.json"><img src="https://img.shields.io/badge/API-v1_JSON-0EA5E9" alt="API v1 JSON" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/code-MIT-22C55E" alt="MIT License" /></a>
-  <a href="./LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC--BY--4.0-F59E0B" alt="CC-BY-4.0 License" /></a>
+  <a href="https://pedrobrantes.github.io/reatlas/api/v1/index.json"><img src="https://img.shields.io/badge/API-v1_JSON-0075FF" alt="API v1 JSON" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/code-MIT-04B700" alt="MIT License" /></a>
+  <a href="./LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC--BY--4.0-FFB800" alt="CC-BY-4.0 License" /></a>
 </p>
 
 <p align="center">
