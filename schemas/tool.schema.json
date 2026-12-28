@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedrobrantes.github.io/reatlas/schemas/tool.schema.json",
+  "title": "REAtlas Tool Catalog File",
+  "description": "Auditable YAML catalog file indexing reverse-engineering repositories, MCP servers, research models, skills, and libraries.",
+  "type": "object",
+  "required": ["schema_version", "category", "tools"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "category": {
+      "type": "string",
+      "enum": [
+        "awesome-lists",
+        "agent-frameworks",
+        "disasm-mcp",
+        "runtime-mobile-mcp",
+        "llm-decompilation",
+        "skills",
+        "analysis-diffing",
+        "web-js-wasm",
+        "ecosystems-dynamic"
+      ]
+    },
+    "tools": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/tool" }
+    }
+  },
+  "$defs": {
+    "tool": {
+      "type": "object",
+      "required": [
+        "id",
+        "full_name",
+        "owner",
+        "repo",
+        "url",
+        "category",
+        "tier",
+        "status",
+        "mcp_support",
+        "stages",
+        "targets",
+        "tags",
+        "language",
+        "license",
+        "stars",
+        "forks",
+        "size_kb",
+        "pushed_at",
+        "default_branch",
+        "archived",
+        "last_verified",
+        "description",
+        "inference_impact",
+        "caution"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+        "full_name": { "type": "string", "pattern": "^[^/\\s]+/[^/\\s]+$" },
+        "owner": { "type": "string", "minLength": 1 },
+        "repo": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https://github\\.com/[^/\\s]+/[^/\\s]+$" },
+        "category": {
+          "type": "string",
+          "enum": [
+            "awesome-lists",
+            "agent-frameworks",
+            "disasm-mcp",
+            "runtime-mobile-mcp",
+            "llm-decompilation",
+            "skills",
+            "analysis-diffing",
+            "web-js-wasm",
+            "ecosystems-dynamic"
+          ]
+        },
+        "tier": { "type": "string", "enum": ["core", "extra", "heavy", "archived"] },
+        "status": { "type": "string", "enum": ["active", "archived", "missing"] },
+        "mcp_support": {
+          "type": "string",
+          "enum": ["native", "plugin", "bridge", "none"]
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "prior-work",
+              "triage",
+              "unpack",
+              "decompile",
+              "ir-lift",
+              "type-recovery",
+              "diffing",
+              "deobfuscate",
+              "runtime",
+              "protocol",
+              "symbolic",
+              "verify",
+              "orchestrate",
+              "knowledge"
+            ]
+          }
+        },
+        "targets": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "all",
+              "native",
+              "electron-js",
+              "wasm",
+              "android-apk",
+              "ios-macos",
+              "flutter-rn",
+              "unity-il2cpp",
+              "dotnet-jvm",
+              "python-packaged",
+              "go-rust",
+              "firmware-iot",
+              "protocols-tls"
+            ]
+          }
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._+-]*$" }
+        },
+        "language": { "type": "string", "minLength": 1 },
+        "license": { "type": "string", "minLength": 1 },
+        "stars": { "type": "integer", "minimum": 0 },
+        "forks": { "type": "integer", "minimum": 0 },
+        "size_kb": { "type": "integer", "minimum": 0 },
+        "pushed_at": { "type": "string", "pattern": "^([0-9]{4}-[0-9]{2}-[0-9]{2})?$" },
+        "default_branch": { "type": "string", "minLength": 1 },
+        "archived": { "type": "boolean" },
+        "last_verified": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "description": { "type": "string" },
+        "inference_impact": {
+          "type": "object",
+          "required": ["en", "pt_BR"],
+          "additionalProperties": false,
+          "properties": {
+            "en": { "type": "string", "minLength": 10 },
+            "pt_BR": { "type": "string", "minLength": 10 }
+          }
+        },
+        "caution": { "type": "string" },
+        "replaced_by": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" }
+        }
+      }
+    }
+  }
+}
