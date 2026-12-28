@@ -2,7 +2,7 @@
 
 # Referencia da API v1
 
-URL base: `https://pedrobrantes.github.io/reatlas/api/v1`
+URL base: `https://reatlas.is-a.bot/api/v1`
 
 Todos os endpoints sao documentos JSON estaticos, cacheados em CDN e somente leitura, gerados automaticamente de `catalog/` e validados por `schemas/`.
 
@@ -25,8 +25,8 @@ Todos os endpoints sao documentos JSON estaticos, cacheados em CDN e somente lei
 
 ## Arquivos Complementares
 
-- `https://pedrobrantes.github.io/reatlas/openapi.json` — Especificacao OpenAPI 3.1.0
-- `https://pedrobrantes.github.io/reatlas/llms.txt` — Ponto de entrada conciso para LLMs
-- `https://pedrobrantes.github.io/reatlas/llms-full.txt` — Corpus completo compacto
-- `https://pedrobrantes.github.io/reatlas/SKILL.md` — Agent Skill instalavel
-- `https://pedrobrantes.github.io/reatlas/schemas/tool.schema.json` — JSON Schema Draft 2020-12
+- `https://reatlas.is-a.bot/openapi.json` — Especificacao OpenAPI 3.1.0
+- `https://reatlas.is-a.bot/llms.txt` — Ponto de entrada conciso para LLMs
+- `https://reatlas.is-a.bot/llms-full.txt` — Corpus completo compacto
+- `https://reatlas.is-a.bot/SKILL.md` — Agent Skill instalavel
+- `https://reatlas.is-a.bot/schemas/tool.schema.json` — JSON Schema Draft 2020-12
