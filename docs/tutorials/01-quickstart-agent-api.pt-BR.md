@@ -10,19 +10,19 @@ Comece sempre em modo summary-first para economizar tokens:
 
 ```bash
 # 1. Descobrir endpoints
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/index.json
+curl -s https://reatlas.is-a.bot/api/v1/index.json
 
 # 2. Verificar atualizacao
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/health.json
+curl -s https://reatlas.is-a.bot/api/v1/health.json
 
 # 3. Buscar fluxo resolvido para um arquetipo de alvo
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/targets/firmware-iot.json | jq '{id, first_pass: [.resolved.first_pass[].full_name], verify: [.resolved.runtime_verify[].full_name]}'
+curl -s https://reatlas.is-a.bot/api/v1/targets/firmware-iot.json | jq '{id, first_pass: [.resolved.first_pass[].full_name], verify: [.resolved.runtime_verify[].full_name]}'
 
 # 4. Baixar um playbook especifico
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/playbooks/native-binary-inference.json
+curl -s https://reatlas.is-a.bot/api/v1/playbooks/native-binary-inference.json
 ```
 
-Para agentes que preferem Markdown compacto, consuma `https://pedrobrantes.github.io/reatlas/llms.txt` ou `llms-full.txt`.
+Para agentes que preferem Markdown compacto, consuma `https://reatlas.is-a.bot/llms.txt` ou `llms-full.txt`.
 
 ## 2. Roteamento Deterministico via CLI
 

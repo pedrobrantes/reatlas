@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pedrobrantes.github.io/reatlas/schemas/target.schema.json",
+  "$id": "https://reatlas.is-a.bot/schemas/target.schema.json",
   "title": "REAtlas Targets Catalog",
   "type": "object",
   "required": ["schema_version", "targets"],

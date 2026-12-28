@@ -10,19 +10,19 @@ Start summary-first so you spend minimal context tokens:
 
 ```bash
 # 1. Discover available endpoints
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/index.json
+curl -s https://reatlas.is-a.bot/api/v1/index.json
 
 # 2. Check freshness
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/health.json
+curl -s https://reatlas.is-a.bot/api/v1/health.json
 
 # 3. Fetch resolved recommendations for a target archetype
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/targets/firmware-iot.json | jq '{id, first_pass: [.resolved.first_pass[].full_name], verify: [.resolved.runtime_verify[].full_name]}'
+curl -s https://reatlas.is-a.bot/api/v1/targets/firmware-iot.json | jq '{id, first_pass: [.resolved.first_pass[].full_name], verify: [.resolved.runtime_verify[].full_name]}'
 
 # 4. Pull a single playbook
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/playbooks/native-binary-inference.json
+curl -s https://reatlas.is-a.bot/api/v1/playbooks/native-binary-inference.json
 ```
 
-For frameworks that ingest Markdown directly (Claude Code, opencode, Cursor, Codex), fetch `https://pedrobrantes.github.io/reatlas/llms.txt` or `llms-full.txt`.
+For frameworks that ingest Markdown directly (Claude Code, opencode, Cursor, Codex), fetch `https://reatlas.is-a.bot/llms.txt` or `llms-full.txt`.
 
 ## 2. Deterministic Routing via CLI
 

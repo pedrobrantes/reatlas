@@ -2,7 +2,7 @@
 
 # API v1 Reference
 
-Base URL: `https://pedrobrantes.github.io/reatlas/api/v1`
+Base URL: `https://reatlas.is-a.bot/api/v1`
 
 All endpoints are static, CDN-cached, read-only JSON documents built automatically from `catalog/` and validated against `schemas/`.
 
@@ -25,8 +25,8 @@ All endpoints are static, CDN-cached, read-only JSON documents built automatical
 
 ## Companion Machine-Readable Files
 
-- `https://pedrobrantes.github.io/reatlas/openapi.json` — OpenAPI 3.1.0 specification
-- `https://pedrobrantes.github.io/reatlas/llms.txt` — Concise LLM entrypoint
-- `https://pedrobrantes.github.io/reatlas/llms-full.txt` — Full compact synthesis corpus
-- `https://pedrobrantes.github.io/reatlas/SKILL.md` — Installable Agent Skill
-- `https://pedrobrantes.github.io/reatlas/schemas/tool.schema.json` — JSON Schema Draft 2020-12
+- `https://reatlas.is-a.bot/openapi.json` — OpenAPI 3.1.0 specification
+- `https://reatlas.is-a.bot/llms.txt` — Concise LLM entrypoint
+- `https://reatlas.is-a.bot/llms-full.txt` — Full compact synthesis corpus
+- `https://reatlas.is-a.bot/SKILL.md` — Installable Agent Skill
+- `https://reatlas.is-a.bot/schemas/tool.schema.json` — JSON Schema Draft 2020-12

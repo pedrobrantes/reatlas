@@ -12,7 +12,7 @@
   <a href="https://github.com/pedrobrantes/reatlas/actions/workflows/ci.yml"><img src="https://github.com/pedrobrantes/reatlas/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="https://github.com/pedrobrantes/reatlas/actions/workflows/pages.yml"><img src="https://github.com/pedrobrantes/reatlas/actions/workflows/pages.yml/badge.svg" alt="Pages Deploy" /></a>
   <a href="https://github.com/pedrobrantes/reatlas/actions/workflows/refresh.yml"><img src="https://github.com/pedrobrantes/reatlas/actions/workflows/refresh.yml/badge.svg" alt="Metrics Refresh" /></a>
-  <a href="https://pedrobrantes.github.io/reatlas/api/v1/index.json"><img src="https://img.shields.io/badge/API-v1_JSON-0075FF" alt="API v1 JSON" /></a>
+  <a href="https://reatlas.is-a.bot/api/v1/index.json"><img src="https://img.shields.io/badge/API-v1_JSON-0075FF" alt="API v1 JSON" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/code-MIT-04B700" alt="MIT License" /></a>
   <a href="./LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC--BY--4.0-FFB800" alt="CC-BY-4.0 License" /></a>
 </p>
@@ -23,10 +23,10 @@
 </p>
 
 <p align="center">
-  <a href="https://pedrobrantes.github.io/reatlas/">Explorer ao Vivo</a> &middot;
-  <a href="https://pedrobrantes.github.io/reatlas/api/v1/index.json">Indice API v1</a> &middot;
-  <a href="https://pedrobrantes.github.io/reatlas/openapi.json">OpenAPI 3.1</a> &middot;
-  <a href="https://pedrobrantes.github.io/reatlas/llms.txt">llms.txt</a> &middot;
+  <a href="https://reatlas.is-a.bot/">Explorer ao Vivo</a> &middot;
+  <a href="https://reatlas.is-a.bot/api/v1/index.json">Indice API v1</a> &middot;
+  <a href="https://reatlas.is-a.bot/openapi.json">OpenAPI 3.1</a> &middot;
+  <a href="https://reatlas.is-a.bot/llms.txt">llms.txt</a> &middot;
   <a href="./docs/tutorials/01-quickstart-agent-api.pt-BR.md">Tutoriais</a> &middot;
   <a href="./CREDITS.pt-BR.md">Creditos</a>
 </p>
@@ -52,16 +52,16 @@ O REAtlas transforma esses padroes em uma **camada de roteamento legivel por maq
 
 ```bash
 # Descobrir todos os endpoints
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/index.json
+curl -s https://reatlas.is-a.bot/api/v1/index.json
 
 # Buscar fluxo resolvido para um tipo de alvo
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/targets/android-apk.json
+curl -s https://reatlas.is-a.bot/api/v1/targets/android-apk.json
 
 # Indice compacto para busca/RAG
-curl -s https://pedrobrantes.github.io/reatlas/api/v1/search-index.json
+curl -s https://reatlas.is-a.bot/api/v1/search-index.json
 
 # Resumo otimizado para LLMs
-curl -s https://pedrobrantes.github.io/reatlas/llms.txt
+curl -s https://reatlas.is-a.bot/llms.txt
 ```
 
 ### Opcao 2: CLI e Servidor MCP Stdio Zero-Dependencia
@@ -96,7 +96,7 @@ Configuracao exemplo de cliente MCP:
 
 ### Opcao 3: Agent Skill Instalavel
 
-Copie [SKILL.md](./SKILL.md) para o diretorio de skills do seu agente (por exemplo `~/.agents/skills/reatlas/SKILL.md`) ou consulte direto em `https://pedrobrantes.github.io/reatlas/SKILL.md`.
+Copie [SKILL.md](./SKILL.md) para o diretorio de skills do seu agente (por exemplo `~/.agents/skills/reatlas/SKILL.md`) ou consulte direto em `https://reatlas.is-a.bot/SKILL.md`.
 
 ### Opcao 4: Snapshots Offline
 

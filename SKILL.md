@@ -13,12 +13,12 @@ Use REAtlas whenever you need to choose reverse-engineering tools, MCP servers, 
 
 1. **MCP Server (when connected)**: call `reatlas_route_target`, `reatlas_search_tools`, `reatlas_get_tool`, `reatlas_get_playbook`, `reatlas_list_targets`, or `reatlas_get_credits`.
 2. **Direct HTTP API v1 (zero install)**:
-   - Index: `https://pedrobrantes.github.io/reatlas/api/v1/index.json`
-   - Compact LLM corpus: `https://pedrobrantes.github.io/reatlas/llms.txt`
-   - Target profile: `https://pedrobrantes.github.io/reatlas/api/v1/targets/<target-id>.json`
-   - Playbook: `https://pedrobrantes.github.io/reatlas/api/v1/playbooks/<playbook-id>.json`
-   - Search index: `https://pedrobrantes.github.io/reatlas/api/v1/search-index.json`
-   - OpenAPI 3.1: `https://pedrobrantes.github.io/reatlas/openapi.json`
+   - Index: `https://reatlas.is-a.bot/api/v1/index.json`
+   - Compact LLM corpus: `https://reatlas.is-a.bot/llms.txt`
+   - Target profile: `https://reatlas.is-a.bot/api/v1/targets/<target-id>.json`
+   - Playbook: `https://reatlas.is-a.bot/api/v1/playbooks/<playbook-id>.json`
+   - Search index: `https://reatlas.is-a.bot/api/v1/search-index.json`
+   - OpenAPI 3.1: `https://reatlas.is-a.bot/openapi.json`
 3. **Zero-dependency CLI**: `uvx --from git+https://github.com/pedrobrantes/reatlas reatlas route "<filename-or-hint>"`.
 
 ## Core Inference Accuracy Rules

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pedrobrantes.github.io/reatlas/schemas/tool.schema.json",
+  "$id": "https://reatlas.is-a.bot/schemas/tool.schema.json",
   "title": "REAtlas Tool Catalog File",
   "description": "Auditable YAML catalog file indexing reverse-engineering repositories, MCP servers, research models, skills, and libraries.",
   "type": "object",

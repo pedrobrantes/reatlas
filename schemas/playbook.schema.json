@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pedrobrantes.github.io/reatlas/schemas/playbook.schema.json",
+  "$id": "https://reatlas.is-a.bot/schemas/playbook.schema.json",
   "title": "REAtlas Playbooks Catalog",
   "type": "object",
   "required": ["schema_version", "playbooks"],

@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Browse REAtlas Explorer & API
-    url: https://pedrobrantes.github.io/reatlas/
+    url: https://reatlas.is-a.bot/
     about: Search indexed tools, targets, playbooks, and API v1 endpoints.
   - name: Security Vulnerability Reporting
     url: https://github.com/pedrobrantes/reatlas/blob/main/SECURITY.md
