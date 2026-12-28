@@ -1,0 +1,337 @@
+schema_version: "1.0"
+targets:
+  - id: native
+    name:
+      en: Native Binaries (ELF / PE / Mach-O)
+      pt_BR: Binarios Nativos (ELF / PE / Mach-O)
+    summary:
+      en: Stripped or unstripped C/C++/assembly executables and shared libraries requiring IR lifting, type recovery, and runtime verification.
+      pt_BR: Executaveis e bibliotecas nativas C/C++/assembly (stripped ou nao) exigindo lifting para IR, recuperacao de tipos e verificacao em runtime.
+    signals:
+      - ELF, PE32/PE32+, Mach-O headers or .so/.dll/.dylib/.exe files
+      - High code entropy indicating packing or encryption
+      - Missing debug symbols or PDB files
+    first_pass:
+      - horsicq--detect-it-easy
+      - mandiant--capa
+      - mandiant--flare-floss
+      - lief-project--lief
+      - morluto--rea
+    inference_boost:
+      - bethington--ghidra-mcp
+      - elfonie--typepatchllm
+      - albertan017--llm4decompile
+      - peiweihu--degpt
+      - hexrayssa--goomba
+      - kadohack12--dogbolt-mcp
+    runtime_verify:
+      - 2akouwu--reverify
+      - dryxio--reagent
+      - smadi0x86--mdb-mcp
+      - rocketmadev--pwndbg-mcp
+      - rr-debugger--rr
+      - karimodm--angrmcp
+    pitfalls:
+      - Feeding raw assembly before trying Ghidra/Binary Ninja pseudocode or P-code/MLIL.
+      - Reasoning about untyped pointers instead of recovering structs first (resym/TypePatchLLM/DIRTY).
+      - Confusing static control-flow hypotheses with observed runtime execution.
+    playbook_ids:
+      - native-binary-inference
+      - safe-verified-agent-loop
+
+  - id: electron-js
+    name:
+      en: Electron, JavaScript & Web Apps
+      pt_BR: Electron, JavaScript e Aplicacoes Web
+    summary:
+      en: ASAR archives, bundled/minified frontend assets (Webpack/Vite/Browserify), and obfuscated JavaScript applications.
+      pt_BR: Arquivos ASAR, bundles frontend minificados (Webpack/Vite/Browserify) e aplicacoes JavaScript ofuscadas.
+    signals:
+      - app.asar archive, electron-fuses, package.json, Webpack/Vite chunks
+      - Minified single-line bundles or obfuscator.io patterns
+    first_pass:
+      - morluto--rea
+      - vmoranv--jshookmcp
+    inference_boost:
+      - j4k0xb--webcrack
+      - pionxzh--wakaru
+      - relative--synchrony
+      - humansecurity--restringer
+      - ben-sb--javascript-deobfuscator
+    runtime_verify:
+      - gojue--ecapture
+      - mitmproxy--mitmproxy
+      - bx33661--wireshark-mcp
+    pitfalls:
+      - Passing giant minified single-file bundles directly into the LLM context window.
+      - Ignoring API origins outside the SPA's primary domain during passive capture.
+      - Trying --inspect on Electron apps with EnableNodeCliInspectArguments fuse disabled.
+    playbook_ids:
+      - electron-js-unbundle
+      - safe-verified-agent-loop
+
+  - id: wasm
+    name:
+      en: WebAssembly (WASM)
+      pt_BR: WebAssembly (WASM)
+    summary:
+      en: Compiled C/C++/Rust bytecode modules running inside browsers or standalone WASM runtimes.
+      pt_BR: Modulos compilados de C/C++/Rust executando em browsers ou runtimes WASM standalone.
+    signals:
+      - .wasm files starting with 0x00 0x61 0x73 0x6d magic
+      - Accompanying JS glue loaders importing/exporting memory and tables
+    first_pass:
+      - webassembly--wabt
+      - morluto--rea
+    inference_boost:
+      - sai2fast--zword
+      - vmoranv--jshookmcp
+    runtime_verify:
+      - vmoranv--jshookmcp
+      - 2akouwu--reverify
+    pitfalls:
+      - Analyzing .wasm without its JavaScript glue imports/exports.
+      - Ignoring linear memory initialization tables containing string literals.
+    playbook_ids:
+      - electron-js-unbundle
+
+  - id: android-apk
+    name:
+      en: Android APKs, DEX & Native .so
+      pt_BR: Android APKs, DEX e Bibliotecas .so
+    summary:
+      en: Packaged Android apps combining Dalvik/ART bytecode, XML manifests/resources, and JNI native libraries.
+      pt_BR: Aplicativos Android combinando bytecode Dalvik/ART, manifests/recursos XML e bibliotecas nativas JNI.
+    signals:
+      - .apk/.aab/.dex archives with AndroidManifest.xml and classes*.dex
+      - lib/<abi>/*.so native JNI libraries
+    first_pass:
+      - 1013503897--jadx-headless-mcp
+      - zinja-coder--jadx-ai-mcp
+      - zinja-coder--apktool-mcp-server
+      - morluto--rea
+    inference_boost:
+      - fausto-404--ai-mobile-reverse-skills
+      - index-login--mobilere-skill
+      - flyphantomfly--android-re-mcp
+      - bethington--ghidra-mcp
+    runtime_verify:
+      - gindhar2112--frida-mcp
+      - sensepost--objection
+      - gojue--ecapture
+    pitfalls:
+      - Reading ProGuard/R8-obfuscated class names without checking call sites, string constants, and JNI bindings.
+      - Auditing only Java/Kotlin code while missing crypto/signing inside native .so libraries.
+    playbook_ids:
+      - mobile-android-flutter-unity
+
+  - id: flutter-rn
+    name:
+      en: Flutter (Dart AOT) & React Native (Hermes)
+      pt_BR: Flutter (Dart AOT) e React Native (Hermes)
+    summary:
+      en: Cross-platform mobile binaries compiling Dart AOT snapshots (libapp.so) or Hermes VM bytecode (.hbc).
+      pt_BR: Aplicativos moveis multiplataforma com snapshots Dart AOT (libapp.so) ou bytecode Hermes VM (.hbc).
+    signals:
+      - libflutter.so + libapp.so (Dart AOT snapshot)
+      - index.android.bundle with Hermes bytecode header (.hbc)
+    first_pass:
+      - worawit--blutter
+      - p1sec--hermes-dec
+      - impact-i--reflutter
+    inference_boost:
+      - bethington--ghidra-mcp
+      - fausto-404--ai-mobile-reverse-skills
+    runtime_verify:
+      - gindhar2112--frida-mcp
+      - gojue--ecapture
+      - mitmproxy--mitmproxy
+    pitfalls:
+      - Treating libapp.so like ordinary C/C++ without recovering Dart snapshot object pools first.
+      - Assuming system CA proxy interception works against BoringSSL pinning inside Flutter without reFlutter or eBPF.
+    playbook_ids:
+      - mobile-android-flutter-unity
+
+  - id: unity-il2cpp
+    name:
+      en: Unity IL2CPP Builds
+      pt_BR: Builds Unity IL2CPP
+    summary:
+      en: Unity apps compiled from C# to native C++ via IL2CPP alongside global-metadata.dat symbol tables.
+      pt_BR: Aplicativos Unity compilados de C# para C++ nativo via IL2CPP acompanhados de global-metadata.dat.
+    signals:
+      - libil2cpp.so or GameAssembly.dll paired with global-metadata.dat
+    first_pass:
+      - perfare--il2cppdumper
+      - samboycoding--cpp2il
+      - morluto--rea
+    inference_boost:
+      - bethington--ghidra-mcp
+      - mrexodia--ida-pro-mcp
+    runtime_verify:
+      - vfsfitvnm--frida-il2cpp-bridge
+      - gindhar2112--frida-mcp
+    pitfalls:
+      - Opening GameAssembly.dll/libil2cpp.so in a disassembler without applying IL2CPP metadata names first.
+    playbook_ids:
+      - mobile-android-flutter-unity
+
+  - id: dotnet-jvm
+    name:
+      en: .NET Assemblies & JVM Bytecode
+      pt_BR: Assemblies .NET e Bytecode JVM
+    summary:
+      en: Managed PE/CLI (.dll/.exe) and Java/Kotlin (.jar/.class) artifacts preserving rich metadata and type information.
+      pt_BR: Artefatos gerenciados PE/CLI (.dll/.exe) e Java/Kotlin (.jar/.class) que preservam metadados e tipos ricos.
+    signals:
+      - PE/CLI metadata tables, .g.resources, BAML views, or .nupkg
+      - JAR/WAR/CLASS bytecode archives
+    first_pass:
+      - icsharpcode--ilspy
+      - dnspyex--dnspy
+      - vineflower--vineflower
+      - col-e--recaf
+      - morluto--rea
+    inference_boost:
+      - morluto--rea
+      - konloch--bytecode-viewer
+    runtime_verify:
+      - dnspyex--dnspy
+      - 2akouwu--reverify
+    pitfalls:
+      - Treating .NET NativeAOT binaries as managed IL (NativeAOT compiles to native code).
+      - Deserializing untrusted .resources objects during static inspection.
+    playbook_ids:
+      - safe-verified-agent-loop
+
+  - id: python-packaged
+    name:
+      en: Python Packaged Apps & Bytecode
+      pt_BR: Apps Python Empacotados e Bytecode
+    summary:
+      en: PyInstaller/frozen executables and compiled CPython .pyc bytecode modules.
+      pt_BR: Executaveis PyInstaller/frozen e modulos de bytecode CPython .pyc.
+    signals:
+      - PyInstaller CArchive trailer, MEIPASS markers, or .pyc files
+    first_pass:
+      - extremecoders-re--pyinstxtractor
+      - morluto--rea
+    inference_boost:
+      - syssec-utd--pylingual
+      - zrax--pycdc
+    runtime_verify:
+      - 2akouwu--reverify
+    pitfalls:
+      - Analyzing the native PyInstaller bootloader instead of extracting the embedded CArchive first.
+      - Using outdated decompilers against modern CPython 3.11+ opcode layouts (prefer pylingual).
+    playbook_ids:
+      - safe-verified-agent-loop
+
+  - id: go-rust
+    name:
+      en: Go & Rust Binaries
+      pt_BR: Binarios Go e Rust
+    summary:
+      en: Statically linked Go/Rust executables with non-C calling conventions, pclntab metadata, cargo-auditable sections, or UniFFI exports.
+      pt_BR: Executaveis Go/Rust estaticamente linkados com convencoes proprias, metadados pclntab, secoes cargo-auditable ou exports UniFFI.
+    signals:
+      - Go build info / .gopclntab sections and (ptr, len) packed strings
+      - Rust panics, cargo-auditable JSON, or uniffi_* exports
+    first_pass:
+      - goretk--redress
+      - morluto--rea
+      - mandiant--capa
+    inference_boost:
+      - bethington--ghidra-mcp
+      - clearbluejar--pyghidra-mcp
+      - elfonie--typepatchllm
+    runtime_verify:
+      - smadi0x86--mdb-mcp
+      - gindhar2112--frida-mcp
+    pitfalls:
+      - Treating Go (ptr, len) non-null-terminated string blobs as C strings.
+      - Relying on archived GoReSym without checking newer Go toolchain layouts.
+    playbook_ids:
+      - native-binary-inference
+
+  - id: firmware-iot
+    name:
+      en: Firmware, UEFI & Embedded Images
+      pt_BR: Firmware, UEFI e Imagens Embarcadas
+    summary:
+      en: Raw flash dumps, compressed root filesystems, UEFI volumes, and multi-binary embedded stacks.
+      pt_BR: Dumps de flash, filesystems compactados, volumes UEFI e stacks embarcadas multi-binario.
+    signals:
+      - .bin/.img/.fw blobs with high-entropy segments or embedded SquashFS/JFFS2/CPIO
+      - UEFI firmware volumes, ESP32 0xE9 headers, or vendor USB updaters
+    first_pass:
+      - onekey-sec--unblob
+      - refirmlabs--binwalk
+      - morluto--rea
+    inference_boost:
+      - clearbluejar--pyghidra-mcp
+      - bethington--ghidra-mcp
+      - shanebreazeale--rsleigh
+    runtime_verify:
+      - qilingframework--qiling
+      - emirmrkaljevic--usb-rea
+      - unicorn-engine--unicorn
+    pitfalls:
+      - Inspecting a single daemon binary in isolation instead of mapping shared libraries across the rootfs with pyghidra-mcp.
+      - Assuming entropy peaks prove encryption (compressed filesystems have similar entropy).
+    playbook_ids:
+      - protocols-tls-firmware
+
+  - id: protocols-tls
+    name:
+      en: Network Protocols, TLS & Packet Captures
+      pt_BR: Protocolos de Rede, TLS e Capturas de Pacotes
+    summary:
+      en: Unknown TCP/UDP/HTTP2/gRPC/Protobuf/USB wire protocols and certificate-pinned TLS traffic.
+      pt_BR: Protocolos TCP/UDP/HTTP2/gRPC/Protobuf/USB desconhecidos e trafego TLS com certificate pinning.
+    signals:
+      - .pcap/.pcapng/.har/.saz/.qlog captures
+      - Binary length-prefixed frames or pinned HTTPS traffic
+    first_pass:
+      - weirdmachine64--sharkmcp
+      - bx33661--wireshark-mcp
+      - 0xkoda--wiremcp
+      - morluto--rea
+    inference_boost:
+      - nccgroup--blackboxprotobuf
+      - kaitai-io--kaitai_struct
+      - netzob--netzob
+      - emirmrkaljevic--usb-rea
+    runtime_verify:
+      - gojue--ecapture
+      - mitmproxy--mitmproxy
+      - mandiant--flare-fakenet-ng
+    pitfalls:
+      - Guessing binary wire schemas from a single captured message instead of comparing multiple inputs.
+      - Fighting TLS pinning in mobile/desktop clients when eBPF plaintext capture (ecapture) observes the buffer directly.
+    playbook_ids:
+      - protocols-tls-firmware
+
+  - id: ios-macos
+    name:
+      en: iOS & macOS Bundles (IPA / Mach-O / dyld)
+      pt_BR: Bundles iOS e macOS (IPA / Mach-O / dyld)
+    summary:
+      en: Apple app bundles, plists, keyed archives, dyld shared caches, Objective-C selectors, and Swift metadata.
+      pt_BR: Bundles Apple, plists, keyed archives, dyld shared caches, seletores Objective-C e metadados Swift.
+    signals:
+      - .ipa/.app bundles, Info.plist, Mach-O binaries, .ips crash reports
+    first_pass:
+      - blacktop--ipsw
+      - morluto--rea
+    inference_boost:
+      - bethington--ghidra-mcp
+      - hexrayssa--ida-mcp
+      - blacktop--ida-mcp-rs
+    runtime_verify:
+      - sensepost--objection
+      - gindhar2112--frida-mcp
+    pitfalls:
+      - Ignoring Info.plist, entitlements, and resource archives before jumping into Mach-O disassembly.
+    playbook_ids:
+      - mobile-android-flutter-unity
