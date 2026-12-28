@@ -1,0 +1,942 @@
+schema_version: '1.0'
+category: agent-frameworks
+tools:
+- id: morluto--rea
+  full_name: morluto/rea
+  owner: morluto
+  repo: rea
+  url: https://github.com/morluto/rea
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - orchestrate
+  targets:
+  - all
+  - android-apk
+  - electron-js
+  - firmware-iot
+  - native
+  tags:
+  - agent-frameworks
+  - agent-skills
+  - ai
+  - android
+  - blood
+  - claude-code
+  - cli
+  - mcp
+  - typescript
+  language: TypeScript
+  license: MIT
+  stars: 513561
+  forks: 121750
+  size_kb: 444437
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools'
+  inference_impact:
+    en: Flagship evidence-first RE MCP server and CLI spanning native, managed, Electron/JS, APKs, firmware, packets,
+      and browser captures.
+    pt_BR: Principal servidor MCP e CLI orientado a evidencias para nativo, managed, Electron/JS, APKs, firmware,
+      pacotes e browser.
+  caution: Large repository; use shallow clone (--depth 1) if mirroring locally.
+- id: sai2fast--zword
+  full_name: sai2fast/zword
+  owner: sai2fast
+  repo: zword
+  url: https://github.com/sai2fast/zword
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - orchestrate
+  targets:
+  - go-rust
+  - native
+  tags:
+  - agent-frameworks
+  - rust
+  language: Rust
+  license: Apache-2.0
+  stars: 7051
+  forks: 895
+  size_kb: 41451
+  pushed_at: '2026-12-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer
+    is backed by the original bytes.
+  inference_impact:
+    en: Agent-oriented Rust RE engine designed to decompile whole binaries rapidly with every insight traceable
+      to original bytes.
+    pt_BR: Motor de ER em Rust orientado a agentes que descompila binarios inteiros mantendo rastreabilidade ate
+      os bytes originais.
+  caution: ''
+- id: justicerage--gepetto
+  full_name: JusticeRage/Gepetto
+  owner: JusticeRage
+  repo: Gepetto
+  url: https://github.com/JusticeRage/Gepetto
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - orchestrate
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - gpt-5-api
+  - ida-pro
+  - openai
+  - python
+  - reverse-engineering
+  language: Python
+  license: GPL-3.0
+  stars: 3503
+  forks: 335
+  size_kb: 2357
+  pushed_at: '2026-08-15'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: IDA plugin which queries language models to speed up reverse-engineering
+  inference_impact:
+    en: Classic IDA Pro plugin using LLMs for function explanation and variable renaming.
+    pt_BR: Plugin classico para IDA Pro que usa LLMs para explicar funcoes e renomear variaveis.
+  caution: ''
+- id: dryxio--reagent
+  full_name: Dryxio/reagent
+  owner: Dryxio
+  repo: reagent
+  url: https://github.com/Dryxio/reagent
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - orchestrate
+  - type-recovery
+  - verify
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - ai-agent
+  - autonomous-agent
+  - binary-analysis
+  - c-plus-plus
+  - claude
+  - codex
+  - python
+  language: Python
+  license: MIT
+  stars: 2514
+  forks: 273
+  size_kb: 224
+  pushed_at: '2026-09-09'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Reconstruct and validate C/C++ code from compiled programs with AI.
+  inference_impact:
+    en: Iterative C/C++ reconstruction and validation loop from compiled binaries using AI agents.
+    pt_BR: Loop iterativo de reconstrucao e validacao de codigo C/C++ a partir de binarios compilados com agentes
+      de IA.
+  caution: ''
+- id: vmoranv--jshookmcp
+  full_name: vmoranv/jshookmcp
+  owner: vmoranv
+  repo: jshookmcp
+  url: https://github.com/vmoranv/jshookmcp
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - orchestrate
+  targets:
+  - electron-js
+  tags:
+  - agent-frameworks
+  - ai-agents
+  - anti-detection
+  - browser-automation
+  - chrome-devtools-protocol
+  - debugging
+  - deobfuscation
+  - mcp
+  - typescript
+  language: TypeScript
+  license: AGPL-3.0
+  stars: 2194
+  forks: 472
+  size_kb: 29907
+  pushed_at: '2026-12-27'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains
+    in one MCP server.
+  inference_impact:
+    en: Search-first, profile-aware workspace with 735 tools across 36 domains for JS/browser/runtime RE.
+    pt_BR: Workspace search-first orientado a perfis com 735 ferramentas em 36 dominios para ER de JS, browser e
+      runtime.
+  caution: ''
+- id: emirmrkaljevic--usb-rea
+  full_name: emirmrkaljevic/usb-rea
+  owner: emirmrkaljevic
+  repo: usb-rea
+  url: https://github.com/emirmrkaljevic/usb-rea
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - orchestrate
+  - protocol
+  - runtime
+  targets:
+  - firmware-iot
+  - protocols-tls
+  - python-packaged
+  tags:
+  - agent-frameworks
+  - cli
+  - drivers
+  - libusb
+  - linux
+  - mcp
+  - mcp-server
+  - python
+  language: Python
+  license: MIT
+  stars: 1736
+  forks: 175
+  size_kb: 1912
+  pushed_at: '2026-12-27'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate
+    an open Python/libusb driver. CLI + MCP server.'
+  inference_impact:
+    en: USB protocol RE framework capturing vendor-app traffic and inferring protocol schemas with evidence.
+    pt_BR: Framework de ER de protocolos USB capturando trafego e inferindo esquemas com evidencias.
+  caution: ''
+- id: ling71671--open-reverselab
+  full_name: LING71671/open-reverselab
+  owner: LING71671
+  repo: open-reverselab
+  url: https://github.com/LING71671/open-reverselab
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - orchestrate
+  - runtime
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - ai-agent
+  - ai-reverse-engineering
+  - android-reverse-engineering
+  - binary-analysis
+  - binary-reverse-engineering
+  - claude-code
+  - mcp
+  - python
+  language: Python
+  license: Apache-2.0
+  stars: 1448
+  forks: 332
+  size_kb: 12509
+  pushed_at: '2026-12-16'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Open-source AI reverse-engineering workspace with a desktop app, red / blue / both analysis, parallel
+    Goals, a security knowledge base, and MCP tools for Ghidra, Frida, x64dbg and Rizin.
+  inference_impact:
+    en: Open-source AI RE workspace supporting red/blue/combined binary analysis flows.
+    pt_BR: Workspace open-source de ER com IA com fluxos red/blue/combinados.
+  caution: ''
+- id: 2akouwu--reverify
+  full_name: 2akouwu/reverify
+  owner: 2akouwu
+  repo: reverify
+  url: https://github.com/2akouwu/reverify
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - orchestrate
+  - verify
+  targets:
+  - all
+  tags:
+  - agent-frameworks
+  - ai
+  - ai-agents
+  - ai-coding
+  - anti-hallucination
+  - binary-analysis
+  - context-engineering
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 1373
+  forks: 270
+  size_kb: 648
+  pushed_at: '2026-11-01'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked
+    against ground truth with evidence. Grounded facts and context survive resets. Reverse engineering is the proving
+    ground. MCP server + CLI.
+  inference_impact:
+    en: Verification harness where LLM proposes hypotheses and deterministic tools verify every claim against ground
+      truth.
+    pt_BR: 'Camada de verificacao: o LLM propoe hipoteses e ferramentas deterministicas validam cada afirmacao contra
+      fatos reais.'
+  caution: ''
+- id: zfinix--eleven
+  full_name: Zfinix/eleven
+  owner: Zfinix
+  repo: eleven
+  url: https://github.com/Zfinix/eleven
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - orchestrate
+  - type-recovery
+  targets:
+  - android-apk
+  - ios-macos
+  tags:
+  - acp
+  - agent-frameworks
+  - ai-agents
+  - android
+  - decompiler
+  - disassembler
+  - ghidra
+  - typescript
+  language: TypeScript
+  license: Apache-2.0
+  stars: 1106
+  forks: 165
+  size_kb: 9632
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Agent-first reverse engineering for macOS, Windows and Linux: any ACP agent reads, renames and patches
+    binaries, Android apps and GPU kernels next to you.'
+  inference_impact:
+    en: Agent-first cross-platform RE interface letting ACP/coding agents read, annotate, and rename symbols.
+    pt_BR: Interface de ER agent-first multiplataforma para leitura, anotacao e renomeacao de simbolos por agentes.
+  caution: ''
+- id: buzzer-re--rikugan
+  full_name: buzzer-re/Rikugan
+  owner: buzzer-re
+  repo: Rikugan
+  url: https://github.com/buzzer-re/Rikugan
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - orchestrate
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - c++
+  language: C++
+  license: MIT
+  stars: 720
+  forks: 80
+  size_kb: 50445
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A reverse-engineering agent for IDA Pro and Binary Ninja
+  inference_impact:
+    en: Native C++ RE agent living inside IDA Pro and Binary Ninja with custom tools, prompts, modes, and skills.
+    pt_BR: Agente nativo em C++ dentro do IDA Pro e Binary Ninja com ferramentas, prompts, modos e skills proprios.
+  caution: ''
+- id: mahaloz--daila
+  full_name: mahaloz/DAILA
+  owner: mahaloz
+  repo: DAILA
+  url: https://github.com/mahaloz/DAILA
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - orchestrate
+  - symbolic
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - python
+  language: Python
+  license: BSD-2-Clause
+  stars: 713
+  forks: 60
+  size_kb: 1817
+  pushed_at: '2026-07-14'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A decompiler-agnostic plugin for interacting with AI in your decompiler. GPT, Claude, and local models
+    supported!
+  inference_impact:
+    en: Decompiler-agnostic AI plugin framework (IDA, Ghidra, Binary Ninja, angr) integrating LLMs and VarBERT.
+    pt_BR: Framework agnostico de descompilador (IDA, Ghidra, Binary Ninja, angr) integrando LLMs e VarBERT.
+  caution: ''
+- id: radareorg--r2ai
+  full_name: radareorg/r2ai
+  owner: radareorg
+  repo: r2ai
+  url: https://github.com/radareorg/r2ai
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - orchestrate
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - ai
+  - c
+  - llm
+  - radare2
+  - radare2-plugin
+  language: C
+  license: MIT
+  stars: 561
+  forks: 76
+  size_kb: 14569
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: LLM-based reversing for radare2
+  inference_impact:
+    en: Official radare2 LLM/ReAct agent plugin supporting local (Ollama/llama.cpp) and cloud models.
+    pt_BR: Plugin oficial de LLM/ReAct do radare2 com suporte a modelos locais (Ollama/llama.cpp) e em nuvem.
+  caution: ''
+- id: schlarpc--re-shell
+  full_name: schlarpc/re-shell
+  owner: schlarpc
+  repo: re-shell
+  url: https://github.com/schlarpc/re-shell
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - orchestrate
+  targets:
+  - all
+  tags:
+  - agent-frameworks
+  - nix
+  language: Nix
+  license: NONE
+  stars: 554
+  forks: 38
+  size_kb: 331
+  pushed_at: '2026-08-29'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Nix-powered agentic reverse engineering environment
+  inference_impact:
+    en: Nix flake-based agentic RE environment — aligns directly with Nix/home-manager workflows.
+    pt_BR: Ambiente agentico de ER em Nix flake — alinhado diretamente ao ambiente Nix/home-manager.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: bl4ckr0ss3--knife
+  full_name: bl4ckr0ss3/knife
+  owner: bl4ckr0ss3
+  repo: knife
+  url: https://github.com/bl4ckr0ss3/knife
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - orchestrate
+  targets:
+  - go-rust
+  - ios-macos
+  - native
+  tags:
+  - agent-frameworks
+  - binary-analysis
+  - cli
+  - disassembler
+  - elf
+  - macho
+  - malware-analysis
+  - mcp
+  - rust
+  language: Rust
+  license: MIT
+  stars: 435
+  forks: 42
+  size_kb: 12680
+  pushed_at: '2026-10-15'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'A terminal-first reverse engineering toolkit in Rust: PE/ELF/Mach-O analysis through CLI, TUI, and
+    MCP. Installs as knife.'
+  inference_impact:
+    en: Terminal-first Rust RE toolkit for fast PE/ELF/Mach-O inspection via CLI/TUI/MCP.
+    pt_BR: Toolkit de ER terminal-first em Rust para inspecao rapida de PE/ELF/Mach-O via CLI/TUI/MCP.
+  caution: ''
+- id: louisgthier--decompai
+  full_name: louisgthier/decompai
+  owner: louisgthier
+  repo: decompai
+  url: https://github.com/louisgthier/decompai
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - orchestrate
+  - runtime
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - python
+  language: Python
+  license: NOASSERTION
+  stars: 246
+  forks: 21
+  size_kb: 1126
+  pushed_at: '2025-11-10'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: ''
+  inference_impact:
+    en: LangGraph-based RE agent orchestrating objdump, GDB, and Ghidra in a sandboxed loop.
+    pt_BR: Agente de ER baseado em LangGraph orquestrando objdump, GDB e Ghidra em loop isolado.
+  caution: ''
+- id: sjkim1127--reversecore_mcp
+  full_name: sjkim1127/Reversecore_MCP
+  owner: sjkim1127
+  repo: Reversecore_MCP
+  url: https://github.com/sjkim1127/Reversecore_MCP
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - orchestrate
+  - triage
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - mcp
+  - mcp-security
+  - mcp-server
+  - python
+  - radare2
+  - reverse-engineering
+  - sast
+  language: Python
+  license: MIT
+  stars: 234
+  forks: 29
+  size_kb: 11265
+  pushed_at: '2026-12-24'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A security-first MCP server that empowers AI agents to perform automated reverse engineering, malware
+    analysis, forensics, vulnerability research, and SAST — powered by Radare2, YARA, LIEF, Capstone, and more.
+  inference_impact:
+    en: Security-first MCP server automating static and dynamic RE analysis steps.
+    pt_BR: Servidor MCP focado em seguranca para automacao de analise estatica e dinamica.
+  caution: ''
+- id: eynaexp--reva
+  full_name: EynaExp/reva
+  owner: EynaExp
+  repo: reva
+  url: https://github.com/EynaExp/reva
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - orchestrate
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - ai
+  - binary-analysis
+  - docker
+  - ghidra
+  - javascript
+  - mcp
+  - radare2
+  language: JavaScript
+  license: MIT
+  stars: 215
+  forks: 34
+  size_kb: 27535
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file
+    sandbox and MCP toolchain.
+  inference_impact:
+    en: Self-hosted RE workbench with an integrated AI analyst and per-file artifact tracking.
+    pt_BR: Bancada self-hosted de ER com analista de IA integrado e rastreamento por arquivo.
+  caution: ''
+- id: ngwg--ceasta
+  full_name: ngwg/ceasta
+  owner: ngwg
+  repo: ceasta
+  url: https://github.com/ngwg/ceasta
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - diffing
+  - orchestrate
+  - runtime
+  targets:
+  - ios-macos
+  - native
+  tags:
+  - agent-frameworks
+  - c++
+  - capstone
+  - capstone-project
+  - cpp
+  - debugger
+  - decompiler
+  - disassembler
+  - mcp
+  language: C++
+  license: GPL-3.0
+  stars: 186
+  forks: 14
+  size_kb: 7817
+  pushed_at: '2026-09-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'disassembler, decompiler and debugger in one, with a built-in mcp server: point an ai at a binary
+    and it can debug it, not just read it. ida-style listing, pseudocode (f5), x64dbg-style debugger (windows and
+    linux), binary diff, lua plugins. reads pe, elf and mach-o. runs on windows, linux and macos.'
+  inference_impact:
+    en: Combined disassembler, decompiler, and debugger with a built-in MCP server.
+    pt_BR: Disassembler, descompilador e debugger unificados com servidor MCP embutido.
+  caution: ''
+- id: president-xd--revula
+  full_name: president-xd/revula
+  owner: president-xd
+  repo: revula
+  url: https://github.com/president-xd/revula
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - orchestrate
+  targets:
+  - all
+  tags:
+  - agent-frameworks
+  - automation
+  - mcp
+  - mcp-server
+  - python
+  - reverse-engineering
+  - reverse-engineering-automation
+  - reversing
+  - reversing-automation
+  language: Python
+  license: GPL-3.0
+  stars: 94
+  forks: 17
+  size_kb: 1120
+  pushed_at: '2026-08-16'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A fully functional and production-grade reverse engineering MCP Server
+  inference_impact:
+    en: Multi-tool RE MCP server uniting static parsers, disassemblers, dynamic debuggers, and mobile workflows.
+    pt_BR: Servidor MCP multi-ferramenta unificando parsers estaticos, disassemblers, debuggers dinamicos e fluxos
+      mobile.
+  caution: ''
+- id: shanebreazeale--rsleigh
+  full_name: ShaneBreazeale/rsleigh
+  owner: ShaneBreazeale
+  repo: rsleigh
+  url: https://github.com/ShaneBreazeale/rsleigh
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - ir-lift
+  - orchestrate
+  targets:
+  - go-rust
+  tags:
+  - agent-frameworks
+  - binary-analysis
+  - decompiler
+  - dissassembler
+  - ghidra
+  - malware-analysis
+  - pseudocode
+  - rust
+  language: Rust
+  license: Apache-2.0
+  stars: 19
+  forks: 6
+  size_kb: 7678
+  pushed_at: '2026-11-21'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: pure-Rust SLEIGH-driven RE workbench for multi-arch decompilation, P-code, binary triage, and LLM-assisted
+    analysis.
+  inference_impact:
+    en: Pure-Rust SLEIGH-driven RE workbench for multi-arch decompilation, P-code inspection, and triage.
+    pt_BR: Bancada em Rust puro baseada em SLEIGH para descompilacao multi-arquitetura, P-code e triagem.
+  caution: ''
+- id: ktastic7--decomp-doctrine
+  full_name: ktastic7/decomp-doctrine
+  owner: ktastic7
+  repo: decomp-doctrine
+  url: https://github.com/ktastic7/decomp-doctrine
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - orchestrate
+  targets:
+  - all
+  tags:
+  - agent-frameworks
+  - agentic-ai
+  - ai-agents
+  - binary-analysis
+  - decompilation
+  - digital-preservation
+  - game-modding
+  language: unknown
+  license: CC-BY-SA-4.0
+  stars: 18
+  forks: 2
+  size_kb: 81
+  pushed_at: '2026-11-30'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A portable knowledge-preservation and reproducibility framework for LLM-assisted reverse engineering
+    and decompilation.
+  inference_impact:
+    en: Portable knowledge-preservation and reproducibility framework that keeps long LLM RE sessions grounded and
+      consistent.
+    pt_BR: Framework portavel de preservacao de conhecimento e reprodutibilidade para manter sessoes longas de ER
+      com LLM consistentes.
+  caution: ''
+- id: lakomoor--portcode
+  full_name: LakoMoor/portcode
+  owner: LakoMoor
+  repo: portcode
+  url: https://github.com/LakoMoor/portcode
+  category: agent-frameworks
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - orchestrate
+  - verify
+  targets:
+  - go-rust
+  - native
+  tags:
+  - agent
+  - agent-framework
+  - agent-frameworks
+  - agent-orchestration
+  - agent-skill
+  - agent-skills
+  - agentic-ai
+  - rust
+  language: Rust
+  license: NOASSERTION
+  stars: 10
+  forks: 1
+  size_kb: 10040
+  pushed_at: '2026-11-20'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Port anything to Rust, with proof. Open-source terminal agent for reverse engineering and Rust ports
+    on local/self-hosted LLMs.
+  inference_impact:
+    en: Terminal agent that analyzes an existing program, rewrites it in Rust, and checks behavioral equivalence.
+    pt_BR: Agente de terminal que estuda um programa, reescreve em Rust e verifica equivalencia comportamental.
+  caution: ''
+- id: minglink--dsh-infinite-gen-5
+  full_name: Minglink/dsh-infinite-gen-5
+  owner: Minglink
+  repo: dsh-infinite-gen-5
+  url: https://github.com/Minglink/dsh-infinite-gen-5
+  category: agent-frameworks
+  tier: extra
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - orchestrate
+  - runtime
+  - unpack
+  targets:
+  - android-apk
+  - native
+  tags:
+  - agent-frameworks
+  - ai-agent
+  - antigravity
+  - binary-analysis
+  - claude-code
+  - codex
+  - decompiler
+  - javascript
+  - mcp
+  language: JavaScript
+  license: NOASSERTION
+  stars: 5422
+  forks: 814
+  size_kb: 51106
+  pushed_at: '2026-12-22'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code,
+    Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)
+  inference_impact:
+    en: Full-auto AI RE workbench & MCP server (review carefully before running).
+    pt_BR: Bancada automatizada de ER com IA e MCP (revisar com cautela antes de executar).
+  caution: Full-auto workbench; review code, permissions, and execution boundary carefully before running.
+- id: angusdevgo--seep-reverse-lab
+  full_name: angusdevgo/Seep-Reverse-Lab
+  owner: angusdevgo
+  repo: Seep-Reverse-Lab
+  url: https://github.com/angusdevgo/Seep-Reverse-Lab
+  category: agent-frameworks
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - orchestrate
+  targets:
+  - native
+  tags:
+  - agent-frameworks
+  - lua
+  language: Lua
+  license: GPL-3.0
+  stars: 3013
+  forks: 1051
+  size_kb: 229452
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Agent-Native multi-platform reverse engineering and CWE-602 client-side authorization audit workbench.
+  inference_impact:
+    en: Agent-native multi-platform RE and client-side auth audit workbench (large repo).
+    pt_BR: Bancada agent-native multiplataforma de ER e auditoria client-side (repo grande).
+  caution: Large repository; use shallow clone (--depth 1) if mirroring locally.
+- id: noelo-lab--kuna
+  full_name: Noelo-Lab/kuna
+  owner: Noelo-Lab
+  repo: kuna
+  url: https://github.com/Noelo-Lab/kuna
+  category: agent-frameworks
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - orchestrate
+  targets:
+  - go-rust
+  - native
+  tags:
+  - agent-frameworks
+  - autonomous-refinement
+  - binary-analysis
+  - decompilation
+  - rust
+  language: Rust
+  license: Apache-2.0
+  stars: 1392
+  forks: 137
+  size_kb: 408922
+  pushed_at: '2026-12-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: An agent-optimized decompiler built to explore the scientific limits of agentic development and use.
+  inference_impact:
+    en: Agent-optimized Rust decompiler (large repo; install release binary when integrating with REA).
+    pt_BR: Descompilador em Rust otimizado para agentes (repo grande; preferir binario de release).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.

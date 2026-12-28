@@ -1,0 +1,220 @@
+schema_version: '1.0'
+category: web-js-wasm
+tools:
+- id: j4k0xb--webcrack
+  full_name: j4k0xb/webcrack
+  owner: j4k0xb
+  repo: webcrack
+  url: https://github.com/j4k0xb/webcrack
+  category: web-js-wasm
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - deobfuscate
+  - unpack
+  targets:
+  - dotnet-jvm
+  - electron-js
+  tags:
+  - ast
+  - browserify
+  - bundle
+  - debundle
+  - deobfuscation
+  - deobfuscator
+  - typescript
+  - web-js-wasm
+  language: TypeScript
+  license: MIT
+  stars: 3118
+  forks: 371
+  size_kb: 1709
+  pushed_at: '2026-12-08'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Deobfuscate obfuscator.io, unminify and unpack bundled javascript
+  inference_impact:
+    en: Deobfuscates obfuscator.io, unminifies code, and unpacks Webpack/Browserify bundles.
+    pt_BR: Desofusca obfuscator.io, desminifica codigo e desempacota bundles Webpack/Browserify.
+  caution: ''
+- id: relative--synchrony
+  full_name: relative/synchrony
+  owner: relative
+  repo: synchrony
+  url: https://github.com/relative/synchrony
+  category: web-js-wasm
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - deobfuscate
+  - unpack
+  targets:
+  - dotnet-jvm
+  - electron-js
+  tags:
+  - demangle
+  - deobfuscator
+  - javascript
+  - javascript-deobfuscator
+  - javascript-obfuscator
+  - typescript
+  - unmangle
+  - web-js-wasm
+  language: TypeScript
+  license: GPL-3.0
+  stars: 1273
+  forks: 153
+  size_kb: 715
+  pushed_at: '2026-07-07'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: javascript-obfuscator cleaner & deobfuscator
+  inference_impact:
+    en: Cleaner and deobfuscator targeting javascript-obfuscator transforms.
+    pt_BR: Limpador e desofuscador focado em transformacoes do javascript-obfuscator.
+  caution: ''
+- id: ben-sb--javascript-deobfuscator
+  full_name: ben-sb/javascript-deobfuscator
+  owner: ben-sb
+  repo: javascript-deobfuscator
+  url: https://github.com/ben-sb/javascript-deobfuscator
+  category: web-js-wasm
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - deobfuscate
+  - unpack
+  targets:
+  - dotnet-jvm
+  - electron-js
+  tags:
+  - deobfuscation
+  - javascript
+  - reverse-engineering
+  - typescript
+  - web-js-wasm
+  language: TypeScript
+  license: Apache-2.0
+  stars: 1167
+  forks: 152
+  size_kb: 1526
+  pushed_at: '2025-07-15'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: General purpose JavaScript deobfuscator
+  inference_impact:
+    en: General-purpose JavaScript deobfuscation toolkit.
+    pt_BR: Toolkit geral de desofuscacao de JavaScript.
+  caution: ''
+- id: pionxzh--wakaru
+  full_name: pionxzh/wakaru
+  owner: pionxzh
+  repo: wakaru
+  url: https://github.com/pionxzh/wakaru
+  category: web-js-wasm
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - deobfuscate
+  - unpack
+  targets:
+  - dotnet-jvm
+  - electron-js
+  - go-rust
+  tags:
+  - ast
+  - babel
+  - browserify
+  - bun
+  - bundler
+  - cli
+  - rust
+  - web-js-wasm
+  language: Rust
+  license: Apache-2.0
+  stars: 1141
+  forks: 98
+  size_kb: 22629
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 🔪📦 Javascript decompiler for modern frontend
+  inference_impact:
+    en: Modern Rust/JS frontend decompiler reversing transpilers (Babel, TS, SWC) and splitting bundles.
+    pt_BR: Descompilador moderno de frontend revertendo transpilers (Babel, TS, SWC) e dividindo bundles.
+  caution: ''
+- id: humansecurity--restringer
+  full_name: HumanSecurity/restringer
+  owner: HumanSecurity
+  repo: restringer
+  url: https://github.com/HumanSecurity/restringer
+  category: web-js-wasm
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - deobfuscate
+  - type-recovery
+  - unpack
+  targets:
+  - dotnet-jvm
+  - electron-js
+  tags:
+  - javascript
+  - web-js-wasm
+  language: JavaScript
+  license: MIT
+  stars: 627
+  forks: 68
+  size_kb: 685
+  pushed_at: '2025-12-07'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A Javascript Deobfuscator
+  inference_impact:
+    en: AST-based JavaScript deobfuscator reconstructing strings and simplifying control flow.
+    pt_BR: Desofuscador de JavaScript baseado em AST reconstruindo strings e simplificando fluxo.
+  caution: ''
+- id: webassembly--wabt
+  full_name: WebAssembly/wabt
+  owner: WebAssembly
+  repo: wabt
+  url: https://github.com/WebAssembly/wabt
+  category: web-js-wasm
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - deobfuscate
+  - unpack
+  targets:
+  - wasm
+  tags:
+  - c++
+  - web-js-wasm
+  - webassembly
+  language: C++
+  license: Apache-2.0
+  stars: 8244
+  forks: 863
+  size_kb: 27490
+  pushed_at: '2026-12-15'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: The WebAssembly Binary Toolkit
+  inference_impact:
+    en: WebAssembly Binary Toolkit (wasm2wat, wasm-decompile, wasm2c).
+    pt_BR: Toolkit binario oficial de WebAssembly (wasm2wat, wasm-decompile, wasm2c).
+  caution: ''

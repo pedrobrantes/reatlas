@@ -1,0 +1,990 @@
+schema_version: '1.0'
+category: analysis-diffing
+tools:
+- id: mandiant--capa
+  full_name: mandiant/capa
+  owner: mandiant
+  repo: capa
+  url: https://github.com/mandiant/capa
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - binary-analysis
+  - gsoc-2026
+  - malware-analysis
+  - python
+  - reverse-engineering
+  - threat-intelligence
+  language: Python
+  license: Apache-2.0
+  stars: 6539
+  forks: 809
+  size_kb: 33363
+  pushed_at: '2026-12-25'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: The FLARE team's open-source tool to identify capabilities in executable files.
+  inference_impact:
+    en: FLARE capability detector mapping binary behaviors to structured rules — fast high-signal triage.
+    pt_BR: Detector de capacidades da FLARE mapeando comportamentos de binarios para regras estruturadas.
+  caution: ''
+- id: kaitai-io--kaitai_struct
+  full_name: kaitai-io/kaitai_struct
+  owner: kaitai-io
+  repo: kaitai_struct
+  url: https://github.com/kaitai-io/kaitai_struct
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  - type-recovery
+  targets:
+  - dotnet-jvm
+  - electron-js
+  - go-rust
+  - python-packaged
+  tags:
+  - analysis-diffing
+  - c-plus-plus
+  - cpp
+  - csharp
+  - declarative-language
+  - file-format
+  - go
+  - shell
+  language: Shell
+  license: NONE
+  stars: 4759
+  forks: 216
+  size_kb: 351
+  pushed_at: '2026-12-21'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Kaitai Struct: declarative language to generate binary data parsers in C++ / C# / Go / Java / JavaScript
+    / Lua / Nim / Perl / PHP / Python / Ruby / Rust'
+  inference_impact:
+    en: Declarative .ksy format specifications generating deterministic binary parsers across languages.
+    pt_BR: Especificacoes declarativas .ksy que geram parsers binarios deterministicos em varias linguagens.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: volatilityfoundation--volatility3
+  full_name: volatilityfoundation/volatility3
+  owner: volatilityfoundation
+  repo: volatility3
+  url: https://github.com/volatilityfoundation/volatility3
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - python
+  language: Python
+  license: NOASSERTION
+  stars: 4730
+  forks: 0
+  size_kb: 9686
+  pushed_at: '2026-12-28'
+  default_branch: develop
+  archived: false
+  last_verified: '2026-12-28'
+  description: Volatility 3.0 development
+  inference_impact:
+    en: Memory forensics framework for analyzing dumped process/OS RAM state.
+    pt_BR: Framework de forense de memoria para inspecao de dumps de processos e sistema operacional.
+  caution: ''
+- id: joxeankoret--diaphora
+  full_name: joxeankoret/diaphora
+  owner: joxeankoret
+  repo: diaphora
+  url: https://github.com/joxeankoret/diaphora
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - diffing
+  - triage
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - python
+  language: Python
+  license: AGPL-3.0
+  stars: 4500
+  forks: 425
+  size_kb: 19906
+  pushed_at: '2026-11-25'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Diaphora, the most advanced Free and Open Source program diffing tool.
+  inference_impact:
+    en: Open-source binary diffing tool for patch diffing and porting recovered symbols across versions.
+    pt_BR: Ferramenta open-source de binary diffing para comparar patches e portar simbolos entre versoes.
+  caution: ''
+- id: mandiant--flare-floss
+  full_name: mandiant/flare-floss
+  owner: mandiant
+  repo: flare-floss
+  url: https://github.com/mandiant/flare-floss
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  - unpack
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - deobfuscation
+  - flare
+  - gsoc-2026
+  - malware
+  - malware-analysis
+  - python
+  - strings
+  language: Python
+  license: Apache-2.0
+  stars: 4281
+  forks: 565
+  size_kb: 26187
+  pushed_at: '2026-12-23'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: FLARE Obfuscated String Solver - Automatically extract obfuscated strings from malware.
+  inference_impact:
+    en: Automatically extracts static, stack, tight, and decoded obfuscated strings.
+    pt_BR: Extrai automaticamente strings estaticas, de pilha, compactas e ofuscadas/decodificadas.
+  caution: ''
+- id: lifting-bits--remill
+  full_name: lifting-bits/remill
+  owner: lifting-bits
+  repo: remill
+  url: https://github.com/lifting-bits/remill
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - c++
+  language: C++
+  license: Apache-2.0
+  stars: 1969
+  forks: 0
+  size_kb: 10638
+  pushed_at: '2026-11-10'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Library for lifting machine code to LLVM bitcode
+  inference_impact:
+    en: Lifts machine code to LLVM bitcode so compiler optimization passes simplify obfuscation.
+    pt_BR: Eleva codigo de maquina para LLVM bitcode permitindo que otimizacoes do LLVM simplifiquem ofuscacao.
+  caution: ''
+- id: qbdi--qbdi
+  full_name: QBDI/QBDI
+  owner: QBDI
+  repo: QBDI
+  url: https://github.com/QBDI/QBDI
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - runtime
+  - triage
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - c++
+  language: C++
+  license: NOASSERTION
+  stars: 1850
+  forks: 0
+  size_kb: 4683
+  pushed_at: '2026-12-18'
+  default_branch: dev-next
+  archived: false
+  last_verified: '2026-12-28'
+  description: A Dynamic Binary Instrumentation framework based on LLVM.
+  inference_impact:
+    en: LLVM-based dynamic binary instrumentation for runtime instruction/memory tracing.
+    pt_BR: Instrumentacao binaria dinamica baseada em LLVM para rastreamento de instrucoes e memoria.
+  caution: ''
+- id: hexrayssa--goomba
+  full_name: HexRaysSA/goomba
+  owner: HexRaysSA
+  repo: goomba
+  url: https://github.com/HexRaysSA/goomba
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - deobfuscate
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - c++
+  language: C++
+  license: NONE
+  stars: 702
+  forks: 0
+  size_kb: 118
+  pushed_at: '2026-12-27'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: gooMBA is a Hex-Rays Decompiler plugin to simplify Mixed Boolean-Arithmetic (MBA) expressions
+  inference_impact:
+    en: Simplifies Mixed Boolean-Arithmetic (MBA) obfuscation expressions in decompiled code.
+    pt_BR: Simplifica expressoes ofuscadas Mixed Boolean-Arithmetic (MBA) em codigo descompilado.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: ergrelet--resym
+  full_name: ergrelet/resym
+  owner: ergrelet
+  repo: resym
+  url: https://github.com/ergrelet/resym
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  - type-recovery
+  - unpack
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - cli
+  - cross-platform
+  - diff
+  - gui
+  - linux
+  - ntoskrnl
+  - rust
+  language: Rust
+  license: Apache-2.0
+  stars: 378
+  forks: 33
+  size_kb: 5125
+  pushed_at: '2025-02-09'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Cross-platform tool that allows browsing and extracting C and C++ type declarations from PDB files.
+  inference_impact:
+    en: Extracts exact C/C++ type definitions from PDB symbol files.
+    pt_BR: Extrai definicoes exatas de tipos C/C++ a partir de arquivos de simbolos PDB.
+  caution: ''
+- id: quarkslab--quokka
+  full_name: quarkslab/quokka
+  owner: quarkslab
+  repo: quokka
+  url: https://github.com/quarkslab/quokka
+  category: analysis-diffing
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - protocol
+  - triage
+  - type-recovery
+  targets:
+  - android-apk
+  - native
+  - protocols-tls
+  tags:
+  - analysis-diffing
+  - binary-exporter
+  - binexport
+  - ida-plugin
+  - python
+  - reverse-engineering
+  language: Python
+  license: Apache-2.0
+  stars: 232
+  forks: 21
+  size_kb: 23677
+  pushed_at: '2026-12-21'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Quokka: A Fast and Accurate Binary Exporter'
+  inference_impact:
+    en: Fast, accurate binary exporter into structured protobufs for downstream analysis and AI indexing.
+    pt_BR: Exportador binario rapido e preciso para analise posterior e indexacao por IA.
+  caution: ''
+- id: werwolv--imhex
+  full_name: WerWolv/ImHex
+  owner: WerWolv
+  repo: ImHex
+  url: https://github.com/WerWolv/ImHex
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  - type-recovery
+  targets:
+  - all
+  tags:
+  - analysis-diffing
+  - analyzer
+  - binary-analysis
+  - c++
+  - c-plus-plus
+  - cpp
+  - cybersecurity
+  - dark-mode
+  language: C++
+  license: GPL-2.0
+  stars: 56483
+  forks: 2680
+  size_kb: 56004
+  pushed_at: '2026-12-22'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working
+    at 3 AM.
+  inference_impact:
+    en: Hex editor with C++-like pattern language for structured binary inspection.
+    pt_BR: Editor hexadecimal com linguagem de padroes para inspecao estruturada.
+  caution: ''
+- id: horsicq--detect-it-easy
+  full_name: horsicq/Detect-It-Easy
+  owner: horsicq
+  repo: Detect-It-Easy
+  url: https://github.com/horsicq/Detect-It-Easy
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  - type-recovery
+  targets:
+  - ios-macos
+  tags:
+  - analysis-diffing
+  - binary-analysis
+  - debugger
+  - detect
+  - detector
+  - disassembler
+  - elf
+  - javascript
+  language: JavaScript
+  license: MIT
+  stars: 12247
+  forks: 1035
+  size_kb: 35142
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Program for determining types of files for Windows, Linux and MacOS.
+  inference_impact:
+    en: Identifies compilers, packers, protectors, linkers, and file formats before deep analysis.
+    pt_BR: Identifica compiladores, packers, protetores e formatos antes da analise profunda.
+  caution: ''
+- id: unicorn-engine--unicorn
+  full_name: unicorn-engine/unicorn
+  owner: unicorn-engine
+  repo: unicorn
+  url: https://github.com/unicorn-engine/unicorn
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - arm
+  - arm64
+  - c
+  - cpu
+  - cpu-emulator
+  - emulator
+  - framework
+  language: C
+  license: GPL-2.0
+  stars: 9710
+  forks: 1634
+  size_kb: 20205
+  pushed_at: '2026-11-10'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore,
+    X86)
+  inference_impact:
+    en: Lightweight multi-arch CPU emulator based on QEMU.
+    pt_BR: Emulador leve de CPU multi-arquitetura baseado em QEMU.
+  caution: ''
+- id: angr--angr
+  full_name: angr/angr
+  owner: angr
+  repo: angr
+  url: https://github.com/angr/angr
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - symbolic
+  - triage
+  - type-recovery
+  targets:
+  - native
+  - python-packaged
+  tags:
+  - analysis
+  - analysis-diffing
+  - angr
+  - binary
+  - python
+  language: Python
+  license: BSD-2-Clause
+  stars: 9572
+  forks: 1303
+  size_kb: 102880
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: A powerful and user-friendly binary analysis platform!
+  inference_impact:
+    en: Static CFG + concolic/symbolic execution platform in Python.
+    pt_BR: Plataforma Python de CFG estatico e execucao simbolica/concolica.
+  caution: Large repository; use shallow clone (--depth 1) if mirroring locally.
+- id: capstone-engine--capstone
+  full_name: capstone-engine/capstone
+  owner: capstone-engine
+  repo: capstone
+  url: https://github.com/capstone-engine/capstone
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - native
+  - wasm
+  tags:
+  - analysis-diffing
+  - arm
+  - arm64
+  - bpf
+  - c
+  - disassembler
+  - ethereum
+  - framework
+  language: C
+  license: NONE
+  stars: 9308
+  forks: 1775
+  size_kb: 73406
+  pushed_at: '2026-12-25'
+  default_branch: next
+  archived: false
+  last_verified: '2026-12-28'
+  description: Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, Ethereum VM, HPPA,
+    LoongArch, M68K, M680X, Mips, MOS65XX, PPC, RISC-V(rv32G/rv64G), SH, Sparc, SystemZ, TMS320C64X, TriCore, Webassembly,
+    XCore and X86.
+  inference_impact:
+    en: Multi-architecture disassembly framework.
+    pt_BR: Framework de disassembly multi-arquitetura.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: qilingframework--qiling
+  full_name: qilingframework/qiling
+  owner: qilingframework
+  repo: qiling
+  url: https://github.com/qilingframework/qiling
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis
+  - analysis-diffing
+  - binary
+  - cross-architecture
+  - emulator
+  - framework
+  - malware
+  - python
+  language: Python
+  license: GPL-2.0
+  stars: 6223
+  forks: 810
+  size_kb: 75949
+  pushed_at: '2026-10-23'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: A True Instrumentable Binary Emulation Framework
+  inference_impact:
+    en: OS-level cross-platform binary emulation framework built on Unicorn.
+    pt_BR: Framework de emulacao binaria em nivel de SO baseado em Unicorn.
+  caution: ''
+- id: lief-project--lief
+  full_name: lief-project/LIEF
+  owner: lief-project
+  repo: LIEF
+  url: https://github.com/lief-project/LIEF
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - go-rust
+  - ios-macos
+  - native
+  - python-packaged
+  tags:
+  - analysis-diffing
+  - android
+  - art
+  - binary-analysis
+  - c++
+  - dex
+  - elf
+  - executable-formats
+  language: C++
+  license: Apache-2.0
+  stars: 5722
+  forks: 778
+  size_kb: 126961
+  pushed_at: '2026-12-27'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: LIEF - Library to Instrument Executable Formats (C++, Python, Rust)
+  inference_impact:
+    en: C++/Python/Rust library to parse and instrument PE, ELF, and Mach-O executables.
+    pt_BR: Biblioteca C++/Python/Rust para parsear e instrumentar binarios PE, ELF e Mach-O.
+  caution: Large repository; use shallow clone (--depth 1) if mirroring locally.
+- id: jonathansalwan--triton
+  full_name: JonathanSalwan/Triton
+  owner: JonathanSalwan
+  repo: Triton
+  url: https://github.com/JonathanSalwan/Triton
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - symbolic
+  - triage
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - binary-analysis
+  - binary-translation
+  - c++
+  - deobfuscation
+  - dynamic-analysis
+  - emulator
+  - instruction-semantics
+  language: C++
+  license: Apache-2.0
+  stars: 4410
+  forks: 609
+  size_kb: 60169
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your
+    reverse engineering, perform software verification or just emulate code.
+  inference_impact:
+    en: Dynamic binary analysis library with taint tracking, AST lifting, and symbolic execution.
+    pt_BR: Biblioteca de analise binaria dinamica com taint, AST e execucao simbolica.
+  caution: ''
+- id: cea-sec--miasm
+  full_name: cea-sec/miasm
+  owner: cea-sec
+  repo: miasm
+  url: https://github.com/cea-sec/miasm
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - symbolic
+  - triage
+  - type-recovery
+  targets:
+  - native
+  - python-packaged
+  tags:
+  - analysis-diffing
+  - assembler
+  - disassembler
+  - emulator
+  - hacktoberfest
+  - intermediate-representation
+  - python
+  language: Python
+  license: GPL-2.0
+  stars: 4042
+  forks: 501
+  size_kb: 17318
+  pushed_at: '2026-11-03'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Reverse engineering framework in Python
+  inference_impact:
+    en: Python RE framework with IR, JIT emulation, and symbolic execution.
+    pt_BR: Framework de ER em Python com IR, emulacao JIT e execucao simbolica.
+  caution: ''
+- id: lifting-bits--mcsema
+  full_name: lifting-bits/mcsema
+  owner: lifting-bits
+  repo: mcsema
+  url: https://github.com/lifting-bits/mcsema
+  category: analysis-diffing
+  tier: extra
+  status: archived
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - c++
+  language: C++
+  license: AGPL-3.0
+  stars: 2795
+  forks: 0
+  size_kb: 161741
+  pushed_at: '2022-04-26'
+  default_branch: master
+  archived: true
+  last_verified: '2026-12-28'
+  description: Framework for lifting x86, amd64, aarch64, sparc32, and sparc64 program binaries to LLVM bitcode
+  inference_impact:
+    en: Translates program binaries to LLVM bitcode.
+    pt_BR: Traduz binarios completos para LLVM bitcode.
+  caution: Archived upstream; keep for historical reference only.
+- id: keystone-engine--keystone
+  full_name: keystone-engine/keystone
+  owner: keystone-engine
+  repo: keystone
+  url: https://github.com/keystone-engine/keystone
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - c++
+  language: C++
+  license: GPL-2.0
+  stars: 2681
+  forks: 0
+  size_kb: 32616
+  pushed_at: '2026-11-08'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Keystone assembler framework: Core (Arm, Arm64, Hexagon, Mips, PowerPC, Sparc, SystemZ & X86) +
+    bindings'
+  inference_impact:
+    en: Multi-architecture assembler framework.
+    pt_BR: Framework de assembly multi-arquitetura.
+  caution: ''
+- id: virustotal--yara-x
+  full_name: VirusTotal/yara-x
+  owner: VirusTotal
+  repo: yara-x
+  url: https://github.com/VirusTotal/yara-x
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  targets:
+  - go-rust
+  tags:
+  - analysis-diffing
+  - rust
+  language: Rust
+  license: BSD-3-Clause
+  stars: 1447
+  forks: 187
+  size_kb: 71270
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A rewrite of YARA in Rust.
+  inference_impact:
+    en: Rust rewrite of YARA for fast signature/pattern matching across binaries.
+    pt_BR: Reescrita do YARA em Rust para deteccao rapida de padroes e assinaturas.
+  caution: ''
+- id: angr--angr-management
+  full_name: angr/angr-management
+  owner: angr
+  repo: angr-management
+  url: https://github.com/angr/angr-management
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - symbolic
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - angr
+  - hacktoberfest
+  - program-analysis
+  - python
+  language: Python
+  license: BSD-2-Clause
+  stars: 1219
+  forks: 137
+  size_kb: 19333
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: The official angr GUI.
+  inference_impact:
+    en: Official GUI for angr.
+    pt_BR: Interface grafica oficial do angr.
+  caution: ''
+- id: mrphrazer--msynth
+  full_name: mrphrazer/msynth
+  owner: mrphrazer
+  repo: msynth
+  url: https://github.com/mrphrazer/msynth
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - deobfuscate
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - python
+  language: Python
+  license: GPL-2.0
+  stars: 400
+  forks: 33
+  size_kb: 91226
+  pushed_at: '2026-09-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Code deobfuscation framework to simplify Mixed Boolean-Arithmetic (MBA) expressions
+  inference_impact:
+    en: Synthesizes and simplifies obfuscated Mixed Boolean-Arithmetic (MBA) expressions.
+    pt_BR: Simplifica e sintetiza expressoes MBA ofuscadas.
+  caution: ''
+- id: lifting-bits--anvill
+  full_name: lifting-bits/anvill
+  owner: lifting-bits
+  repo: anvill
+  url: https://github.com/lifting-bits/anvill
+  category: analysis-diffing
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - llvm
+  language: LLVM
+  license: AGPL-3.0
+  stars: 395
+  forks: 0
+  size_kb: 74646
+  pushed_at: '2024-09-03'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: anvill forges beautiful LLVM bitcode out of raw machine code
+  inference_impact:
+    en: Lifts machine code functions to LLVM IR for type/dataflow recovery.
+    pt_BR: Eleva funcoes em codigo de maquina para LLVM IR.
+  caution: ''
+- id: google--bindiff
+  full_name: google/bindiff
+  owner: google
+  repo: bindiff
+  url: https://github.com/google/bindiff
+  category: analysis-diffing
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - diffing
+  - triage
+  targets:
+  - native
+  tags:
+  - analysis-diffing
+  - bindiff
+  - binexport
+  - c-plus-plus
+  - diffing
+  - ida-plugin
+  - ida-pro
+  - java
+  language: Java
+  license: Apache-2.0
+  stars: 3277
+  forks: 249
+  size_kb: 324862
+  pushed_at: '2026-12-16'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Quickly find differences and similarities in disassembled code
+  inference_impact:
+    en: Google binary diffing engine (large repo; prefer official release).
+    pt_BR: Motor de binary diffing do Google (preferir release oficial).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: dynamorio--dynamorio
+  full_name: DynamoRIO/dynamorio
+  owner: DynamoRIO
+  repo: dynamorio
+  url: https://github.com/DynamoRIO/dynamorio
+  category: analysis-diffing
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - all
+  tags:
+  - analysis-diffing
+  - c
+  language: C
+  license: NOASSERTION
+  stars: 3234
+  forks: 0
+  size_kb: 131015
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Dynamic Instrumentation Tool Platform
+  inference_impact:
+    en: Dynamic binary instrumentation platform.
+    pt_BR: Plataforma de instrumentacao binaria dinamica.
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: google--binexport
+  full_name: google/binexport
+  owner: google
+  repo: binexport
+  url: https://github.com/google/binexport
+  category: analysis-diffing
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - diffing
+  - protocol
+  - triage
+  targets:
+  - native
+  - protocols-tls
+  tags:
+  - analysis-diffing
+  - binary-ninja
+  - binary-ninja-plugin
+  - bindiff
+  - binexport
+  - binnavi
+  - c++
+  - c-plus-plus
+  language: C++
+  license: Apache-2.0
+  stars: 1227
+  forks: 251
+  size_kb: 291305
+  pushed_at: '2026-12-04'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Export disassemblies into Protocol Buffers
+  inference_impact:
+    en: Disassembly protobuf exporter for BinDiff (large repo).
+    pt_BR: Exportador protobuf para BinDiff (repo grande).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.

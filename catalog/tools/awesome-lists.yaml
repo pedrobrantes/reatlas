@@ -1,0 +1,692 @@
+schema_version: '1.0'
+category: awesome-lists
+tools:
+- id: wtsxdev--reverse-engineering
+  full_name: wtsxDev/reverse-engineering
+  owner: wtsxDev
+  repo: reverse-engineering
+  url: https://github.com/wtsxDev/reverse-engineering
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  tags:
+  - awesome-lists
+  language: unknown
+  license: NONE
+  stars: 10888
+  forks: 1237
+  size_kb: 34
+  pushed_at: '2023-07-29'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: List of awesome reverse engineering resources
+  inference_impact:
+    en: Classic concise list of foundational RE references and tooling.
+    pt_BR: Lista classica e concisa de referencias e ferramentas fundamentais de ER.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: alphaseclab--awesome-reverse-engineering
+  full_name: alphaSeclab/awesome-reverse-engineering
+  owner: alphaSeclab
+  repo: awesome-reverse-engineering
+  url: https://github.com/alphaSeclab/awesome-reverse-engineering
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  - android-apk
+  - firmware-iot
+  - ios-macos
+  tags:
+  - android-security
+  - angr
+  - apk-analysis
+  - awesome-lists
+  - binaryninja
+  - binnavi
+  - cuckoo
+  language: unknown
+  license: NONE
+  stars: 5265
+  forks: 924
+  size_kb: 1314
+  pushed_at: '2021-09-01'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iOS/IoT) And Every
+    Aspect! (More than 3500 open source tools and 2300 posts&videos)
+  inference_impact:
+    en: Historical multi-platform RE reference index (Windows, Linux, macOS, Android, iOS, IoT).
+    pt_BR: Indice historico multiplataforma de referencia em ER (Windows, Linux, macOS, Android, iOS, IoT).
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: reacher-z--awesome-rea
+  full_name: reacher-z/Awesome-REA
+  owner: reacher-z
+  repo: Awesome-REA
+  url: https://github.com/reacher-z/Awesome-REA
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - knowledge
+  - prior-work
+  - protocol
+  targets:
+  - all
+  - firmware-iot
+  - protocols-tls
+  tags:
+  - agent-skills
+  - ai-agents
+  - android-reverse-engineering
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - awesome-resources
+  - python
+  language: Python
+  license: MIT
+  stars: 4307
+  forks: 626
+  size_kb: 135348
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware
+    and protocols. Source-reviewed, English and Chinese.
+  inference_impact:
+    en: Large catalog of RE tools, case studies, and academic papers for websites, games, apps, and binaries.
+    pt_BR: Catalogo amplo de ferramentas, estudos de caso e artigos de engenharia reversa para sites, jogos, apps
+      e binarios.
+  caution: Large repository; use shallow clone (--depth 1) if mirroring locally.
+- id: user1342--awesome-android-reverse-engineering
+  full_name: user1342/Awesome-Android-Reverse-Engineering
+  owner: user1342
+  repo: Awesome-Android-Reverse-Engineering
+  url: https://github.com/user1342/Awesome-Android-Reverse-Engineering
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  - android-apk
+  tags:
+  - android
+  - application-security
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - crackmes
+  - ctfs
+  language: unknown
+  license: MIT
+  stars: 2827
+  forks: 303
+  size_kb: 127
+  pushed_at: '2025-07-08'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A curated list of awesome Android Reverse Engineering training, resources, and tools.
+  inference_impact:
+    en: Curated Android RE tools, training material, and methodology references.
+    pt_BR: Ferramentas, treinamentos e referencias de metodologia para engenharia reversa Android.
+  caution: ''
+- id: morluto--awesome-reverse-engineering
+  full_name: morluto/awesome-reverse-engineering
+  owner: morluto
+  repo: awesome-reverse-engineering
+  url: https://github.com/morluto/awesome-reverse-engineering
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - knowledge
+  - prior-work
+  - protocol
+  targets:
+  - all
+  - android-apk
+  - firmware-iot
+  - protocols-tls
+  tags:
+  - agent-skills
+  - ai-agents
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - binary-analysis
+  - blood
+  - python
+  language: Python
+  license: CC0-1.0
+  stars: 2738
+  forks: 582
+  size_kb: 2123
+  pushed_at: '2026-12-22'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and
+    protocols.
+  inference_impact:
+    en: Curated index of RE tools and learning resources across binaries, apps, firmware, and protocols (paired
+      with REA).
+    pt_BR: Indice curado de ferramentas e guias de engenharia reversa para binarios, apps, firmware e protocolos
+      (mantido junto ao REA).
+  caution: ''
+- id: alexgaoth--awesome-reverse-engineered
+  full_name: alexgaoth/awesome-reverse-engineered
+  owner: alexgaoth
+  repo: awesome-reverse-engineered
+  url: https://github.com/alexgaoth/awesome-reverse-engineered
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - knowledge
+  - prior-work
+  - protocol
+  targets:
+  - all
+  - android-apk
+  - protocols-tls
+  tags:
+  - agent-skills
+  - ai-agents
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - claude-code
+  - decompilation
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 1991
+  forks: 306
+  size_kb: 96690
+  pushed_at: '2026-12-27'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps,
+    APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed
+    nightly.
+  inference_impact:
+    en: Index of 17,000+ already reverse-engineered protocols, APIs, apps, and devices — prevents reinventing prior
+      RE work.
+    pt_BR: Indice com mais de 17.000 protocolos, APIs, apps e dispositivos ja revertidos — evita refazer trabalho
+      existente.
+  caution: ''
+- id: scadastrangelove--awesome-ai-security-tools
+  full_name: scadastrangelove/awesome-ai-security-tools
+  owner: scadastrangelove
+  repo: awesome-ai-security-tools
+  url: https://github.com/scadastrangelove/awesome-ai-security-tools
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  tags:
+  - agentic-ai
+  - agents
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - llm
+  - python
+  language: Python
+  license: NOASSERTION
+  stars: 1839
+  forks: 729
+  size_kb: 1353
+  pushed_at: '2026-12-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity
+    — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence,
+    SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.
+  inference_impact:
+    en: Catalog of public-source and research AI-assisted security and RE tools.
+    pt_BR: Catalogo de ferramentas publicas e de pesquisa de seguranca e ER assistidas por IA.
+  caution: ''
+- id: hacke-rc--awesome-reversing
+  full_name: HACKE-RC/awesome-reversing
+  owner: HACKE-RC
+  repo: awesome-reversing
+  url: https://github.com/HACKE-RC/awesome-reversing
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  - type-recovery
+  targets:
+  - all
+  tags:
+  - awesome-lists
+  language: unknown
+  license: NONE
+  stars: 1586
+  forks: 113
+  size_kb: 59
+  pushed_at: '2025-03-18'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A collection of resources to learn Reverse Engineering from start!
+  inference_impact:
+    en: Structured beginner-to-intermediate RE learning path and references.
+    pt_BR: Trilha estruturada de aprendizado e referencias de ER.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: aishihzong--awesome-reverse-engineer-anything
+  full_name: AIshihzong/awesome-reverse-engineer-anything
+  owner: AIshihzong
+  repo: awesome-reverse-engineer-anything
+  url: https://github.com/AIshihzong/awesome-reverse-engineer-anything
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  - android-apk
+  - native
+  tags:
+  - ai-agents
+  - ai-reverse-engineering
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - case-studies
+  - claude-code
+  - python
+  language: Python
+  license: CC0-1.0
+  stars: 1488
+  forks: 310
+  size_kb: 767
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA,
+    Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which
+    ones really used REA. Unofficial, bilingual, every case checked.'
+  inference_impact:
+    en: Curated AI-driven REA case studies showing concrete evidence workflows across real software targets.
+    pt_BR: Estudos de caso curados de REA com IA demonstrando fluxos reais de coleta de evidencias em softwares.
+  caution: ''
+- id: reversingid--awesome-reversing
+  full_name: ReversingID/Awesome-Reversing
+  owner: ReversingID
+  repo: Awesome-Reversing
+  url: https://github.com/ReversingID/Awesome-Reversing
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  - unpack
+  targets:
+  - all
+  tags:
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - hacktoberfest
+  - reverse-engineering
+  language: unknown
+  license: CC0-1.0
+  stars: 779
+  forks: 107
+  size_kb: 59
+  pushed_at: '2026-05-27'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: A curated list of awesome reverse engineering resources for various topics
+  inference_impact:
+    en: Categorized RE resources covering formats, packers, unpacking, and analysis.
+    pt_BR: Recursos categorizados de ER cobrindo formatos, packers, unpacking e analise.
+  caution: ''
+- id: songshikang0111--awesome-rea-cases
+  full_name: songshikang0111/awesome-REA-cases
+  owner: songshikang0111
+  repo: awesome-REA-cases
+  url: https://github.com/songshikang0111/awesome-REA-cases
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  tags:
+  - ai
+  - awesome-list
+  - awesome-lists
+  - python
+  - rea
+  - reverse-engineering
+  language: Python
+  license: MIT
+  stars: 553
+  forks: 85
+  size_kb: 86687
+  pushed_at: '2026-12-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A curated collection of REA and AI-assisted reverse engineering cases, projects, and ideas. Updated
+    every four hours.
+  inference_impact:
+    en: Collection of REA and AI-assisted RE case studies, patterns, and project breakdowns.
+    pt_BR: Colecao de casos praticos, padroes e analises de engenharia reversa assistida por IA e REA.
+  caution: ''
+- id: zhuyansen--awesome-ai-reverse-engineering
+  full_name: zhuyansen/awesome-ai-reverse-engineering
+  owner: zhuyansen
+  repo: awesome-ai-reverse-engineering
+  url: https://github.com/zhuyansen/awesome-ai-reverse-engineering
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - knowledge
+  - prior-work
+  - runtime
+  targets:
+  - all
+  - android-apk
+  - native
+  tags:
+  - agent-skills
+  - awesome
+  - awesome-list
+  - awesome-lists
+  - decompiler
+  - ghidra
+  - ida-pro
+  - mcp
+  language: unknown
+  license: NOASSERTION
+  stars: 217
+  forks: 54
+  size_kb: 142
+  pushed_at: '2026-12-27'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Open-source AI reverse engineering tools for coding agents: Ghidra MCP, IDA Pro MCP, jadx, Frida,
+    skills and REA. 122 repos, each read and security-graded. EN + 中文.'
+  inference_impact:
+    en: Security-graded index of open-source AI RE tools, MCP servers, and agent skills.
+    pt_BR: Indice com avaliacao de seguranca de ferramentas open-source de ER com IA, servidores MCP e skills para
+      agentes.
+  caution: ''
+- id: crowdere--awesome-re-mcp
+  full_name: crowdere/Awesome-RE-MCP
+  owner: crowdere
+  repo: Awesome-RE-MCP
+  url: https://github.com/crowdere/Awesome-RE-MCP
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - knowledge
+  - prior-work
+  - protocol
+  targets:
+  - all
+  - protocols-tls
+  tags:
+  - awesome-lists
+  - mcp
+  language: unknown
+  license: NONE
+  stars: 180
+  forks: 31
+  size_kb: 32
+  pushed_at: '2025-07-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A curated list of reverse engineering tools with MCP servers
+  inference_impact:
+    en: Directory of reverse-engineering tools exposing Model Context Protocol (MCP) servers.
+    pt_BR: Diretorio de ferramentas de engenharia reversa que expoem servidores MCP.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: ram-elgov--awesome-llm-reverse-engineering
+  full_name: ram-elgov/awesome-llm-reverse-engineering
+  owner: ram-elgov
+  repo: awesome-llm-reverse-engineering
+  url: https://github.com/ram-elgov/awesome-llm-reverse-engineering
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  tags:
+  - awesome-lists
+  language: unknown
+  license: NONE
+  stars: 56
+  forks: 14
+  size_kb: 14
+  pushed_at: '2025-07-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A curated list of tools, papers, datasets, and resources that leverage Large Language Models (LLMs)
+    for reverse engineering, decompilation, binary analysis, and cybersecurity research.
+  inference_impact:
+    en: Academic papers, datasets, benchmarks, and tools at the intersection of LLMs and binary analysis.
+    pt_BR: Artigos academicos, datasets, benchmarks e ferramentas na intersecao entre LLMs e analise de binarios.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: jammyfu--reverse-engineering-atlas
+  full_name: jammyfu/reverse-engineering-atlas
+  owner: jammyfu
+  repo: reverse-engineering-atlas
+  url: https://github.com/jammyfu/reverse-engineering-atlas
+  category: awesome-lists
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - ir-lift
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  - firmware-iot
+  tags:
+  - ai-agents
+  - awesome-lists
+  - curated-list
+  - decompilation
+  - firmware-analysis
+  - frida
+  - game-preservation
+  - python
+  language: Python
+  license: CC0-1.0
+  stars: 43
+  forks: 7
+  size_kb: 41415
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Find existing work before reversing your own: a cross-platform map of game decompilations, app reimplementations,
+    firmware and analysis tools.'
+  inference_impact:
+    en: Cross-platform atlas of existing decompilations and RE projects to consult before analyzing from scratch.
+    pt_BR: Atlas multiplataforma de descompilacoes e projetos de ER existentes para consulta previa.
+  caution: ''
+- id: the-art-of-hacking--h4cker
+  full_name: The-Art-of-Hacking/h4cker
+  owner: The-Art-of-Hacking
+  repo: h4cker
+  url: https://github.com/The-Art-of-Hacking/h4cker
+  category: awesome-lists
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  tags:
+  - ai
+  - ai-security
+  - artificial-intelligence
+  - awesome-list
+  - awesome-lists
+  - cybersecurity
+  - jupyter-notebook
+  language: Jupyter Notebook
+  license: MIT
+  stars: 30829
+  forks: 5526
+  size_kb: 156732
+  pushed_at: '2026-12-27'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related
+    to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability
+    research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org'
+  inference_impact:
+    en: Extensive security/RE resource repository (large repo).
+    pt_BR: Repositorio extenso de recursos de seguranca e ER (repo grande).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: mytechnotalent--reverse-engineering
+  full_name: mytechnotalent/Reverse-Engineering
+  owner: mytechnotalent
+  repo: Reverse-Engineering
+  url: https://github.com/mytechnotalent/Reverse-Engineering
+  category: awesome-lists
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  targets:
+  - all
+  - native
+  tags:
+  - arm
+  - assembly
+  - assembly-language
+  - assembly-language-programming
+  - avr
+  - awesome-lists
+  - c
+  language: Assembly
+  license: Apache-2.0
+  stars: 15448
+  forks: 1444
+  size_kb: 350945
+  pushed_at: '2026-12-27'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR
+    and 32-bit RISC-V architectures.
+  inference_impact:
+    en: Free multi-architecture RE tutorial covering x86/x64/ARM (large repo).
+    pt_BR: Tutorial gratuito multi-arquitetura cobrindo x86/x64/ARM (repo grande).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: owasp--mastg
+  full_name: OWASP/mastg
+  owner: OWASP
+  repo: mastg
+  url: https://github.com/OWASP/mastg
+  category: awesome-lists
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - prior-work
+  - verify
+  targets:
+  - all
+  - android-apk
+  tags:
+  - android
+  - android-application
+  - awesome-lists
+  - compliancy-checklist
+  - dynamic-analysis
+  - hacking
+  - ios
+  - python
+  language: Python
+  license: CC-BY-SA-4.0
+  stars: 13436
+  forks: 2887
+  size_kb: 446489
+  pushed_at: '2026-12-21'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile
+    app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile
+    Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.
+  inference_impact:
+    en: Comprehensive OWASP Mobile Application Security Testing Guide (large repo).
+    pt_BR: Guia completo OWASP MASTG para seguranca e ER mobile (repo grande).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.

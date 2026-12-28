@@ -1,0 +1,313 @@
+schema_version: '1.0'
+category: skills
+tools:
+- id: zhaoxuya520--reverse-skill
+  full_name: zhaoxuya520/reverse-skill
+  owner: zhaoxuya520
+  repo: reverse-skill
+  url: https://github.com/zhaoxuya520/reverse-skill
+  category: skills
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - knowledge
+  - orchestrate
+  targets:
+  - native
+  tags:
+  - powershell
+  - skills
+  language: PowerShell
+  license: MIT
+  stars: 46963
+  forks: 7099
+  size_kb: 3118
+  pushed_at: '2026-12-20'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered
+    routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor,
+    Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor
+    / Cline 等代码 AI 客户端
+  inference_impact:
+    en: High-star RE/security skill router pack — read as reference patterns (do not run scripts blindly).
+    pt_BR: Pacote roteador de skills de ER/seguranca — ler como referencia (nao executar scripts sem revisao).
+  caution: High-velocity third-party skill router pack; read as reference only and audit scripts before running.
+- id: ljagiello--ctf-skills
+  full_name: ljagiello/ctf-skills
+  owner: ljagiello
+  repo: ctf-skills
+  url: https://github.com/ljagiello/ctf-skills
+  category: skills
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - orchestrate
+  - type-recovery
+  targets:
+  - all
+  tags:
+  - agent-skills
+  - claude-code
+  - claude-code-skills
+  - codex
+  - codex-cli
+  - ctf
+  - python
+  - skills
+  language: Python
+  license: MIT
+  stars: 3943
+  forks: 464
+  size_kb: 2973
+  pushed_at: '2026-12-24'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering,
+    forensics, OSINT, and more
+  inference_impact:
+    en: Structured agent skills covering RE, crypto, binary pwn, web, and forensics.
+    pt_BR: Skills estruturadas cobrindo ER, criptografia, pwn, web e forense.
+  caution: ''
+- id: index-login--mobilere-skill
+  full_name: index-login/MobileRE-Skill
+  owner: index-login
+  repo: MobileRE-Skill
+  url: https://github.com/index-login/MobileRE-Skill
+  category: skills
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - knowledge
+  - orchestrate
+  - runtime
+  - type-recovery
+  - unpack
+  targets:
+  - android-apk
+  - native
+  tags:
+  - agent-skills
+  - ai-agent
+  - android-security
+  - anti-debug
+  - dex
+  - dynamic-instrumentation
+  - javascript
+  - mcp
+  - skills
+  language: JavaScript
+  license: MIT
+  stars: 319
+  forks: 86
+  size_kb: 2238
+  pushed_at: '2026-11-08'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: AI Agent 驱动的移动端逆向技能集：Frida hook、一键脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。AI-agent skill system for
+    mobile reverse engineering.
+  inference_impact:
+    en: Mobile RE skill system covering Frida hooks, unpacking, anti-detection, DEX dump, and Ghidra symbol recovery.
+    pt_BR: 'Sistema de skills mobile: Frida, unpacking, anti-deteccao, dump de DEX e recuperacao de simbolos.'
+  caution: ''
+- id: dariushoule--x64dbg-skills
+  full_name: dariushoule/x64dbg-skills
+  owner: dariushoule
+  repo: x64dbg-skills
+  url: https://github.com/dariushoule/x64dbg-skills
+  category: skills
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - orchestrate
+  - runtime
+  targets:
+  - native
+  tags:
+  - claude-code
+  - mcp
+  - python
+  - skills
+  - x64dbg
+  language: Python
+  license: MIT
+  stars: 221
+  forks: 23
+  size_kb: 68
+  pushed_at: '2026-03-13'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Claude Code plugin providing skills for x64dbg debugger automation
+  inference_impact:
+    en: Debugger automation skills including full debuggee state snapshots for offline analysis.
+    pt_BR: Skills de automacao de debugger incluindo snapshots completos de estado para analise offline.
+  caution: ''
+- id: fausto-404--ai-mobile-reverse-skills
+  full_name: Fausto-404/ai-mobile-reverse-skills
+  owner: Fausto-404
+  repo: ai-mobile-reverse-skills
+  url: https://github.com/Fausto-404/ai-mobile-reverse-skills
+  category: skills
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - knowledge
+  - orchestrate
+  targets:
+  - android-apk
+  - native
+  tags:
+  - android-reverse-engineering
+  - burp
+  - ghhidra
+  - ida
+  - jadx
+  - mcp
+  - mobile-security
+  - python
+  - skills
+  language: Python
+  license: MIT
+  stars: 184
+  forks: 25
+  size_kb: 431
+  pushed_at: '2026-08-14'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 面向移动安全分析场景的 6 阶段总控 Skill。用于统一调度 APK 静态侦察、流量与代码对齐、SO/JNI 深度分析、加密与漏洞综合分析、验证设计与报告交付流程。支持 JADX MCP、Burp/Yakit
+    MCP、IDA/Ghidra MCP。
+  inference_impact:
+    en: 6-phase mobile RE orchestrator skill aligning static APK, traffic, SO/JNI, crypto, and verification.
+    pt_BR: Skill orquestradora de 6 fases alinhando APK estatico, trafego, SO/JNI, criptografia e verificacao.
+  caution: ''
+- id: haikow--claude-reverse-skills
+  full_name: haikow/claude-reverse-skills
+  owner: haikow
+  repo: claude-reverse-skills
+  url: https://github.com/haikow/claude-reverse-skills
+  category: skills
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - knowledge
+  - orchestrate
+  targets:
+  - android-apk
+  - native
+  tags:
+  - mcp
+  - powershell
+  - skills
+  language: PowerShell
+  license: NONE
+  stars: 146
+  forks: 34
+  size_kb: 191
+  pushed_at: '2026-06-30'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Claude Code 逆向工程 skill 集合 (apk/ida/radare2/js) + IDA MCP 接入，跨平台 Linux/Mac/Windows
+  inference_impact:
+    en: Multi-target RE skill set covering APK, IDA, radare2, and JS.
+    pt_BR: Conjunto de skills de ER cobrindo APK, IDA, radare2 e JS.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: encidxvii--claude-reverse-engineering-skill
+  full_name: EncidXVII/claude-reverse-engineering-skill
+  owner: EncidXVII
+  repo: claude-reverse-engineering-skill
+  url: https://github.com/EncidXVII/claude-reverse-engineering-skill
+  category: skills
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - knowledge
+  - orchestrate
+  targets:
+  - all
+  - android-apk
+  tags:
+  - agent-skills
+  - ai-agents
+  - android-reverse-engineering
+  - apk
+  - binary-analysis
+  - claude
+  - python
+  - skills
+  language: Python
+  license: NOASSERTION
+  stars: 133
+  forks: 25
+  size_kb: 632
+  pushed_at: '2026-12-11'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Reverse engineering skill for Claude Code and other AI coding agents.
+  inference_impact:
+    en: Cross-agent RE skill workflows for Claude Code, Codex, Cursor, and Gemini CLI.
+    pt_BR: Workflows de skill de ER multi-agente (Claude Code, Codex, Cursor, Gemini CLI).
+  caution: ''
+- id: rexray117--reverse-engineer-skill
+  full_name: Rexray117/Reverse-Engineer-Skill
+  owner: Rexray117
+  repo: Reverse-Engineer-Skill
+  url: https://github.com/Rexray117/Reverse-Engineer-Skill
+  category: skills
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - knowledge
+  - orchestrate
+  - unpack
+  targets:
+  - android-apk
+  - dotnet-jvm
+  - electron-js
+  - native
+  - wasm
+  tags:
+  - agent
+  - binary
+  - dsh
+  - dsh-plugin
+  - electron
+  - javascript
+  - rea
+  - skills
+  language: JavaScript
+  license: MIT
+  stars: 5
+  forks: 2
+  size_kb: 93
+  pushed_at: '2026-10-30'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Reverse Engineer · 逆向工程技能（REA 驱动）｜用 REA 对已编译产物做逆向工程并给出可核查结论——原生二进制（Hopper/Ghidra/IDA 伪代码、汇编、调用图、xref）、JavaScript/Electron
+    应用、.NET 程序集、Android APK 与设备、固件、WASM/EVM 字节码、SQLite、网络抓包、浏览器与进程运行时。当用户说"这个功能是怎么实现的/反编译看看/这个 exe、dll、so、apk、asar、wasm
+    里是什么/对比两个版本/还原这段算法/看看这个网页怎么做的"，或需要基于二进制证据（而非源码）下结论时激活。Reverse engineer binaries, Electron/JS apps, .NE
+  inference_impact:
+    en: REA-driven skill enforcing verifiable, evidence-backed conclusions on compiled artifacts.
+    pt_BR: Skill guiada por REA reforcando conclusoes verificaveis e apoiadas em evidencias.
+  caution: ''
