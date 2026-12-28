@@ -19,7 +19,7 @@
 
 <p align="center">
   <strong>Pare de jogar bytes crus e bundles ruidosos direto na janela de contexto de LLMs.</strong><br />
-  O REAtlas sintetiza <strong>187 repositorios verificados de engenharia reversa</strong> em um catalogo automantivel, roteador deterministico de alvos, API JSON no GitHub Pages, especificacao OpenAPI 3.1, corpus <code>llms.txt</code>, snapshots SQLite FTS5 offline e um servidor MCP zero-dependencia para que qualquer agente de codigo escolha o melhor fluxo logo na primeira tentativa.
+  O REAtlas sintetiza <strong>187 repositorios verificados de engenharia reversa</strong> em um catalogo automantivel, roteador deterministico de alvos, API JSON estatica v1, especificacao OpenAPI 3.1, corpus <code>llms.txt</code>, snapshots SQLite FTS5 offline e um servidor MCP zero-dependencia para que qualquer agente de codigo escolha o melhor fluxo logo na primeira tentativa.
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ curl -s https://pedrobrantes.github.io/reatlas/llms.txt
 
 ### Opcao 2: CLI e Servidor MCP Stdio Zero-Dependencia
 
-Requer apenas Python 3.11+ (sem dependencias externas de runtime; consome o GitHub Pages com cache ETag e fallback offline):
+Requer apenas Python 3.11+ (sem dependencias externas de runtime; consome a API ao vivo com cache ETag e fallback offline):
 
 ```bash
 # Rotear qualquer dica de artefato deterministicamente
@@ -106,7 +106,7 @@ GitHub Releases mensais publicam `reatlas-snapshot.json.gz`, `reatlas.sqlite` (i
 
 | # | Tutorial | Foco |
 | :--- | :--- | :--- |
-| 01 | [Quickstart: API para Agentes, CLI e MCP](./docs/tutorials/01-quickstart-agent-api.pt-BR.md) | Consultar a API v1 no GitHub Pages, `llms.txt`, roteamento CLI e configuracao MCP |
+| 01 | [Quickstart: API para Agentes, CLI e MCP](./docs/tutorials/01-quickstart-agent-api.pt-BR.md) | Consultar a API v1, `llms.txt`, roteamento CLI e configuracao MCP |
 | 02 | [Inferencia em Binarios Nativos Stripped](./docs/tutorials/02-native-binary-inference.pt-BR.md) | Triagem (`DIE`/`capa`/`floss`), IR, recuperacao de tipos e validacao deterministica |
 | 03 | [Electron, JS e WebAssembly](./docs/tutorials/03-electron-js-and-web.pt-BR.md) | Extracao ASAR, divisao de bundles, desofuscacao e captura escopada |
 | 04 | [Android, Flutter, React Native e Unity IL2CPP](./docs/tutorials/04-android-flutter-unity.pt-BR.md) | Descompilacao da camada certa com verificacao Frida e eBPF |

@@ -2,7 +2,7 @@
 
 # Tutorial 01: Consultar o REAtlas de Qualquer Agente de Codigo
 
-Este tutorial mostra como integrar a API v1 no GitHub Pages, `llms.txt`, CLI e servidor MCP zero-dependencia do REAtlas ao seu agente em menos de dois minutos.
+Este tutorial mostra como integrar a API JSON v1, `llms.txt`, CLI e servidor MCP zero-dependencia do REAtlas ao seu agente em menos de dois minutos.
 
 ## 1. Chamadas HTTP Diretas (Zero Instalacao)
 

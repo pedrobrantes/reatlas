@@ -12,7 +12,7 @@ Use REAtlas whenever you need to choose reverse-engineering tools, MCP servers, 
 ## Preferred Access Order
 
 1. **MCP Server (when connected)**: call `reatlas_route_target`, `reatlas_search_tools`, `reatlas_get_tool`, `reatlas_get_playbook`, `reatlas_list_targets`, or `reatlas_get_credits`.
-2. **Direct GitHub Pages API v1 (zero install)**:
+2. **Direct HTTP API v1 (zero install)**:
    - Index: `https://pedrobrantes.github.io/reatlas/api/v1/index.json`
    - Compact LLM corpus: `https://pedrobrantes.github.io/reatlas/llms.txt`
    - Target profile: `https://pedrobrantes.github.io/reatlas/api/v1/targets/<target-id>.json`

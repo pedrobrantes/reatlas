@@ -19,7 +19,7 @@
 
 <p align="center">
   <strong>Stop feeding raw bytes and noisy bundles straight into LLMs.</strong><br />
-  REAtlas synthesizes <strong>187 verified reverse-engineering repositories</strong> into a self-maintaining catalog, deterministic target router, GitHub Pages JSON API, OpenAPI 3.1 spec, <code>llms.txt</code> corpus, offline SQLite FTS5 snapshots, and a zero-dependency MCP server so any AI coding agent picks the highest-leverage workflow on the first try.
+  REAtlas synthesizes <strong>187 verified reverse-engineering repositories</strong> into a self-maintaining catalog, deterministic target router, static JSON API v1, OpenAPI 3.1 spec, <code>llms.txt</code> corpus, offline SQLite FTS5 snapshots, and a zero-dependency MCP server so any AI coding agent picks the highest-leverage workflow on the first try.
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ curl -s https://pedrobrantes.github.io/reatlas/llms.txt
 
 ### Option 2: Zero-Dependency CLI & Stdio MCP Server
 
-Requires Python 3.11+ only (zero third-party runtime dependencies; fetches from GitHub Pages with ETag caching and offline fallback):
+Requires Python 3.11+ only (zero third-party runtime dependencies; fetches from the live API with ETag caching and offline fallback):
 
 ```bash
 # Route any artifact hint deterministically
@@ -106,7 +106,7 @@ Monthly GitHub Releases ship `reatlas-snapshot.json.gz`, `reatlas.sqlite` (FTS5 
 
 | # | Tutorial | Focus |
 | :--- | :--- | :--- |
-| 01 | [Quickstart: Agent API, CLI & MCP](./docs/tutorials/01-quickstart-agent-api.md) | Query GitHub Pages API v1, `llms.txt`, CLI routing, and MCP setup |
+| 01 | [Quickstart: Agent API, CLI & MCP](./docs/tutorials/01-quickstart-agent-api.md) | Query API v1, `llms.txt`, CLI routing, and MCP setup |
 | 02 | [Stripped Native Binary Inference](./docs/tutorials/02-native-binary-inference.md) | Triage (`DIE`/`capa`/`floss`), IR lifting, type recovery, and deterministic checks |
 | 03 | [Electron, JS & WebAssembly](./docs/tutorials/03-electron-js-and-web.md) | ASAR unpacking, bundle splitting, deobfuscation, and origin-scoped capture |
 | 04 | [Android, Flutter, React Native & Unity IL2CPP](./docs/tutorials/04-android-flutter-unity.md) | Runtime-first decompilation paired with Frida and eBPF verification |

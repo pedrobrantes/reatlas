@@ -2,7 +2,7 @@
 
 # Tutorial 01: Query REAtlas from Any Coding Agent
 
-This tutorial shows how to integrate the REAtlas GitHub Pages API v1, `llms.txt`, CLI, and zero-dependency MCP server into your AI agent workflow in under two minutes.
+This tutorial shows how to integrate the REAtlas JSON API v1, `llms.txt`, CLI, and zero-dependency MCP server into your AI agent workflow in under two minutes.
 
 ## 1. Raw HTTP Calls (Zero Install)
 
