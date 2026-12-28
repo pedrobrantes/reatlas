@@ -21,10 +21,10 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://pedrobrantes.github.io/reatlas/"
+Homepage = "https://reatlas.is-a.bot/"
 Repository = "https://github.com/pedrobrantes/reatlas"
-API = "https://pedrobrantes.github.io/reatlas/api/v1/index.json"
-OpenAPI = "https://pedrobrantes.github.io/reatlas/openapi.json"
+API = "https://reatlas.is-a.bot/api/v1/index.json"
+OpenAPI = "https://reatlas.is-a.bot/openapi.json"
 Issues = "https://github.com/pedrobrantes/reatlas/issues"
 
 [project.scripts]

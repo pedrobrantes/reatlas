@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-BASE_URL = "https://pedrobrantes.github.io/reatlas"
+BASE_URL = "https://reatlas.is-a.bot"
 
 
 def build_openapi(stats: dict[str, Any]) -> dict[str, Any]:

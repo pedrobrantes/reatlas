@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pedrobrantes.github.io/reatlas/schemas/decision-tree.schema.json",
+  "$id": "https://reatlas.is-a.bot/schemas/decision-tree.schema.json",
   "title": "REAtlas Decision Tree",
   "type": "object",
   "required": ["schema_version", "rules", "default_target"],
