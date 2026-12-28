@@ -40,10 +40,10 @@ def build_openapi(stats: dict[str, Any]) -> dict[str, Any]:
         "info": {
             "title": "REAtlas Static API",
             "version": "1.0.0",
-            "description": "Read-only GitHub Pages JSON API for reverse-engineering tools, routing, and playbooks.",
+            "description": "Read-only static JSON API for reverse-engineering tools, routing, and playbooks.",
             "license": {"name": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/"},
         },
-        "servers": [{"url": f"{BASE_URL}/api/v1", "description": "GitHub Pages global CDN"}],
+        "servers": [{"url": f"{BASE_URL}/api/v1", "description": "Global static CDN"}],
         "paths": doc_paths,
     }
 

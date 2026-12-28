@@ -5,8 +5,8 @@ playbooks:
       en: Query REAtlas Directly from Any Coding Agent
       pt_BR: Consultar o REAtlas Diretamente de Qualquer Agente de Codigo
     goal:
-      en: Route any unknown software artifact to the highest-leverage tools using the GitHub Pages JSON API, llms.txt, CLI, or zero-dependency MCP server.
-      pt_BR: Rotear qualquer artefato desconhecido para as melhores ferramentas via API JSON no GitHub Pages, llms.txt, CLI ou servidor MCP zero-dependencia.
+      en: Route any unknown software artifact to the highest-leverage tools using the static JSON API v1, llms.txt, CLI, or zero-dependency MCP server.
+      pt_BR: Rotear qualquer artefato desconhecido para as melhores ferramentas via API JSON estatica v1, llms.txt, CLI ou servidor MCP zero-dependencia.
     targets: [all]
     steps:
       - order: 1
