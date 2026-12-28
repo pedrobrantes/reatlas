@@ -1,0 +1,32 @@
+name: Discover New Repositories
+
+on:
+  schedule:
+    - cron: "30 5 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --frozen || uv sync
+      - name: Run discovery scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: uv run python scripts/discover_repos.py --min-stars 150 --out-md discovery-report.md
+      - name: Open curation issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="Discovery curation report $(date -u +%Y-%m-%d)"
+          gh issue create --title "$TITLE" --body-file discovery-report.md --label "catalog" || \
+          gh issue create --title "$TITLE" --body-file discovery-report.md

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+dist-release/
+build/
+*.egg-info/
+.cache/
+.DS_Store
+*.sqlite
+*.sqlite3
+*.json.gz
+SHA256SUMS.txt
+discovery-report.*
+link-check-report.*

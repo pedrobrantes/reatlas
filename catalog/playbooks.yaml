@@ -1,0 +1,218 @@
+schema_version: "1.0"
+playbooks:
+  - id: quickstart-agent-api
+    title:
+      en: Query REAtlas Directly from Any Coding Agent
+      pt_BR: Consultar o REAtlas Diretamente de Qualquer Agente de Codigo
+    goal:
+      en: Route any unknown software artifact to the highest-leverage tools using the GitHub Pages JSON API, llms.txt, CLI, or zero-dependency MCP server.
+      pt_BR: Rotear qualquer artefato desconhecido para as melhores ferramentas via API JSON no GitHub Pages, llms.txt, CLI ou servidor MCP zero-dependencia.
+    targets: [all]
+    steps:
+      - order: 1
+        stage: prior-work
+        action:
+          en: Fetch the lightweight API index or llms.txt first to stay within token budget, then query the target archetype endpoint.
+          pt_BR: Busque primeiro o indice leve da API ou llms.txt para economizar tokens e depois consulte o endpoint do tipo de alvo.
+        tool_ids: [morluto--rea, alexgaoth--awesome-reverse-engineered, jammyfu--reverse-engineering-atlas]
+        expected_evidence: Returned target profile JSON with ranked first_pass, inference_boost, and runtime_verify tool IDs.
+      - order: 2
+        stage: orchestrate
+        action:
+          en: Run reatlas route (or MCP tool reatlas_route_target) with filename, extension, or magic hints to get deterministic tool selection.
+          pt_BR: Execute reatlas route (ou a tool MCP reatlas_route_target) com extensao, nome ou magic bytes para roteamento deterministico.
+        tool_ids: [morluto--rea, president-xd--revula]
+        expected_evidence: Deterministic target_id, rationale, recommended tools, and linked playbook IDs.
+      - order: 3
+        stage: verify
+        action:
+          en: Check upstream license, archive status, and cautions before recommending or installing any referenced tool.
+          pt_BR: Confira licenca upstream, status de arquivamento e alertas de seguranca antes de recomendar ou instalar qualquer ferramenta.
+        tool_ids: [2akouwu--reverify, zhuyansen--awesome-ai-reverse-engineering]
+        expected_evidence: Verified active status, SPDX license, and explicit caution review.
+    verification_checks:
+      - API health endpoint returns status ok and current generated_at date.
+      - Every tool returned carries license, status, and upstream URL.
+    tutorial_path: docs/tutorials/01-quickstart-agent-api.md
+
+  - id: native-binary-inference
+    title:
+      en: High-Accuracy Inference on Stripped Native Binaries
+      pt_BR: Inferencia de Alta Precisao em Binarios Nativos Stripped
+    goal:
+      en: Upgrade raw stripped machine code into typed, cross-checked pseudocode backed by runtime verification.
+      pt_BR: Elevar codigo de maquina stripped para pseudocodigo tipado, validado entre descompiladores e confirmado em runtime.
+    targets: [native, go-rust]
+    steps:
+      - order: 1
+        stage: triage
+        action:
+          en: Identify compiler, packer, capabilities, and obfuscated/stack strings before opening a full disassembler session.
+          pt_BR: Identifique compilador, packer, capacidades e strings de pilha/ofuscadas antes de abrir o disassembler completo.
+        tool_ids: [horsicq--detect-it-easy, mandiant--capa, mandiant--flare-floss, goretk--redress]
+        expected_evidence: Compiler/packer signature, capability rule hits, and decoded string inventory.
+      - order: 2
+        stage: ir-lift
+        action:
+          en: Decompile using structured IR/pseudocode and cross-check ambiguous routines across a second decompiler; simplify MBA obfuscation when present.
+          pt_BR: Descompile usando IR estruturada/pseudocodigo, compare funcoes ambiguas em um segundo descompilador e simplifique MBA se houver.
+        tool_ids: [bethington--ghidra-mcp, radareorg--r2ghidra, kadohack12--dogbolt-mcp, hexrayssa--goomba]
+        expected_evidence: Decompiled function IR/C output plus simplified expression diffs.
+      - order: 3
+        stage: type-recovery
+        action:
+          en: Recover C/C++ structs, variable names, and function summaries locally before asking high-level architecture questions.
+          pt_BR: Recupere structs C/C++, nomes de variaveis e resumos de funcoes localmente antes de inferir arquitetura de alto nivel.
+        tool_ids: [ergrelet--resym, elfonie--typepatchllm, cmustrudel--dirty, sefcom--varbert, peiweihu--degpt, albertan017--llm4decompile]
+        expected_evidence: Struct definitions, typed prototypes, and mapped library matches (via diaphora/jTrans).
+      - order: 4
+        stage: verify
+        action:
+          en: Validate hypotheses deterministically with live debugging, symbolic solving, or compile-and-diff reconstruction.
+          pt_BR: Valide hipoteses de forma deterministica com debugger, execucao simbolica ou reconstrucao validada.
+        tool_ids: [2akouwu--reverify, dryxio--reagent, smadi0x86--mdb-mcp, karimodm--angrmcp, rr-debugger--rr]
+        expected_evidence: Runtime register/memory trace, solver witness, or differential test pass.
+    verification_checks:
+      - Separate observed bytes/traces from inferred names and prototypes.
+      - Cross-check library functions before investing LLM context on boilerplate.
+    tutorial_path: docs/tutorials/02-native-binary-inference.md
+
+  - id: electron-js-unbundle
+    title:
+      en: Unpacking and Deobfuscating Electron, JS & WASM
+      pt_BR: Desempacotamento e Desofuscacao de Electron, JS e WASM
+    goal:
+      en: Turn opaque ASAR archives, minified bundles, and WASM blobs into navigable module graphs and verified runtime traces.
+      pt_BR: Transformar arquivos ASAR, bundles minificados e modulos WASM em grafos de modulos navegaveis e traces verificados.
+    targets: [electron-js, wasm]
+    steps:
+      - order: 1
+        stage: unpack
+        action:
+          en: Inventory ASAR or bundle contents summary-first and extract only target modules; inspect Electron fuses before attempting --inspect.
+          pt_BR: Inventarie o ASAR ou bundle em modo summary-first e extraia apenas os modulos alvo; verifique Electron fuses antes de usar --inspect.
+        tool_ids: [morluto--rea, webassembly--wabt]
+        expected_evidence: Module manifest with hashes, entry points, and fuse flags.
+      - order: 2
+        stage: deobfuscate
+        action:
+          en: Unpack Webpack/Browserify modules, reverse transpilation, and clean obfuscator.io transforms before sending code to an LLM.
+          pt_BR: Separe modulos Webpack/Browserify, reverta transpilacao e limpe ofuscacao antes de enviar o codigo ao LLM.
+        tool_ids: [j4k0xb--webcrack, pionxzh--wakaru, relative--synchrony, humansecurity--restringer]
+        expected_evidence: Readable split module files with recovered control flow and string literals.
+      - order: 3
+        stage: runtime
+        action:
+          en: Map external API origins discovered in scripts and capture live requests via CDP or eBPF TLS inspection.
+          pt_BR: Mapeie origens de API encontradas nos scripts e capture requisicoes reais via CDP ou inspecao TLS por eBPF.
+        tool_ids: [vmoranv--jshookmcp, gojue--ecapture, mitmproxy--mitmproxy]
+        expected_evidence: Captured request/response shapes scoped to discovered origins.
+    verification_checks:
+      - Record exact excluded origins when reporting passive browser captures.
+      - Validate obfuscator string decoding against runtime outputs when dynamic keys are involved.
+    tutorial_path: docs/tutorials/03-electron-js-and-web.md
+
+  - id: mobile-android-flutter-unity
+    title:
+      en: Mobile Inference Matrix (Android, Flutter, React Native, Unity, iOS)
+      pt_BR: Matriz de Inferencia Mobile (Android, Flutter, React Native, Unity, iOS)
+    goal:
+      en: Combine static decompilation of the exact mobile runtime layer with Frida/eBPF dynamic verification.
+      pt_BR: Combinar descompilacao estatica da camada mobile exata com verificacao dinamica via Frida e eBPF.
+    targets: [android-apk, flutter-rn, unity-il2cpp, ios-macos]
+    steps:
+      - order: 1
+        stage: unpack
+        action:
+          en: Identify the app runtime first (Dalvik/ART, Flutter Dart AOT, React Native Hermes, Unity IL2CPP, or Mach-O/ObjC/Swift).
+          pt_BR: Identifique primeiro o runtime do app (Dalvik/ART, Flutter Dart AOT, React Native Hermes, Unity IL2CPP ou Mach-O/ObjC/Swift).
+        tool_ids: [1013503897--jadx-headless-mcp, zinja-coder--apktool-mcp-server, blacktop--ipsw]
+        expected_evidence: Decoded manifest/Info.plist and runtime library inventory.
+      - order: 2
+        stage: decompile
+        action:
+          en: Run the runtime-specific lifter so symbols and object pools match native code (blutter, hermes-dec, Il2CppDumper, or JADX + Ghidra for JNI .so).
+          pt_BR: Execute o lifter especifico do runtime para alinhar simbolos e codigo nativo (blutter, hermes-dec, Il2CppDumper ou JADX + Ghidra para .so).
+        tool_ids: [worawit--blutter, p1sec--hermes-dec, perfare--il2cppdumper, bethington--ghidra-mcp]
+        expected_evidence: Recovered class/method names, JNI bridges, or annotated snapshot disassembly.
+      - order: 3
+        stage: runtime
+        action:
+          en: Verify behavior live with Frida hooks, Objection, IL2CPP bridge, or eBPF TLS capture.
+          pt_BR: Valide o comportamento ao vivo com hooks Frida, Objection, ponte IL2CPP ou captura TLS via eBPF.
+        tool_ids: [gindhar2112--frida-mcp, sensepost--objection, vfsfitvnm--frida-il2cpp-bridge, gojue--ecapture]
+        expected_evidence: Observed arguments, return values, and plaintext traffic flows.
+    verification_checks:
+      - Confirm JNI/FFI bindings match native exports before claiming end-to-end behavior.
+      - Avoid treating SSL pinning failures as proof that no API traffic exists.
+    tutorial_path: docs/tutorials/04-android-flutter-unity.md
+
+  - id: protocols-tls-firmware
+    title:
+      en: Protocols, TLS Plaintext & Multi-Binary Firmware
+      pt_BR: Protocolos, TLS em Texto Claro e Firmware Multi-Binario
+    goal:
+      en: Extract nested firmware images and infer opaque wire protocols from multi-sample ground-truth evidence.
+      pt_BR: Extrair imagens de firmware aninhadas e inferir protocolos opacos a partir de multiplas amostras verificadas.
+    targets: [protocols-tls, firmware-iot]
+    steps:
+      - order: 1
+        stage: unpack
+        action:
+          en: Extract nested firmware filesystems and containers recursively before examining individual binaries.
+          pt_BR: Extraia filesystems e containers de firmware recursivamente antes de inspecionar binarios isolados.
+        tool_ids: [onekey-sec--unblob, refirmlabs--binwalk, morluto--rea]
+        expected_evidence: Unpacked filesystem tree with SHA-256 inventory and identified architecture.
+      - order: 2
+        stage: protocol
+        action:
+          en: Capture plaintext TLS with eBPF or parse PCAP/USB traces and decode schemaless Protobuf payloads.
+          pt_BR: Capture TLS em texto claro via eBPF ou analise traces PCAP/USB e payloads Protobuf sem esquema.
+        tool_ids: [gojue--ecapture, weirdmachine64--sharkmcp, bx33661--wireshark-mcp, nccgroup--blackboxprotobuf, emirmrkaljevic--usb-rea]
+        expected_evidence: Multi-sample message traces with candidate field boundaries and types.
+      - order: 3
+        stage: decompile
+        action:
+          en: Trace cross-library calls inside a single headless multi-binary Ghidra project and formalize discovered formats in Kaitai Struct.
+          pt_BR: Rastreie chamadas entre bibliotecas em um unico projeto Ghidra multi-binario e formalize formatos em Kaitai Struct.
+        tool_ids: [clearbluejar--pyghidra-mcp, kaitai-io--kaitai_struct, netzob--netzob]
+        expected_evidence: Cross-binary call path and validated .ksy parser specification.
+    verification_checks:
+      - Test candidate .ksy or Protobuf parsers against at least three distinct captures.
+      - Keep firmware extraction strictly inside a fresh isolated output directory.
+    tutorial_path: docs/tutorials/05-protocols-tls-firmware.md
+
+  - id: safe-verified-agent-loop
+    title:
+      en: Build a Safe, Low-Hallucination RE Agent Loop
+      pt_BR: Construir um Loop de Agente de ER Seguro e Sem Alucinacao
+    goal:
+      en: Prevent context rot, unsafe execution, and fabricated conclusions across long multi-session investigations.
+      pt_BR: Evitar perda de contexto, execucao insegura e conclusoes inventadas em investigacoes longas e multi-sessao.
+    targets: [all]
+    steps:
+      - order: 1
+        stage: orchestrate
+        action:
+          en: Initialize a durable evidence ledger separating observed, derived, inferred, and unknown claims with artifact SHA-256 digests.
+          pt_BR: Inicialize um ledger persistente separando fatos observados, derivados, inferidos e desconhecidos com hashes SHA-256.
+        tool_ids: [ktastic7--decomp-doctrine, morluto--rea, cyberkaida--reverse-engineering-assistant]
+        expected_evidence: Structured ledger tracking claim status, source offsets, and open unknowns.
+      - order: 2
+        stage: verify
+        action:
+          en: Gate every model hypothesis through deterministic checkers (compiler, debugger, parser, or unit equivalence tests).
+          pt_BR: Passe cada hipotese do modelo por verificadores deterministicos (compilador, debugger, parser ou testes de equivalencia).
+        tool_ids: [2akouwu--reverify, dryxio--reagent, lakomoor--portcode]
+        expected_evidence: Pass/fail deterministic check attached to each promoted claim.
+      - order: 3
+        stage: knowledge
+        action:
+          en: Keep analysis reproducible inside isolated environments and never execute untrusted target or repo setup scripts blindly.
+          pt_BR: Mantenha a analise reprodutivel em ambientes isolados e nunca execute scripts nao confiaveis sem revisao.
+        tool_ids: [schlarpc--re-shell, zhuyansen--awesome-ai-reverse-engineering]
+        expected_evidence: Reproducible environment spec and audited tool permissions.
+    verification_checks:
+      - No static inference is reported as observed runtime behavior.
+      - All open unknowns remain explicitly listed in the final report.
+    tutorial_path: docs/tutorials/06-safe-verified-agent-loop.md

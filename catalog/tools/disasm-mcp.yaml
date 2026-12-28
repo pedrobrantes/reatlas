@@ -1,0 +1,956 @@
+schema_version: '1.0'
+category: disasm-mcp
+tools:
+- id: mrexodia--ida-pro-mcp
+  full_name: mrexodia/ida-pro-mcp
+  owner: mrexodia
+  repo: ida-pro-mcp
+  url: https://github.com/mrexodia/ida-pro-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  - unity-il2cpp
+  tags:
+  - ai
+  - aiagent
+  - binary-analysis
+  - disasm-mcp
+  - ida-plugin
+  - ida-pro
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 13884
+  forks: 1717
+  size_kb: 2456
+  pushed_at: '2026-12-02'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
+  inference_impact:
+    en: Mature community IDA Pro MCP server (idalib/attached) widely reused by REA and other agents.
+    pt_BR: Servidor MCP maduro da comunidade para IDA Pro (idalib/attached), reutilizado pelo REA e outros agentes.
+  caution: ''
+- id: lauriewired--ghidramcp
+  full_name: LaurieWired/GhidraMCP
+  owner: LaurieWired
+  repo: GhidraMCP
+  url: https://github.com/LaurieWired/GhidraMCP
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - ir-lift
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - java
+  - mcp
+  language: Java
+  license: Apache-2.0
+  stars: 12417
+  forks: 1381
+  size_kb: 414
+  pushed_at: '2026-10-10'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP Server for Ghidra
+  inference_impact:
+    en: Widely adopted Ghidra MCP server exposing decompilation, xrefs, renaming, and headless analysis.
+    pt_BR: Servidor MCP popular para Ghidra expondo descompilacao, xrefs, renomeacao e modo headless.
+  caution: ''
+- id: bethington--ghidra-mcp
+  full_name: bethington/ghidra-mcp
+  owner: bethington
+  repo: ghidra-mcp
+  url: https://github.com/bethington/ghidra-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - ir-lift
+  targets:
+  - native
+  tags:
+  - ai
+  - binary-analysis
+  - disasm-mcp
+  - ghidra
+  - ghidra-extension
+  - java
+  - mcp
+  language: Java
+  license: Apache-2.0
+  stars: 6589
+  forks: 432
+  size_kb: 18562
+  pushed_at: '2026-12-28'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server,
+    lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.
+  inference_impact:
+    en: 200+ Ghidra MCP tools (GUI + headless) including P-code dataflow, emulation, batch ops, and debugger hooks.
+    pt_BR: Mais de 200 ferramentas MCP para Ghidra (GUI + headless), incluindo fluxo de dados P-code, emulacao e
+      operacoes em lote.
+  caution: ''
+- id: p4nda0s--ida-no-mcp
+  full_name: P4nda0s/IDA-NO-MCP
+  owner: P4nda0s
+  repo: IDA-NO-MCP
+  url: https://github.com/P4nda0s/IDA-NO-MCP
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: NONE
+  stars: 2102
+  forks: 281
+  size_kb: 125
+  pushed_at: '2026-07-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Say goodbye to the complex, verbose, and laggy interaction mode of IDA Pro MCP
+  inference_impact:
+    en: Low-overhead alternative to verbose IDA MCP interactions reducing latency and token usage.
+    pt_BR: Alternativa leve para interacoes mais rapidas e menor consumo de tokens com IDA Pro.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: hexrayssa--ida-mcp
+  full_name: HexRaysSA/ida-mcp
+  owner: HexRaysSA
+  repo: ida-mcp
+  url: https://github.com/HexRaysSA/ida-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 1873
+  forks: 150
+  size_kb: 609
+  pushed_at: '2026-12-22'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Official Hex-Rays IDA MCP Server.
+  inference_impact:
+    en: Official Hex-Rays IDA Pro MCP server.
+    pt_BR: Servidor MCP oficial da Hex-Rays para IDA Pro.
+  caution: ''
+- id: rizinorg--rz-ghidra
+  full_name: rizinorg/rz-ghidra
+  owner: rizinorg
+  repo: rz-ghidra
+  url: https://github.com/rizinorg/rz-ghidra
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - ir-lift
+  targets:
+  - native
+  tags:
+  - c++
+  - disasm-mcp
+  language: C++
+  license: LGPL-3.0
+  stars: 1032
+  forks: 0
+  size_kb: 944
+  pushed_at: '2026-12-22'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: Deep ghidra decompiler and sleigh disassembler integration for rizin
+  inference_impact:
+    en: Deep Ghidra decompiler and SLEIGH disassembler integration for Rizin.
+    pt_BR: Integracao profunda do descompilador Ghidra e disassembler SLEIGH no Rizin.
+  caution: ''
+- id: cyberkaida--reverse-engineering-assistant
+  full_name: cyberkaida/reverse-engineering-assistant
+  owner: cyberkaida
+  repo: reverse-engineering-assistant
+  url: https://github.com/cyberkaida/reverse-engineering-assistant
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - diffing
+  targets:
+  - native
+  tags:
+  - assistant
+  - binaryninja
+  - disasm-mcp
+  - ghidra
+  - java
+  - llm
+  - mcp
+  - mcp-server
+  language: Java
+  license: Apache-2.0
+  stars: 1031
+  forks: 108
+  size_kb: 3604
+  pushed_at: '2026-12-22'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP server for reverse engineering tasks in Ghidra 👩‍💻
+  inference_impact:
+    en: 'ReVa: Ghidra MCP extension designed to prevent context rot with session persistence, diffing, and PyGhidra.'
+    pt_BR: 'ReVa: extensao MCP para Ghidra focada em evitar perda de contexto com persistencia, diffing e PyGhidra.'
+  caution: ''
+- id: blacktop--ida-mcp-rs
+  full_name: blacktop/ida-mcp-rs
+  owner: blacktop
+  repo: ida-mcp-rs
+  url: https://github.com/blacktop/ida-mcp-rs
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - go-rust
+  - native
+  tags:
+  - disasm-mcp
+  - headless
+  - idalib
+  - idapro
+  - mcp
+  - mcp-server
+  - rust
+  language: Rust
+  license: MIT
+  stars: 935
+  forks: 69
+  size_kb: 2026
+  pushed_at: '2026-12-14'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Headless IDA Pro MCP Server
+  inference_impact:
+    en: Headless IDA Pro MCP server written in Rust.
+    pt_BR: Servidor MCP headless para IDA Pro escrito em Rust.
+  caution: ''
+- id: symgraph--ghidrassistmcp
+  full_name: symgraph/GhidrAssistMCP
+  owner: symgraph
+  repo: GhidrAssistMCP
+  url: https://github.com/symgraph/GhidrAssistMCP
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - ghidra
+  - ghidra-extension
+  - ghidra-plugin
+  - java
+  - llm
+  - mcp
+  - mcp-server
+  language: Java
+  license: MIT
+  stars: 833
+  forks: 78
+  size_kb: 1382
+  pushed_at: '2026-12-26'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: An native MCP server extension for Ghidra
+  inference_impact:
+    en: Native Ghidra MCP extension with active-context awareness, caching, and async task execution.
+    pt_BR: Extensao MCP nativa para Ghidra com contexto ativo, cache e tarefas assincronas.
+  caution: ''
+- id: symgraph--ghidrassist
+  full_name: symgraph/GhidrAssist
+  owner: symgraph
+  repo: GhidrAssist
+  url: https://github.com/symgraph/GhidrAssist
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - chatgpt
+  - disasm-mcp
+  - ghidra
+  - ghidra-extension
+  - ghidra-plugin
+  - java
+  - llm
+  - mcp
+  - ml
+  language: Java
+  license: MIT
+  stars: 798
+  forks: 85
+  size_kb: 5480
+  pushed_at: '2026-12-12'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: An LLM extension for Ghidra to enable AI assistance in RE.
+  inference_impact:
+    en: In-Ghidra LLM assistant for explanations, type queries, and local/cloud OpenAI-compatible backends.
+    pt_BR: Assistente LLM embutido no Ghidra para explicacoes e consultas com backends locais ou em nuvem.
+  caution: ''
+- id: radareorg--r2ghidra
+  full_name: radareorg/r2ghidra
+  owner: radareorg
+  repo: r2ghidra
+  url: https://github.com/radareorg/r2ghidra
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - c++
+  - disasm-mcp
+  language: C++
+  license: NOASSERTION
+  stars: 592
+  forks: 0
+  size_kb: 1544
+  pushed_at: '2026-12-14'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Native Ghidra Decompiler for r2
+  inference_impact:
+    en: Native Ghidra decompiler plugin for radare2 — dramatically raises static pseudocode quality in r2.
+    pt_BR: Descompilador nativo do Ghidra para radare2 — eleva drasticamente a qualidade do pseudocodigo no r2.
+  caution: ''
+- id: fosdickio--binary_ninja_mcp
+  full_name: fosdickio/binary_ninja_mcp
+  owner: fosdickio
+  repo: binary_ninja_mcp
+  url: https://github.com/fosdickio/binary_ninja_mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: GPL-3.0
+  stars: 499
+  forks: 98
+  size_kb: 25932
+  pushed_at: '2026-12-24'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A Binary Ninja plugin containing an MCP server that enables seamless integration with your favorite
+    LLM/MCP client.
+  inference_impact:
+    en: Binary Ninja plugin + MCP server exposing IL levels, functions, types, and renaming.
+    pt_BR: Plugin e servidor MCP para Binary Ninja expondo niveis de IL, funcoes, tipos e renomeacao.
+  caution: ''
+- id: merozemory--ida-multi-mcp
+  full_name: MeroZemory/ida-multi-mcp
+  owner: MeroZemory
+  repo: ida-multi-mcp
+  url: https://github.com/MeroZemory/ida-multi-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: NONE
+  stars: 481
+  forks: 74
+  size_kb: 638
+  pushed_at: '2026-12-12'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Multi-instance IDA Pro MCP server — analyze multiple binaries simultaneously through a single MCP
+    endpoint.
+  inference_impact:
+    en: Single MCP endpoint routing across multiple simultaneous IDA instances (multi-binary targets).
+    pt_BR: Endpoint MCP unico conectando multiplas instancias IDA simultaneas para alvos multi-binario.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: clearbluejar--pyghidra-mcp
+  full_name: clearbluejar/pyghidra-mcp
+  owner: clearbluejar
+  repo: pyghidra-mcp
+  url: https://github.com/clearbluejar/pyghidra-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - ir-lift
+  targets:
+  - firmware-iot
+  - native
+  - python-packaged
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: Apache-2.0
+  stars: 480
+  forks: 74
+  size_kb: 1824
+  pushed_at: '2026-12-24'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Python Command-Line Ghidra MCP
+  inference_impact:
+    en: Headless multi-binary PyGhidra MCP server for tracing call chains across interdependent libraries/firmware.
+    pt_BR: Servidor MCP headless multi-binario em PyGhidra para rastrear chamadas entre bibliotecas e modulos interdependentes.
+  caution: ''
+- id: cellebrite-labs--ghidra-rpc
+  full_name: cellebrite-labs/ghidra-rpc
+  owner: cellebrite-labs
+  repo: ghidra-rpc
+  url: https://github.com/cellebrite-labs/ghidra-rpc
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: NONE
+  stars: 410
+  forks: 39
+  size_kb: 2129
+  pushed_at: '2026-12-24'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A Ghidra agentic reverse engineering skill.
+  inference_impact:
+    en: Agentic Ghidra RE skill exposing decompilation, call-graph tracing, and renaming via RPC.
+    pt_BR: Skill agentica para Ghidra com descompilacao, rastreamento de call graph e renomeacao via RPC.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: radareorg--radare2-mcp
+  full_name: radareorg/radare2-mcp
+  owner: radareorg
+  repo: radare2-mcp
+  url: https://github.com/radareorg/radare2-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - c
+  - disasm-mcp
+  - mcp
+  language: C
+  license: MIT
+  stars: 402
+  forks: 61
+  size_kb: 646
+  pushed_at: '2026-12-14'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP stdio server for radare2
+  inference_impact:
+    en: Official native C MCP server (r2mcp) for radare2 supporting stdio/HTTP and sandboxed analysis.
+    pt_BR: Servidor MCP oficial em C (r2mcp) para radare2 com stdio/HTTP e modo sandbox.
+  caution: ''
+- id: akiselev--ghidra-cli
+  full_name: akiselev/ghidra-cli
+  owner: akiselev
+  repo: ghidra-cli
+  url: https://github.com/akiselev/ghidra-cli
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - go-rust
+  - native
+  tags:
+  - ai-agents
+  - automation
+  - binary-analysis
+  - claude-code
+  - cli
+  - decompiler
+  - disasm-mcp
+  - mcp
+  - rust
+  language: Rust
+  license: GPL-3.0
+  stars: 283
+  forks: 42
+  size_kb: 3344
+  pushed_at: '2026-10-18'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Automate Ghidra reverse engineering from the command line — headless analysis, decompilation, and
+    structured JSON output for AI agents like Claude Code
+  inference_impact:
+    en: Rust CLI automating headless Ghidra analysis and decompilation cleanly for shell-based AI agents.
+    pt_BR: CLI em Rust que automatiza analise headless e descompilacao no Ghidra para agentes de terminal.
+  caution: ''
+- id: mrphrazer--binary-ninja-headless-mcp
+  full_name: mrphrazer/binary-ninja-headless-mcp
+  owner: mrphrazer
+  repo: binary-ninja-headless-mcp
+  url: https://github.com/mrphrazer/binary-ninja-headless-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - triage
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: GPL-2.0
+  stars: 267
+  forks: 24
+  size_kb: 446
+  pushed_at: '2026-09-19'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Headless Binary Ninja MCP server — giving AI agents deep reverse-engineering capabilities via 180
+    tools.
+  inference_impact:
+    en: Headless Binary Ninja MCP server for automated agentic binary analysis.
+    pt_BR: Servidor MCP headless para Binary Ninja focado em analise automatizada por agentes.
+  caution: ''
+- id: rizinorg--jsdec
+  full_name: rizinorg/jsdec
+  owner: rizinorg
+  repo: jsdec
+  url: https://github.com/rizinorg/jsdec
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - javascript
+  language: JavaScript
+  license: NONE
+  stars: 68
+  forks: 0
+  size_kb: 4166
+  pushed_at: '2026-12-26'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: Simple decompiler for Rizin. It's capable of generating readable pseudo code even on handmade assembly.
+  inference_impact:
+    en: Fast lightweight decompiler for Rizin useful as a second opinion alongside rz-ghidra.
+    pt_BR: Descompilador leve e rapido para Rizin, util como segunda opiniao ao lado do rz-ghidra.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: invoke-re--binja-lattice-mcp
+  full_name: Invoke-RE/binja-lattice-mcp
+  owner: Invoke-RE
+  repo: binja-lattice-mcp
+  url: https://github.com/Invoke-RE/binja-lattice-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 67
+  forks: 8
+  size_kb: 264
+  pushed_at: '2026-07-01'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Plugin interface for remote communications with Binary Ninja database and MCP server for interfacing
+    with LLMs.
+  inference_impact:
+    en: Remote Binary Ninja database bridge and MCP interface.
+    pt_BR: Ponte remota para bancos de dados do Binary Ninja e interface MCP.
+  caution: ''
+- id: rizinorg--rizin-mcp
+  full_name: rizinorg/rizin-mcp
+  owner: rizinorg
+  repo: rizin-mcp
+  url: https://github.com/rizinorg/rizin-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - go-rust
+  - native
+  tags:
+  - disasm-mcp
+  - mcp
+  - rust
+  language: Rust
+  license: LGPL-3.0
+  stars: 3
+  forks: 3
+  size_kb: 534
+  pushed_at: '2026-12-17'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Rizin MCP server
+  inference_impact:
+    en: Pure-Rust MCP server for Rizin supporting in-process librz_core and RzIL emulation.
+    pt_BR: Servidor MCP em Rust puro para Rizin com librz_core in-process e emulacao RzIL.
+  caution: ''
+- id: kadohack12--dogbolt-mcp
+  full_name: kadohack12/dogbolt-mcp
+  owner: kadohack12
+  repo: dogbolt-mcp
+  url: https://github.com/kadohack12/dogbolt-mcp
+  category: disasm-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - ir-lift
+  targets:
+  - native
+  tags:
+  - ai-tools
+  - angr
+  - binary-analysis
+  - binary-ninja
+  - claude-desktop
+  - cursor
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 1
+  forks: 0
+  size_kb: 29
+  pushed_at: '2026-11-24'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Decompile binaries directly in Claude, Cursor & LLMs using Ghidra, Hex-Rays & Binary Ninja via Dogbolt.
+  inference_impact:
+    en: MCP wrapper comparing outputs across multiple decompilers (Ghidra, Hex-Rays, Binary Ninja).
+    pt_BR: Wrapper MCP para comparar saidas entre multiplos descompiladores (Ghidra, Hex-Rays, Binary Ninja).
+  caution: ''
+- id: rizinorg--cutter
+  full_name: rizinorg/cutter
+  owner: rizinorg
+  repo: cutter
+  url: https://github.com/rizinorg/cutter
+  category: disasm-mcp
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - c++
+  - cutter
+  - debugger
+  - disasm-mcp
+  - gui
+  - reverse-engineering
+  - security
+  language: C++
+  license: GPL-3.0
+  stars: 20456
+  forks: 1601
+  size_kb: 16700
+  pushed_at: '2026-12-25'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: Free and Open Source Reverse Engineering Platform powered by rizin
+  inference_impact:
+    en: Open-source RE GUI powered by Rizin.
+    pt_BR: GUI open-source de engenharia reversa baseada no Rizin.
+  caution: ''
+- id: avast--retdec
+  full_name: avast/retdec
+  owner: avast
+  repo: retdec
+  url: https://github.com/avast/retdec
+  category: disasm-mcp
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - ir-lift
+  targets:
+  - native
+  tags:
+  - c++
+  - disasm-mcp
+  language: C++
+  license: MIT
+  stars: 8690
+  forks: 1003
+  size_kb: 32717
+  pushed_at: '2026-05-26'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: RetDec is a retargetable machine-code decompiler based on LLVM.
+  inference_impact:
+    en: LLVM-based retargetable machine-code decompiler.
+    pt_BR: Descompilador multi-arquitetura baseado em LLVM.
+  caution: ''
+- id: nationalsecurityagency--ghidra
+  full_name: NationalSecurityAgency/ghidra
+  owner: NationalSecurityAgency
+  repo: ghidra
+  url: https://github.com/NationalSecurityAgency/ghidra
+  category: disasm-mcp
+  tier: heavy
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - disasm-mcp
+  - disassembler
+  - java
+  - mcp
+  - reverse-engineering
+  - software-analysis
+  language: Java
+  license: Apache-2.0
+  stars: 104219
+  forks: 12015
+  size_kb: 408546
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Ghidra is a software reverse engineering (SRE) framework
+  inference_impact:
+    en: Core NSA SRE framework (install binary release or Nix package rather than compiling from source).
+    pt_BR: Framework SRE principal da NSA (preferir release binaria ou pacote Nix).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: radareorg--radare2
+  full_name: radareorg/radare2
+  owner: radareorg
+  repo: radare2
+  url: https://github.com/radareorg/radare2
+  category: disasm-mcp
+  tier: heavy
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - binary-analysis
+  - c
+  - commandline
+  - disasm-mcp
+  - disassembler
+  - forensics
+  - hacktoberfest
+  - mcp
+  language: C
+  license: NOASSERTION
+  stars: 25747
+  forks: 3517
+  size_kb: 224976
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: UNIX-like reverse engineering framework and command-line toolset
+  inference_impact:
+    en: Core radare2 CLI RE framework (prefer package manager install).
+    pt_BR: Framework CLI radare2 (preferir instalacao via gerenciador de pacotes).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: rizinorg--rizin
+  full_name: rizinorg/rizin
+  owner: rizinorg
+  repo: rizin
+  url: https://github.com/rizinorg/rizin
+  category: disasm-mcp
+  tier: heavy
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  targets:
+  - native
+  tags:
+  - c
+  - debugging
+  - disasm-mcp
+  - exploitation
+  - mcp
+  - program-analysis
+  - reverse-engineering
+  - security
+  language: C
+  license: LGPL-3.0
+  stars: 4372
+  forks: 823
+  size_kb: 175295
+  pushed_at: '2026-12-28'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: UNIX-like reverse engineering framework and command-line toolset.
+  inference_impact:
+    en: Core Rizin RE framework (prefer package manager install).
+    pt_BR: Framework Rizin (preferir instalacao via gerenciador de pacotes).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: mxiris-reverse-engineering--ida-mcp-server
+  full_name: MxIris-Reverse-Engineering/ida-mcp-server
+  owner: MxIris-Reverse-Engineering
+  repo: ida-mcp-server
+  url: https://github.com/MxIris-Reverse-Engineering/ida-mcp-server
+  category: disasm-mcp
+  tier: archived
+  status: archived
+  mcp_support: native
+  stages:
+  - decompile
+  - ir-lift
+  - protocol
+  targets:
+  - native
+  - protocols-tls
+  tags:
+  - disasm-mcp
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 548
+  forks: 59
+  size_kb: 2495
+  pushed_at: '2025-05-29'
+  default_branch: main
+  archived: true
+  last_verified: '2026-12-28'
+  description: A Model Context Protocol server for IDA
+  inference_impact:
+    en: Archived — superseded by HexRaysSA/ida-mcp and mrexodia/ida-pro-mcp.
+    pt_BR: Arquivado — substituido por HexRaysSA/ida-mcp e mrexodia/ida-pro-mcp.
+  caution: Archived upstream; keep for historical reference only.
+  replaced_by:
+  - hexrayssa--ida-mcp
+  - mrexodia--ida-pro-mcp

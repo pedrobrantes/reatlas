@@ -1,0 +1,904 @@
+schema_version: '1.0'
+category: runtime-mobile-mcp
+tools:
+- id: zinja-coder--jadx-ai-mcp
+  full_name: zinja-coder/jadx-ai-mcp
+  owner: zinja-coder
+  repo: jadx-ai-mcp
+  url: https://github.com/zinja-coder/jadx-ai-mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - runtime
+  targets:
+  - android-apk
+  tags:
+  - ai
+  - java
+  - llm
+  - mcp
+  - mcp-server
+  - mcp-servers
+  - runtime-mobile-mcp
+  language: Java
+  license: Apache-2.0
+  stars: 3124
+  forks: 302
+  size_kb: 29057
+  pushed_at: '2026-12-01'
+  default_branch: jadx-ai
+  archived: false
+  last_verified: '2026-12-28'
+  description: Plugin for JADX to integrate MCP server
+  inference_impact:
+    en: JADX GUI plugin exposing Android APK classes, methods, manifests, xrefs, and renaming to MCP.
+    pt_BR: Plugin para JADX GUI expondo classes, metodos, manifests, xrefs e renomeacao de APKs via MCP.
+  caution: ''
+- id: duty1g--x64dbg-mcp-server
+  full_name: duty1g/x64dbg-mcp-server
+  owner: duty1g
+  repo: x64dbg-mcp-server
+  url: https://github.com/duty1g/x64dbg-mcp-server
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - protocol
+  - runtime
+  targets:
+  - native
+  - protocols-tls
+  tags:
+  - ai-agents
+  - ai-debugging
+  - binary-analysis
+  - claude
+  - claude-code
+  - malware-analysis
+  - mcp
+  - runtime-mobile-mcp
+  - zig
+  language: Zig
+  license: MIT
+  stars: 3050
+  forks: 356
+  size_kb: 1788
+  pushed_at: '2026-11-25'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger''s
+    full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set
+    breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies,
+    single-binary output, cros'
+  inference_impact:
+    en: Native Zig MCP plugin for x64dbg exposing debugger control and memory inspection.
+    pt_BR: Plugin MCP nativo em Zig para x64dbg expondo controle de depuracao e inspecao de memoria.
+  caution: ''
+- id: zinja-coder--jadx-mcp-server
+  full_name: zinja-coder/jadx-mcp-server
+  owner: zinja-coder
+  repo: jadx-mcp-server
+  url: https://github.com/zinja-coder/jadx-mcp-server
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - runtime
+  targets:
+  - android-apk
+  - python-packaged
+  tags:
+  - ai
+  - android-hacking
+  - android-reverse-engineering
+  - application-security
+  - llm
+  - mcp
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: Apache-2.0
+  stars: 883
+  forks: 140
+  size_kb: 1957
+  pushed_at: '2026-10-19'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP server for JADX-AI Plugin
+  inference_impact:
+    en: Companion Python MCP server connecting coding agents to JADX-AI plugin.
+    pt_BR: Servidor MCP em Python que conecta agentes ao plugin JADX-AI.
+  caution: ''
+- id: agentsmithers--x64dbgmcpserver
+  full_name: AgentSmithers/x64DbgMCPServer
+  owner: AgentSmithers
+  repo: x64DbgMCPServer
+  url: https://github.com/AgentSmithers/x64DbgMCPServer
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - native
+  tags:
+  - c
+  - mcp
+  - runtime-mobile-mcp
+  language: C#
+  license: NONE
+  stars: 761
+  forks: 106
+  size_kb: 563
+  pushed_at: '2026-10-04'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: x64DbgMCPServer made from c# with Claude, Windsurf and Cursor support
+  inference_impact:
+    en: C# x64dbg MCP server targeting Windows RE workflows.
+    pt_BR: Servidor MCP em C# para x64dbg.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: zinja-coder--apktool-mcp-server
+  full_name: zinja-coder/apktool-mcp-server
+  owner: zinja-coder
+  repo: apktool-mcp-server
+  url: https://github.com/zinja-coder/apktool-mcp-server
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - android-apk
+  tags:
+  - ai
+  - android
+  - apktool
+  - llm
+  - mcp
+  - mcp-server
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: Apache-2.0
+  stars: 727
+  forks: 81
+  size_kb: 6216
+  pushed_at: '2026-07-02'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: A MCP Server for APK Tool (Part of Android Reverse Engineering MCP Suites)
+  inference_impact:
+    en: MCP server for Apktool resource/smali decoding and Android package inspection.
+    pt_BR: Servidor MCP para Apktool cobrindo decodificacao de recursos/smali e inspecao de APKs.
+  caution: ''
+- id: wasdubya--x64dbgmcp
+  full_name: Wasdubya/x64dbgMCP
+  owner: Wasdubya
+  repo: x64dbgMCP
+  url: https://github.com/Wasdubya/x64dbgMCP
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - protocol
+  - runtime
+  targets:
+  - native
+  - protocols-tls
+  tags:
+  - c++
+  - mcp
+  - runtime-mobile-mcp
+  language: C++
+  license: GPL-3.0
+  stars: 617
+  forks: 73
+  size_kb: 5329
+  pushed_at: '2026-06-05'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Model Context Protocol for x64dbg & x32dbg
+  inference_impact:
+    en: x64dbg/x32dbg MCP server implementation.
+    pt_BR: Implementacao de servidor MCP para x64dbg/x32dbg.
+  caution: ''
+- id: 0xkoda--wiremcp
+  full_name: 0xKoda/WireMCP
+  owner: 0xKoda
+  repo: WireMCP
+  url: https://github.com/0xKoda/WireMCP
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - protocol
+  - runtime
+  - triage
+  targets:
+  - native
+  - protocols-tls
+  tags:
+  - javascript
+  - llm
+  - mcp
+  - network-analysis
+  - runtime-mobile-mcp
+  - wireshark
+  language: JavaScript
+  license: MIT
+  stars: 612
+  forks: 66
+  size_kb: 214
+  pushed_at: '2025-07-09'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: An MCP for WireShark (tshark). Empower LLM's with realtime network traffic analysis capability
+  inference_impact:
+    en: Real-time network capture MCP server built on tshark.
+    pt_BR: Servidor MCP de captura de rede em tempo real sobre tshark.
+  caution: ''
+- id: setsunayukiovo--x64dbg-mcp
+  full_name: SetsunaYukiOvO/x64dbg-mcp
+  owner: SetsunaYukiOvO
+  repo: x64dbg-mcp
+  url: https://github.com/SetsunaYukiOvO/x64dbg-mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - runtime
+  targets:
+  - native
+  tags:
+  - c++
+  - mcp
+  - runtime-mobile-mcp
+  language: C++
+  license: MIT
+  stars: 566
+  forks: 80
+  size_kb: 693
+  pushed_at: '2026-10-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP server plugin for x64dbg debugger - enables AI agents and external tools to control debugging
+    via JSON-RPC 2.0 over HTTP/SSE
+  inference_impact:
+    en: Native C++ x64dbg MCP plugin for breakpoints, stepping, and expression evaluation.
+    pt_BR: Plugin MCP nativo em C++ para x64dbg (breakpoints, stepping, avaliacao de expressoes).
+  caution: ''
+- id: bx33661--wireshark-mcp
+  full_name: bx33661/Wireshark-MCP
+  owner: bx33661
+  repo: Wireshark-MCP
+  url: https://github.com/bx33661/Wireshark-MCP
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - protocol
+  - runtime
+  targets:
+  - protocols-tls
+  tags:
+  - ai-agents
+  - mcp
+  - network-security
+  - packet-analysis
+  - pcap
+  - python
+  - runtime-mobile-mcp
+  - tshark
+  language: Python
+  license: MIT
+  stars: 455
+  forks: 53
+  size_kb: 10751
+  pushed_at: '2026-12-19'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Wireshark-MCP，Give your AI assistant a packet analyzer. Drop a .pcap file, ask questions in plain
+    English — get answers backed by real tshark data.
+  inference_impact:
+    en: Wireshark/tshark MCP server for conversational PCAP triage and protocol inference.
+    pt_BR: Servidor MCP para Wireshark/tshark voltado a triagem de PCAPs e inferencia de protocolos.
+  caution: ''
+- id: 1013503897--jadx-headless-mcp
+  full_name: 1013503897/jadx-headless-mcp
+  owner: '1013503897'
+  repo: jadx-headless-mcp
+  url: https://github.com/1013503897/jadx-headless-mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - ir-lift
+  - runtime
+  targets:
+  - android-apk
+  tags:
+  - android
+  - android-reverse-engineering
+  - apk
+  - apk-analysis
+  - claude-code-plugin
+  - decompiler
+  - kotlin
+  - mcp
+  - runtime-mobile-mcp
+  language: Kotlin
+  license: NOASSERTION
+  stars: 218
+  forks: 45
+  size_kb: 581
+  pushed_at: '2026-12-23'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Headless MCP server for Android APK static analysis, built directly on jadx-core. No JADX GUI required.
+  inference_impact:
+    en: Headless Kotlin MCP server built directly on jadx-core — zero GUI needed.
+    pt_BR: Servidor MCP headless em Kotlin sobre jadx-core — dispensa JADX GUI.
+  caution: ''
+- id: signal-slot--mcp-gdb
+  full_name: signal-slot/mcp-gdb
+  owner: signal-slot
+  repo: mcp-gdb
+  url: https://github.com/signal-slot/mcp-gdb
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - electron-js
+  - native
+  tags:
+  - javascript
+  - mcp
+  - runtime-mobile-mcp
+  language: JavaScript
+  license: NONE
+  stars: 164
+  forks: 29
+  size_kb: 121
+  pushed_at: '2026-07-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: ''
+  inference_impact:
+    en: Lightweight GDB MCP server over Node/TS.
+    pt_BR: Servidor MCP leve para GDB.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: bromoket--x64dbg_mcp
+  full_name: bromoket/x64dbg_mcp
+  owner: bromoket
+  repo: x64dbg_mcp
+  url: https://github.com/bromoket/x64dbg_mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - native
+  tags:
+  - ai-debugging
+  - binary-analysis
+  - c++
+  - claude
+  - cpp
+  - debugger
+  - malware-analysis
+  - mcp
+  - runtime-mobile-mcp
+  language: C++
+  license: MIT
+  stars: 148
+  forks: 33
+  size_kb: 613
+  pushed_at: '2026-12-22'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Drive x64dbg with your AI. MCP server: 23 mega-tools / 153 endpoints for breakpoints, memory, disasm,
+    tracing, anti-debug & PE dumping. Claude/Cursor/Windsurf/Cline. All local.'
+  inference_impact:
+    en: High-density x64dbg MCP server (23 mega-tools / 153 endpoints).
+    pt_BR: Servidor MCP denso para x64dbg (23 mega-ferramentas / 153 endpoints).
+  caution: ''
+- id: mobilehackinglab--jadx-mcp-plugin
+  full_name: mobilehackinglab/jadx-mcp-plugin
+  owner: mobilehackinglab
+  repo: jadx-mcp-plugin
+  url: https://github.com/mobilehackinglab/jadx-mcp-plugin
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - decompile
+  - runtime
+  targets:
+  - android-apk
+  tags:
+  - java
+  - mcp
+  - runtime-mobile-mcp
+  language: Java
+  license: NONE
+  stars: 108
+  forks: 14
+  size_kb: 61
+  pushed_at: '2026-02-04'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: ''
+  inference_impact:
+    en: Lightweight JADX MCP plugin by Mobile Hacking Lab.
+    pt_BR: Plugin MCP leve para JADX mantido pelo Mobile Hacking Lab.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: augenthere--rea-android
+  full_name: augenthere/Rea-Android
+  owner: augenthere
+  repo: Rea-Android
+  url: https://github.com/augenthere/Rea-Android
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - runtime
+  targets:
+  - android-apk
+  - native
+  tags:
+  - android
+  - android-reverse-engineering
+  - apk-analysis
+  - ghidra
+  - jadx
+  - mcp
+  - runtime-mobile-mcp
+  - typescript
+  language: TypeScript
+  license: Apache-2.0
+  stars: 83
+  forks: 9
+  size_kb: 28762
+  pushed_at: '2026-12-25'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: REA Android Ultimate — Reverse Engineer Anything — All-in-one reverse engineering kit for Android.
+    Ghidra + rizin + JADX + MCP server. Fully offline, 200+ tools.
+  inference_impact:
+    en: Android-focused REA workflow kit integrating static and dynamic inspection.
+    pt_BR: Kit REA focado em Android integrando inspecao estatica e dinamica.
+  caution: ''
+- id: weirdmachine64--sharkmcp
+  full_name: weirdmachine64/SharkMCP
+  owner: weirdmachine64
+  repo: SharkMCP
+  url: https://github.com/weirdmachine64/SharkMCP
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - ir-lift
+  - protocol
+  - runtime
+  - type-recovery
+  targets:
+  - protocols-tls
+  tags:
+  - ctf
+  - mcp
+  - python
+  - runtime-mobile-mcp
+  - traffic-analysis
+  - wireshark
+  language: Python
+  license: MIT
+  stars: 78
+  forks: 2
+  size_kb: 21053
+  pushed_at: '2026-04-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A swiss-knife MCP server for analysing PCAP files
+  inference_impact:
+    en: MCP server exposing Wireshark sharkd daemon directly for fast structured packet queries.
+    pt_BR: Servidor MCP expondo o daemon sharkd do Wireshark para consultas estruturadas rapidas.
+  caution: ''
+- id: smadi0x86--mdb-mcp
+  full_name: smadi0x86/MDB-MCP
+  owner: smadi0x86
+  repo: MDB-MCP
+  url: https://github.com/smadi0x86/MDB-MCP
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - native
+  tags:
+  - debugging
+  - gdb
+  - mcp
+  - mcp-server
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: GPL-3.0
+  stars: 75
+  forks: 10
+  size_kb: 922
+  pushed_at: '2026-10-07'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Multi Debugger MCP server that enables LLMs to interact with GDB and LLDB for binary debugging and
+    analysis.
+  inference_impact:
+    en: Multi-debugger MCP server unifying GDB and LLDB for dynamic verification of static hypotheses.
+    pt_BR: Servidor MCP multi-debugger unificando GDB e LLDB para validar hipoteses estaticas dinamicamente.
+  caution: ''
+- id: pansila--mcp_server_gdb
+  full_name: pansila/mcp_server_gdb
+  owner: pansila
+  repo: mcp_server_gdb
+  url: https://github.com/pansila/mcp_server_gdb
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  - triage
+  targets:
+  - go-rust
+  - native
+  tags:
+  - agent
+  - ai
+  - llm
+  - mcp
+  - mcp-server
+  - runtime-mobile-mcp
+  - rust
+  language: Rust
+  license: MIT
+  stars: 69
+  forks: 15
+  size_kb: 126
+  pushed_at: '2025-09-17'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP Server to expose the GDB debugging capabilities
+  inference_impact:
+    en: Rust MCP server exposing GDB debugging capabilities.
+    pt_BR: Servidor MCP em Rust expondo capacidades de depuracao do GDB.
+  caution: ''
+- id: flyphantomfly--android-re-mcp
+  full_name: FlyPhantomFly/android-re-mcp
+  owner: FlyPhantomFly
+  repo: android-re-mcp
+  url: https://github.com/FlyPhantomFly/android-re-mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - protocol
+  - runtime
+  - verify
+  targets:
+  - android-apk
+  - native
+  - protocols-tls
+  tags:
+  - adb
+  - android
+  - apk
+  - dynamic-analysis
+  - frida
+  - javascript
+  - mcp
+  - runtime-mobile-mcp
+  language: JavaScript
+  license: MIT
+  stars: 40
+  forks: 4
+  size_kb: 4521
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Android reverse engineering for LLMs: one MCP server, 163 tools: decompile, hook, trace traffic,
+    patch smali or dex, validate and merge dexes, read resources, dump and rebuild loaded libraries, patch native
+    code, sign, reinstall. adb, Frida, mitmproxy, proxypin, apktool, jadx, dexfile-cli. Be sure to leave a star
+    if you like it.'
+  inference_impact:
+    en: 'Unified Android RE MCP server (163 tools: decompile, hook, trace).'
+    pt_BR: 'Servidor MCP unificado de ER Android (163 ferramentas: descompilar, hookar, rastrear).'
+  caution: ''
+- id: rocketmadev--pwndbg-mcp
+  full_name: RocketMaDev/pwndbg-mcp
+  owner: RocketMaDev
+  repo: pwndbg-mcp
+  url: https://github.com/RocketMaDev/pwndbg-mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  - triage
+  targets:
+  - native
+  tags:
+  - ai
+  - gdb
+  - mcp
+  - mcp-server
+  - pwndbg
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: MIT
+  stars: 39
+  forks: 5
+  size_kb: 352
+  pushed_at: '2026-04-07'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: An MCP tool endows AI agent with the capability to debug ELF
+  inference_impact:
+    en: MCP server wrapping pwndbg for ELF debugging, memory inspection, and register tracing.
+    pt_BR: Servidor MCP para pwndbg cobrindo depuracao ELF, inspecao de memoria e rastreio de registradores.
+  caution: ''
+- id: ddudle--ctxdebug
+  full_name: DdUdle/ctxdebug
+  owner: DdUdle
+  repo: ctxdebug
+  url: https://github.com/DdUdle/ctxdebug
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - native
+  tags:
+  - mcp
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: MIT
+  stars: 31
+  forks: 3
+  size_kb: 3266
+  pushed_at: '2026-09-23'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP-powered reverse engineering platform connecting WinDbg, IDA Pro & x64dbg with 160+ AI-accessible
+    debugging and analysis tools.
+  inference_impact:
+    en: Cross-tool MCP platform connecting WinDbg, IDA Pro, and x64dbg.
+    pt_BR: Plataforma MCP conectando WinDbg, IDA Pro e x64dbg.
+  caution: ''
+- id: gindhar2112--frida-mcp
+  full_name: Gindhar2112/frida-mcp
+  owner: Gindhar2112
+  repo: frida-mcp
+  url: https://github.com/Gindhar2112/frida-mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - protocol
+  - runtime
+  targets:
+  - android-apk
+  - native
+  - protocols-tls
+  tags:
+  - aarch64
+  - ai-security
+  - android
+  - browser-extension
+  - frida
+  - fridacontainer
+  - mcp
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: NONE
+  stars: 19
+  forks: 7
+  size_kb: 589
+  pushed_at: '2026-10-14'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Enable AI-driven automated Android dynamic analysis by controlling Frida through the Model Context
+    Protocol for streamlined reverse engineering.
+  inference_impact:
+    en: Frida MCP server enabling AI-driven dynamic hooking and runtime argument capture.
+    pt_BR: Servidor MCP para Frida permitindo hooking dinamico e captura de argumentos em runtime.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: karimodm--angrmcp
+  full_name: karimodm/angrMCP
+  owner: karimodm
+  repo: angrMCP
+  url: https://github.com/karimodm/angrMCP
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  - symbolic
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - mcp
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: MIT
+  stars: 10
+  forks: 2
+  size_kb: 338
+  pushed_at: '2025-12-03'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: LLMs that break your binaries apart. MCP for angr framework.
+  inference_impact:
+    en: MCP server exposing angr symbolic execution, CFG recovery, and constraint solving.
+    pt_BR: Servidor MCP expondo execucao simbolica, CFG e resolucao de restricoes com angr.
+  caution: ''
+- id: sandbornm--angr_mcp
+  full_name: sandbornm/angr_mcp
+  owner: sandbornm
+  repo: angr_mcp
+  url: https://github.com/sandbornm/angr_mcp
+  category: runtime-mobile-mcp
+  tier: core
+  status: active
+  mcp_support: plugin
+  stages:
+  - runtime
+  - symbolic
+  targets:
+  - native
+  tags:
+  - mcp
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: Apache-2.0
+  stars: 6
+  forks: 2
+  size_kb: 2137
+  pushed_at: '2026-11-03'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: angr-management plugin that embeds an MCP server for LLM-driven binary analysis
+  inference_impact:
+    en: angr-management plugin embedding an MCP server.
+    pt_BR: Plugin para angr-management com servidor MCP embutido.
+  caution: ''
+- id: dnakov--frida-mcp
+  full_name: dnakov/frida-mcp
+  owner: dnakov
+  repo: frida-mcp
+  url: https://github.com/dnakov/frida-mcp
+  category: runtime-mobile-mcp
+  tier: extra
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - native
+  - python-packaged
+  tags:
+  - mcp
+  - python
+  - runtime-mobile-mcp
+  language: Python
+  license: MIT
+  stars: 515
+  forks: 74
+  size_kb: 75150
+  pushed_at: '2025-05-12'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: MCP stdio server for frida
+  inference_impact:
+    en: Popular Python stdio Frida MCP server (older push date than Gindhar2112/frida-mcp).
+    pt_BR: Servidor MCP popular em Python para Frida (ultimo push mais antigo que Gindhar2112/frida-mcp).
+  caution: ''
+- id: x64dbg--x64dbg
+  full_name: x64dbg/x64dbg
+  owner: x64dbg
+  repo: x64dbg
+  url: https://github.com/x64dbg/x64dbg
+  category: runtime-mobile-mcp
+  tier: heavy
+  status: active
+  mcp_support: native
+  stages:
+  - runtime
+  targets:
+  - native
+  tags:
+  - binary-analysis
+  - c++
+  - ctf
+  - cybersecurity
+  - debugger
+  - debugging
+  - disassembler
+  - mcp
+  - runtime-mobile-mcp
+  language: C++
+  license: NOASSERTION
+  stars: 50724
+  forks: 3008
+  size_kb: 65966
+  pushed_at: '2026-12-06'
+  default_branch: development
+  archived: false
+  last_verified: '2026-12-28'
+  description: An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.
+  inference_impact:
+    en: Windows user-mode debugger source (install release binaries on Windows).
+    pt_BR: Codigo-fonte do debugger Windows x64dbg (preferir binarios de release).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.

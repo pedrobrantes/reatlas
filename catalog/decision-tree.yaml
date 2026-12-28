@@ -1,0 +1,98 @@
+schema_version: "1.0"
+default_target: native
+rules:
+  - id: rule-electron-js
+    target_id: electron-js
+    match_extensions: [".asar", ".js", ".mjs", ".cjs", ".map"]
+    match_keywords: ["electron", "webpack", "vite", "browserify", "javascript", "obfuscator", "spa", "bundle", "node"]
+    match_magics: ["asar"]
+    rationale: Unpack ASAR/bundles and deobfuscate JS AST before passing code into an LLM context.
+    recommended_tool_ids: [morluto--rea, j4k0xb--webcrack, pionxzh--wakaru, humansecurity--restringer, vmoranv--jshookmcp]
+
+  - id: rule-wasm
+    target_id: wasm
+    match_extensions: [".wasm", ".wat"]
+    match_keywords: ["wasm", "webassembly", "emscripten"]
+    match_magics: ["0061736d"]
+    rationale: Decode WebAssembly modules alongside their JS glue code using WABT and structured binary analysis.
+    recommended_tool_ids: [webassembly--wabt, morluto--rea, sai2fast--zword]
+
+  - id: rule-flutter-rn
+    target_id: flutter-rn
+    match_extensions: [".hbc", "libapp.so", "libflutter.so", "index.android.bundle"]
+    match_keywords: ["flutter", "dart", "libapp.so", "libflutter", "hermes", "react native", "react-native"]
+    match_magics: ["c61fbc03"]
+    rationale: Use snapshot/bytecode-specific lifters (blutter/reFlutter or hermes-dec) rather than generic native disassembly.
+    recommended_tool_ids: [worawit--blutter, impact-i--reflutter, p1sec--hermes-dec, gojue--ecapture]
+
+  - id: rule-unity-il2cpp
+    target_id: unity-il2cpp
+    match_extensions: ["global-metadata.dat", "libil2cpp.so", "gameassembly.dll"]
+    match_keywords: ["il2cpp", "unity", "global-metadata", "gameassembly"]
+    match_magics: ["fab11baf"]
+    rationale: Map IL2CPP metadata back to native offsets before decompiling or hooking methods.
+    recommended_tool_ids: [perfare--il2cppdumper, samboycoding--cpp2il, vfsfitvnm--frida-il2cpp-bridge, morluto--rea]
+
+  - id: rule-android-apk
+    target_id: android-apk
+    match_extensions: [".apk", ".aab", ".dex", ".smali"]
+    match_keywords: ["android", "apk", "dex", "dalvik", "jni", "smali", "jadx", "apktool"]
+    match_magics: ["6465780a"]
+    rationale: Combine headless JADX decompilation, Apktool resources, Ghidra for JNI .so libs, and Frida/eBPF runtime checks.
+    recommended_tool_ids: [1013503897--jadx-headless-mcp, zinja-coder--apktool-mcp-server, gindhar2112--frida-mcp, sensepost--objection, fausto-404--ai-mobile-reverse-skills]
+
+  - id: rule-ios-macos
+    target_id: ios-macos
+    match_extensions: [".ipa", ".plist", ".ips", ".dylib", ".app"]
+    match_keywords: ["ios", "macos", "apple", "mach-o", "macho", "dyld", "swift", "objc", "ipa"]
+    match_magics: ["feedfacf", "cafebabe"]
+    rationale: Inspect plists/caches/ObjC/Swift metadata with ipsw and REA before deep Mach-O analysis.
+    recommended_tool_ids: [blacktop--ipsw, morluto--rea, bethington--ghidra-mcp, hexrayssa--ida-mcp]
+
+  - id: rule-dotnet-jvm
+    target_id: dotnet-jvm
+    match_extensions: [".jar", ".class", ".war", ".nupkg", ".baml", ".resources"]
+    match_keywords: ["dotnet", ".net", "csharp", "c#", "ilspy", "dnspy", "jvm", "java", "kotlin", "cli", "msil"]
+    match_magics: ["cafebabe"]
+    rationale: Decompile managed bytecode to high-level C#/Java directly to preserve original type hierarchies.
+    recommended_tool_ids: [icsharpcode--ilspy, dnspyex--dnspy, vineflower--vineflower, col-e--recaf, morluto--rea]
+
+  - id: rule-python-packaged
+    target_id: python-packaged
+    match_extensions: [".pyc", ".pyo", ".pyz"]
+    match_keywords: ["python", "pyinstaller", "cpython", "pyc", "meipass", "nuitka"]
+    match_magics: []
+    rationale: Extract embedded CArchive first, then decompile modern bytecode with pylingual or pycdc.
+    recommended_tool_ids: [extremecoders-re--pyinstxtractor, syssec-utd--pylingual, zrax--pycdc, morluto--rea]
+
+  - id: rule-go-rust
+    target_id: go-rust
+    match_extensions: []
+    match_keywords: ["golang", "go binary", "gopclntab", "rust", "cargo-auditable", "uniffi"]
+    match_magics: []
+    rationale: Recover compiler metadata, (ptr, len) strings, and crate/module inventories before native pseudocode inspection.
+    recommended_tool_ids: [goretk--redress, morluto--rea, bethington--ghidra-mcp, clearbluejar--pyghidra-mcp]
+
+  - id: rule-firmware-iot
+    target_id: firmware-iot
+    match_extensions: [".bin", ".img", ".fw", ".rom", ".squashfs", ".jffs2", ".uf2"]
+    match_keywords: ["firmware", "uefi", "nvram", "iot", "esp32", "squashfs", "flash", "bootloader", "router"]
+    match_magics: ["68737173"]
+    rationale: Extract nested filesystems recursively with unblob/binwalk, then analyze linked binaries together in pyghidra-mcp.
+    recommended_tool_ids: [onekey-sec--unblob, refirmlabs--binwalk, clearbluejar--pyghidra-mcp, qilingframework--qiling, morluto--rea]
+
+  - id: rule-protocols-tls
+    target_id: protocols-tls
+    match_extensions: [".pcap", ".pcapng", ".har", ".saz", ".qlog", ".ksy", ".proto"]
+    match_keywords: ["protocol", "pcap", "wireshark", "tshark", "sharkd", "tls", "ssl", "protobuf", "grpc", "usb", "network", "packet", "http2", "websocket"]
+    match_magics: ["a1b2c3d4", "0a0d0d0a"]
+    rationale: Capture plaintext TLS via eBPF, inspect packets with sharkd/tshark MCP, and validate multi-sample Kaitai/Protobuf schemas.
+    recommended_tool_ids: [gojue--ecapture, weirdmachine64--sharkmcp, nccgroup--blackboxprotobuf, kaitai-io--kaitai_struct, emirmrkaljevic--usb-rea]
+
+  - id: rule-native
+    target_id: native
+    match_extensions: [".elf", ".exe", ".dll", ".so", ".sys", ".o", ".pdb"]
+    match_keywords: ["native", "elf", "pe", "c++", "assembly", "stripped", "ghidra", "ida", "binary", "decompile", "mba", "pdb"]
+    match_magics: ["7f454c46", "4d5a"]
+    rationale: Triage packers/capabilities/strings, lift to typed IR with Ghidra/r2ghidra + TypePatchLLM/DeGPT, then verify with deterministic tools.
+    recommended_tool_ids: [horsicq--detect-it-easy, mandiant--capa, mandiant--flare-floss, bethington--ghidra-mcp, elfonie--typepatchllm, 2akouwu--reverify]

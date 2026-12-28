@@ -1,0 +1,383 @@
+schema_version: '1.0'
+category: llm-decompilation
+tools:
+- id: albertan017--llm4decompile
+  full_name: albertan017/LLM4Decompile
+  owner: albertan017
+  repo: LLM4Decompile
+  url: https://github.com/albertan017/LLM4Decompile
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - all
+  tags:
+  - binary
+  - decompile
+  - large-language-models
+  - llm-decompilation
+  - python
+  - reverse-engineering
+  language: Python
+  license: MIT
+  stars: 7380
+  forks: 597
+  size_kb: 31156
+  pushed_at: '2026-02-12'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Reverse Engineering: Decompiling Binary Code with Large Language Models'
+  inference_impact:
+    en: Open-source decompilation LLM family (End + Ref refinement) improving C readability and re-executability.
+    pt_BR: Familia de LLMs open-source para descompilacao (End + Ref) melhorando legibilidade e re-executabilidade
+      em C.
+  caution: ''
+- id: elfonie--typepatchllm
+  full_name: Elfonie/TypePatchLLM
+  owner: Elfonie
+  repo: TypePatchLLM
+  url: https://github.com/Elfonie/TypePatchLLM
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: native
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - ai-agents
+  - binary-analysis
+  - decompilation
+  - gguf
+  - ghidra
+  - ghidra-plugin
+  - llm-decompilation
+  - mcp
+  - python
+  language: Python
+  license: MIT
+  stars: 223
+  forks: 15
+  size_kb: 19678
+  pushed_at: '2026-12-14'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Recover C and C++ types locally in Ghidra. Query saved structs from your coding agent over MCP. No
+    API key needed for type recovery.
+  inference_impact:
+    en: Local C/C++ struct/type recovery in Ghidra exposed over MCP so agents read accurately typed code.
+    pt_BR: Recuperacao local de structs/tipos C/C++ no Ghidra exposta via MCP para leitura tipada pelo agente.
+  caution: ''
+- id: vul337--jtrans
+  full_name: vul337/jTrans
+  owner: vul337
+  repo: jTrans
+  url: https://github.com/vul337/jTrans
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - diffing
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - llm-decompilation
+  - python
+  language: Python
+  license: MIT
+  stars: 197
+  forks: 27
+  size_kb: 1693
+  pushed_at: '2025-04-10'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Official code of jTrans: Jump-Aware Transformer for Binary Code Similarity Detection'
+  inference_impact:
+    en: Jump-aware Transformer for binary code similarity detection (matching stripped functions to known libraries).
+    pt_BR: Transformer sensivel a saltos para deteccao de similaridade binaria e identificacao de funcoes conhecidas.
+  caution: ''
+- id: cmustrudel--dirty
+  full_name: CMUSTRUDEL/DIRTY
+  owner: CMUSTRUDEL
+  repo: DIRTY
+  url: https://github.com/CMUSTRUDEL/DIRTY
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - ir-lift
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - llm-decompilation
+  - python
+  language: Python
+  license: MIT
+  stars: 191
+  forks: 28
+  size_kb: 13760
+  pushed_at: '2023-09-08'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'DIRTY: Augmenting Decompiler Output with Learned Variable Names and Types'
+  inference_impact:
+    en: Transformer architecture and DIRT methodology for recovering variable names and data types from stripped
+      code.
+    pt_BR: Arquitetura Transformer e metodologia DIRT para recuperar nomes de variaveis e tipos em binarios stripped.
+  caution: ''
+- id: peiweihu--degpt
+  full_name: PeiweiHu/DeGPT
+  owner: PeiweiHu
+  repo: DeGPT
+  url: https://github.com/PeiweiHu/DeGPT
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - all
+  tags:
+  - llm-decompilation
+  - python
+  language: Python
+  license: NONE
+  stars: 133
+  forks: 13
+  size_kb: 7460
+  pushed_at: '2024-09-08'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: (NDSS 2024) Optimizing Decompiler Output with LLM
+  inference_impact:
+    en: NDSS 2024 three-role LLM pipeline (Refiner/Advisor/Operator) optimizing decompiler output without breaking
+      semantics.
+    pt_BR: Pipeline de 3 papeis (NDSS 2024) otimizando saida de descompiladores preservando semantica.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: hgarrereyn--stride
+  full_name: hgarrereyn/STRIDE
+  owner: hgarrereyn
+  repo: STRIDE
+  url: https://github.com/hgarrereyn/STRIDE
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - runtime
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - decompilation
+  - llm-decompilation
+  - python
+  - reverse-engineering
+  language: Python
+  license: MIT
+  stars: 124
+  forks: 4
+  size_kb: 384
+  pushed_at: '2024-07-04'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: simple type recognition in decompiled executables
+  inference_impact:
+    en: Fast CPU-only contextual type and variable-name recovery engine for decompiled executables.
+    pt_BR: Motor rapido somente-CPU para recuperacao contextual de tipos e nomes de variaveis.
+  caution: ''
+- id: sefcom--varbert
+  full_name: sefcom/VarBERT
+  owner: sefcom
+  repo: VarBERT
+  url: https://github.com/sefcom/VarBERT
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - all
+  tags:
+  - llm-decompilation
+  - python
+  language: Python
+  license: NONE
+  stars: 69
+  forks: 6
+  size_kb: 122
+  pushed_at: '2025-12-17'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: ''
+  inference_impact:
+    en: IEEE S&P BERT-based model predicting semantically meaningful variable names in decompiled output.
+    pt_BR: Modelo baseado em BERT (IEEE S&P) para prever nomes semanticos de variaveis em codigo descompilado.
+  caution: No SPDX license detected upstream; treat as link/reference only.
+- id: krxi--asmsense
+  full_name: krxi/asmsense
+  owner: krxi
+  repo: asmsense
+  url: https://github.com/krxi/asmsense
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - assembly
+  - binary-analysis
+  - dataset
+  - decompilation
+  - huggingface
+  - llm
+  - llm-decompilation
+  - python
+  language: Python
+  license: MIT
+  stars: 21
+  forks: 2
+  size_kb: 54072
+  pushed_at: '2026-11-05'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'asmsense: a small model that names and describes functions in stripped x86-64 binaries. Open dataset,
+    baselines, and LoRA experiments.'
+  inference_impact:
+    en: Small specialized model naming and summarizing stripped x86-64 functions locally.
+    pt_BR: Modelo compacto especializado em nomear e resumir funcoes x86-64 stripped localmente.
+  caution: ''
+- id: rub-softsec--irs-llm-decompilation
+  full_name: rub-softsec/irs-llm-decompilation
+  owner: rub-softsec
+  repo: irs-llm-decompilation
+  url: https://github.com/rub-softsec/irs-llm-decompilation
+  category: llm-decompilation
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - ir-lift
+  - runtime
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - c++
+  - llm-decompilation
+  language: C++
+  license: GPL-3.0
+  stars: 0
+  forks: 0
+  size_kb: 394
+  pushed_at: '2026-10-07'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Code that evaluates LLM-based binary decompilation from hierarchical intermediate representations
+    (IRs) and disassembly: 4 commercial LLMs, 4 Binary Ninja representation levels (disassembly, LLIL, MLIL, HLIL),
+    4 optimization levels (-O0 to -O3), two pipelines (ExeBench and V8) and a hierarchical error taxonomy.'
+  inference_impact:
+    en: Benchmark comparing how feeding LLIL/MLIL/HLIL vs assembly changes LLM decompilation accuracy.
+    pt_BR: Benchmark comparando como LLIL/MLIL/HLIL versus assembly afetam a precisao de descompilacao por LLMs.
+  caution: ''
+- id: binaryai--sdk
+  full_name: binaryai/sdk
+  owner: binaryai
+  repo: sdk
+  url: https://github.com/binaryai/sdk
+  category: llm-decompilation
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - diffing
+  - type-recovery
+  targets:
+  - all
+  tags:
+  - llm-decompilation
+  - python
+  language: Python
+  license: GPL-3.0
+  stars: 506
+  forks: 72
+  size_kb: 2694
+  pushed_at: '2026-02-09'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Get results of binaryai.cn using our SDK
+  inference_impact:
+    en: Tencent BinaryAI SDK for cloud binary-to-source similarity matching.
+    pt_BR: SDK do BinaryAI para matching neural de similaridade binario-codigo.
+  caution: ''
+- id: neversight--neverd
+  full_name: NeverSight/NeverD
+  owner: NeverSight
+  repo: NeverD
+  url: https://github.com/NeverSight/NeverD
+  category: llm-decompilation
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - ir-lift
+  - type-recovery
+  targets:
+  - native
+  tags:
+  - ai
+  - binary-analysis
+  - bpf
+  - c++
+  - coff
+  - compiler
+  - decompiler
+  - llm-decompilation
+  language: C++
+  license: NOASSERTION
+  stars: 578
+  forks: 30
+  size_kb: 628456
+  pushed_at: '2026-12-28'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]
+  inference_impact:
+    en: AI-friendly LLVM-based 1:1 lifter/decompiler [WIP, large repo].
+    pt_BR: Lifter/descompilador 1:1 baseado em LLVM voltado para IA [WIP, repo grande].
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.

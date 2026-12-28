@@ -1,0 +1,1353 @@
+schema_version: '1.0'
+category: ecosystems-dynamic
+tools:
+- id: gojue--ecapture
+  full_name: gojue/ecapture
+  owner: gojue
+  repo: ecapture
+  url: https://github.com/gojue/ecapture
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - protocol
+  - triage
+  targets:
+  - android-apk
+  - native
+  - protocols-tls
+  tags:
+  - android
+  - boringssl
+  - c
+  - ebpf
+  - ecosystems-dynamic
+  - gnutls
+  - golang
+  - linux
+  language: C
+  license: Apache-2.0
+  stars: 15683
+  forks: 1670
+  size_kb: 18401
+  pushed_at: '2026-12-26'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android
+    on x86_64\arm64 and loong64.
+  inference_impact:
+    en: eBPF-based SSL/TLS plaintext capture with zero MITM proxy or CA certificate setup.
+    pt_BR: Captura de plaintext SSL/TLS via eBPF sem proxy MITM nem instalacao de certificado CA.
+  caution: ''
+- id: perfare--il2cppdumper
+  full_name: Perfare/Il2CppDumper
+  owner: Perfare
+  repo: Il2CppDumper
+  url: https://github.com/Perfare/Il2CppDumper
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - native
+  - unity-il2cpp
+  tags:
+  - c
+  - ecosystems-dynamic
+  - il2cpp
+  - reverse-engineering
+  - unity
+  - unity3d
+  language: C#
+  license: MIT
+  stars: 9800
+  forks: 1999
+  size_kb: 1005
+  pushed_at: '2024-08-18'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Unity il2cpp reverse engineer
+  inference_impact:
+    en: Maps Unity IL2CPP global-metadata.dat back to native binary offsets and headers.
+    pt_BR: Mapeia global-metadata.dat do Unity IL2CPP para offsets nativos e cabecalhos.
+  caution: ''
+- id: sensepost--objection
+  full_name: sensepost/objection
+  owner: sensepost
+  repo: objection
+  url: https://github.com/sensepost/objection
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - android-apk
+  - ios-macos
+  - native
+  tags:
+  - android
+  - ecosystems-dynamic
+  - framework
+  - frida
+  - instrumentation
+  - ios
+  - mobile
+  - python
+  language: Python
+  license: GPL-3.0
+  stars: 9579
+  forks: 1021
+  size_kb: 11065
+  pushed_at: '2026-10-27'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 📱 objection - runtime mobile exploration
+  inference_impact:
+    en: Frida-powered mobile runtime exploration toolkit (Android/iOS).
+    pt_BR: Toolkit de exploracao mobile em runtime baseado em Frida (Android/iOS).
+  caution: ''
+- id: hugsy--gef
+  full_name: hugsy/gef
+  owner: hugsy
+  repo: gef
+  url: https://github.com/hugsy/gef
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - native
+  tags:
+  - binary-ninja
+  - ctf
+  - debugging
+  - discord
+  - ecosystems-dynamic
+  - exploit
+  - exploit-development
+  - python
+  language: Python
+  license: MIT
+  stars: 8491
+  forks: 851
+  size_kb: 14131
+  pushed_at: '2026-12-26'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for
+    exploit devs & reverse engineers on Linux
+  inference_impact:
+    en: GDB Enhanced Features providing clean context views for binary debugging.
+    pt_BR: Extensao para GDB com contexto enriquecido para depuracao de binarios.
+  caution: ''
+- id: zrax--pycdc
+  full_name: zrax/pycdc
+  owner: zrax
+  repo: pycdc
+  url: https://github.com/zrax/pycdc
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - python-packaged
+  tags:
+  - c++
+  - cxx
+  - decompiler
+  - disassembler
+  - ecosystems-dynamic
+  - hacktoberfest
+  - python
+  language: C++
+  license: GPL-3.0
+  stars: 4707
+  forks: 899
+  size_kb: 975
+  pushed_at: '2026-04-07'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: C++ python bytecode disassembler and decompiler
+  inference_impact:
+    en: C++ Python bytecode disassembler and decompiler (Decompyle++).
+    pt_BR: Disassembler e descompilador C++ para bytecode Python (Decompyle++).
+  caution: ''
+- id: extremecoders-re--pyinstxtractor
+  full_name: extremecoders-re/pyinstxtractor
+  owner: extremecoders-re
+  repo: pyinstxtractor
+  url: https://github.com/extremecoders-re/pyinstxtractor
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  - unpack
+  targets:
+  - python-packaged
+  tags:
+  - decompile
+  - ecosystems-dynamic
+  - pyc
+  - pyc-files
+  - pyinstaller
+  - pyinstaller-extractor
+  - python
+  language: Python
+  license: GPL-3.0
+  stars: 4551
+  forks: 758
+  size_kb: 74
+  pushed_at: '2026-07-22'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: PyInstaller Extractor
+  inference_impact:
+    en: Extracts PyInstaller executables into recoverable .pyc bytecode and resources.
+    pt_BR: Extrai executaveis PyInstaller em bytecode .pyc e recursos recuperaveis.
+  caution: ''
+- id: worawit--blutter
+  full_name: worawit/blutter
+  owner: worawit
+  repo: blutter
+  url: https://github.com/worawit/blutter
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  - type-recovery
+  targets:
+  - flutter-rn
+  tags:
+  - c++
+  - ecosystems-dynamic
+  language: C++
+  license: MIT
+  stars: 2900
+  forks: 418
+  size_kb: 223
+  pushed_at: '2026-08-18'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Flutter Mobile Application Reverse Engineering Tool
+  inference_impact:
+    en: Recovers Dart objects, types, and annotated disassembly from Flutter AOT libapp.so snapshots.
+    pt_BR: Recupera objetos Dart, tipos e disassembly anotado de snapshots Flutter AOT (libapp.so).
+  caution: ''
+- id: impact-i--reflutter
+  full_name: Impact-I/reFlutter
+  owner: Impact-I
+  repo: reFlutter
+  url: https://github.com/Impact-I/reFlutter
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - flutter-rn
+  tags:
+  - bugbounty
+  - ecosystems-dynamic
+  - mobile-security
+  - python
+  - reverse-engineering
+  - ssl-pinning
+  language: Python
+  license: GPL-3.0
+  stars: 2832
+  forks: 298
+  size_kb: 1141
+  pushed_at: '2026-12-21'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Flutter Reverse Engineering Framework
+  inference_impact:
+    en: Patches Flutter engine for traffic interception and snapshot dumping.
+    pt_BR: Aplica patches na engine Flutter para interceptacao de trafego e dump de snapshots.
+  caution: ''
+- id: onekey-sec--unblob
+  full_name: onekey-sec/unblob
+  owner: onekey-sec
+  repo: unblob
+  url: https://github.com/onekey-sec/unblob
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  - unpack
+  targets:
+  - firmware-iot
+  tags:
+  - archive
+  - compression
+  - ecosystems-dynamic
+  - extraction
+  - filesystem
+  - python
+  language: Python
+  license: MIT
+  stars: 2685
+  forks: 183
+  size_kb: 9832
+  pushed_at: '2026-12-18'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Extract files from any kind of container formats
+  inference_impact:
+    en: Accurate container/filesystem/firmware extractor supporting dozens of nested formats.
+    pt_BR: Extrator preciso de containers, filesystems e firmware em dezenas de formatos aninhados.
+  caution: ''
+- id: vineflower--vineflower
+  full_name: Vineflower/vineflower
+  owner: Vineflower
+  repo: vineflower
+  url: https://github.com/Vineflower/vineflower
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - dotnet-jvm
+  tags:
+  - decompiler
+  - ecosystems-dynamic
+  - fernflower
+  - hacktoberfest
+  - java
+  language: Java
+  license: Apache-2.0
+  stars: 2542
+  forks: 163
+  size_kb: 14468
+  pushed_at: '2026-12-24'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality.
+    Fork of the Fernflower decompiler.
+  inference_impact:
+    en: Modern high-accuracy JVM/Java decompiler (Fernflower lineage).
+    pt_BR: Descompilador moderno e preciso para JVM/Java (linhagem Fernflower).
+  caution: ''
+- id: mandiant--flare-fakenet-ng
+  full_name: mandiant/flare-fakenet-ng
+  owner: mandiant
+  repo: flare-fakenet-ng
+  url: https://github.com/mandiant/flare-fakenet-ng
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - protocol
+  - triage
+  targets:
+  - protocols-tls
+  tags:
+  - ecosystems-dynamic
+  - python
+  language: Python
+  license: Apache-2.0
+  stars: 2241
+  forks: 0
+  size_kb: 1364
+  pushed_at: '2026-12-23'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: FakeNet-NG - Next Generation Dynamic Network Analysis Tool
+  inference_impact:
+    en: Intercepts and simulates network services dynamically during isolated analysis.
+    pt_BR: Intercepta e simula servicos de rede dinamicamente em analises isoladas.
+  caution: ''
+- id: vfsfitvnm--frida-il2cpp-bridge
+  full_name: vfsfitvnm/frida-il2cpp-bridge
+  owner: vfsfitvnm
+  repo: frida-il2cpp-bridge
+  url: https://github.com/vfsfitvnm/frida-il2cpp-bridge
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - native
+  - unity-il2cpp
+  tags:
+  - dump
+  - ecosystems-dynamic
+  - frida
+  - frida-il2cpp-bridge
+  - global-metadata
+  - il2cpp
+  - trace
+  - typescript
+  language: TypeScript
+  license: MIT
+  stars: 1802
+  forks: 314
+  size_kb: 1400
+  pushed_at: '2026-09-06'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: A Frida module to dump, trace or hijack any IL2CPP application at runtime, without needing the global-metadata.dat
+    file
+  inference_impact:
+    en: Frida bridge to dump, trace, and inspect IL2CPP classes/methods at runtime.
+    pt_BR: Ponte Frida para dump, trace e inspecao de classes e metodos IL2CPP em runtime.
+  caution: ''
+- id: syssec-utd--pylingual
+  full_name: syssec-utd/pylingual
+  owner: syssec-utd
+  repo: pylingual
+  url: https://github.com/syssec-utd/pylingual
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - python-packaged
+  tags:
+  - bytecode
+  - decompiler
+  - ecosystems-dynamic
+  - pyc
+  - python
+  - reverse-engineering
+  language: Python
+  license: GPL-3.0
+  stars: 1464
+  forks: 198
+  size_kb: 11457
+  pushed_at: '2026-12-21'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Python decompiler for modern Python versions.
+  inference_impact:
+    en: Modern Python bytecode decompiler supporting newer CPython releases.
+    pt_BR: Descompilador moderno de bytecode Python com suporte a versoes recentes do CPython.
+  caution: ''
+- id: goretk--redress
+  full_name: goretk/redress
+  owner: goretk
+  repo: redress
+  url: https://github.com/goretk/redress
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  - type-recovery
+  targets:
+  - go-rust
+  - native
+  tags:
+  - ecosystems-dynamic
+  - go
+  language: Go
+  license: AGPL-3.0
+  stars: 1201
+  forks: 68
+  size_kb: 149
+  pushed_at: '2026-12-18'
+  default_branch: develop
+  archived: false
+  last_verified: '2026-12-28'
+  description: Redress - A tool for analyzing stripped Go binaries
+  inference_impact:
+    en: Recovers compiler metadata, types, and source tree layout from stripped Go binaries.
+    pt_BR: Recupera metadados, tipos e arvore de arquivos de binarios Go stripped.
+  caution: ''
+- id: nccgroup--blackboxprotobuf
+  full_name: nccgroup/blackboxprotobuf
+  owner: nccgroup
+  repo: blackboxprotobuf
+  url: https://github.com/nccgroup/blackboxprotobuf
+  category: ecosystems-dynamic
+  tier: core
+  status: active
+  mcp_support: none
+  stages:
+  - protocol
+  - triage
+  targets:
+  - protocols-tls
+  tags:
+  - burp
+  - ecosystems-dynamic
+  - protobuf
+  - python
+  language: Python
+  license: MIT
+  stars: 747
+  forks: 117
+  size_kb: 563
+  pushed_at: '2026-04-13'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Blackbox Protobuf is a set of tools for working with encoded Protocol Buffers (protobuf) without
+    the matching protobuf definition.
+  inference_impact:
+    en: Decodes and edits Protobuf payloads without .proto schemas — critical for opaque APIs.
+    pt_BR: Decodifica e edita payloads Protobuf sem arquivos .proto — essencial para APIs opacas.
+  caution: ''
+- id: skylot--jadx
+  full_name: skylot/jadx
+  owner: skylot
+  repo: jadx
+  url: https://github.com/skylot/jadx
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - android-apk
+  - dotnet-jvm
+  tags:
+  - android
+  - decompiler
+  - dex
+  - ecosystems-dynamic
+  - java
+  language: Java
+  license: Apache-2.0
+  stars: 52502
+  forks: 6053
+  size_kb: 27654
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Dex to Java decompiler
+  inference_impact:
+    en: Standard DEX/APK to Java decompiler.
+    pt_BR: Descompilador padrao de DEX/APK para Java.
+  caution: ''
+- id: mitmproxy--mitmproxy
+  full_name: mitmproxy/mitmproxy
+  owner: mitmproxy
+  repo: mitmproxy
+  url: https://github.com/mitmproxy/mitmproxy
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - protocol
+  - triage
+  targets:
+  - native
+  - protocols-tls
+  tags:
+  - debugging
+  - ecosystems-dynamic
+  - http
+  - http2
+  - man-in-the-middle
+  - mitmproxy
+  - proxy
+  - python
+  language: Python
+  license: MIT
+  stars: 48164
+  forks: 5232
+  size_kb: 70042
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
+  inference_impact:
+    en: Scriptable interactive HTTPS/HTTP2/WebSocket intercepting proxy.
+    pt_BR: Proxy HTTPS/HTTP2/WebSocket interativo e programavel em Python.
+  caution: ''
+- id: icsharpcode--ilspy
+  full_name: icsharpcode/ILSpy
+  owner: icsharpcode
+  repo: ILSpy
+  url: https://github.com/icsharpcode/ILSpy
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  - type-recovery
+  targets:
+  - dotnet-jvm
+  - electron-js
+  - native
+  - python-packaged
+  tags:
+  - c
+  - c-sharp
+  - decompile
+  - decompiler
+  - decompiler-engine
+  - dotnet
+  - dotnetcore
+  - ecosystems-dynamic
+  language: C#
+  license: MIT
+  stars: 27428
+  forks: 3876
+  size_kb: 61672
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!
+  inference_impact:
+    en: Cross-platform .NET assembly browser and decompiler (includes ilspycmd).
+    pt_BR: Navegador e descompilador .NET multiplataforma (inclui ilspycmd).
+  caution: ''
+- id: frida--frida
+  full_name: frida/frida
+  owner: frida
+  repo: frida
+  url: https://github.com/frida/frida
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - native
+  tags:
+  - ecosystems-dynamic
+  - frida
+  - instrumentation
+  - meson
+  - vala
+  language: Meson
+  license: NOASSERTION
+  stars: 23360
+  forks: 2428
+  size_kb: 21231
+  pushed_at: '2026-12-23'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: Main repo for hosting release binaries
+  inference_impact:
+    en: Release hub for Frida dynamic instrumentation toolkit.
+    pt_BR: Repositorio de releases do toolkit de instrumentacao dinamica Frida.
+  caution: ''
+- id: refirmlabs--binwalk
+  full_name: ReFirmLabs/binwalk
+  owner: ReFirmLabs
+  repo: binwalk
+  url: https://github.com/ReFirmLabs/binwalk
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  - unpack
+  targets:
+  - firmware-iot
+  - go-rust
+  tags:
+  - ecosystems-dynamic
+  - rust
+  language: Rust
+  license: MIT
+  stars: 14859
+  forks: 1910
+  size_kb: 53121
+  pushed_at: '2026-08-11'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Firmware Analysis Tool
+  inference_impact:
+    en: Rust v3 firmware signature scanner and extractor.
+    pt_BR: Scanner e extrator de firmware reescrito em Rust (v3).
+  caution: ''
+- id: gallopsled--pwntools
+  full_name: Gallopsled/pwntools
+  owner: Gallopsled
+  repo: pwntools
+  url: https://github.com/Gallopsled/pwntools
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - native
+  tags:
+  - ecosystems-dynamic
+  - python
+  language: Python
+  license: NOASSERTION
+  stars: 13956
+  forks: 0
+  size_kb: 29154
+  pushed_at: '2026-12-11'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: CTF framework and exploit development library
+  inference_impact:
+    en: ELF/binary triage, assembly, and interaction library widely used by REA.
+    pt_BR: Biblioteca para triagem ELF, assembly e interacao com binarios (usada pelo REA).
+  caution: ''
+- id: dnspyex--dnspy
+  full_name: dnSpyEx/dnSpy
+  owner: dnSpyEx
+  repo: dnSpy
+  url: https://github.com/dnSpyEx/dnSpy
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - dotnet-jvm
+  tags:
+  - baml
+  - c
+  - csharp
+  - debug
+  - debugger
+  - decompile
+  - decompiler
+  - ecosystems-dynamic
+  language: C#
+  license: GPL-3.0
+  stars: 11731
+  forks: 829
+  size_kb: 43639
+  pushed_at: '2026-12-26'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Unofficial revival of the well known .NET debugger and assembly editor, dnSpy
+  inference_impact:
+    en: Active revival of the .NET debugger and assembly editor.
+    pt_BR: Continuacao ativa do debugger e editor de assemblies .NET.
+  caution: ''
+- id: rr-debugger--rr
+  full_name: rr-debugger/rr
+  owner: rr-debugger
+  repo: rr
+  url: https://github.com/rr-debugger/rr
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - native
+  tags:
+  - c++
+  - debugger
+  - ecosystems-dynamic
+  - gdb
+  - linux
+  - reverse-execution
+  language: C++
+  license: NOASSERTION
+  stars: 10805
+  forks: 675
+  size_kb: 27780
+  pushed_at: '2026-12-21'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Record and Replay Framework
+  inference_impact:
+    en: Deterministic record-and-replay Linux debugger for reverse-stepping execution.
+    pt_BR: Debugger Linux com gravacao e replay deterministico.
+  caution: ''
+- id: col-e--recaf
+  full_name: Col-E/Recaf
+  owner: Col-E
+  repo: Recaf
+  url: https://github.com/Col-E/Recaf
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - dotnet-jvm
+  tags:
+  - agent
+  - asm
+  - bytecode
+  - bytecode-engineering
+  - bytecode-manipulation
+  - decompile
+  - ecosystems-dynamic
+  - java
+  language: Java
+  license: MIT
+  stars: 7529
+  forks: 551
+  size_kb: 69704
+  pushed_at: '2026-12-25'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: The modern Java bytecode editor
+  inference_impact:
+    en: Modern JVM bytecode editor and analyzer.
+    pt_BR: Editor e analisador moderno de bytecode JVM.
+  caution: ''
+- id: aflplusplus--aflplusplus
+  full_name: AFLplusplus/AFLplusplus
+  owner: AFLplusplus
+  repo: AFLplusplus
+  url: https://github.com/AFLplusplus/AFLplusplus
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - native
+  tags:
+  - c
+  - ecosystems-dynamic
+  language: C
+  license: AGPL-3.0
+  stars: 6979
+  forks: 0
+  size_kb: 38528
+  pushed_at: '2026-12-27'
+  default_branch: stable
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'AFL++ is a state-of-the-art fuzzer, and #1 in benchmarks. It was originally based on AFL. Today
+    it comes with qemu 5.1, collision-free coverage, enhanced laf-intel & redqueen, AFLfast++ power schedules, MOpt
+    mutators, unicorn_mode, and a lot more!'
+  inference_impact:
+    en: Coverage-guided fuzzer for discovering edge-case runtime behaviors.
+    pt_BR: Fuzzer guiado por cobertura para revelar comportamentos de borda.
+  caution: ''
+- id: blacktop--ipsw
+  full_name: blacktop/ipsw
+  owner: blacktop
+  repo: ipsw
+  url: https://github.com/blacktop/ipsw
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  targets:
+  - firmware-iot
+  - ios-macos
+  - native
+  tags:
+  - apple
+  - class-dump
+  - dyld
+  - dyld-shared-cache
+  - ecosystems-dynamic
+  - firmware
+  - go
+  - golang
+  language: Go
+  license: MIT
+  stars: 4110
+  forks: 349
+  size_kb: 217963
+  pushed_at: '2026-12-28'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: iOS/macOS Research Swiss Army Knife
+  inference_impact:
+    en: iOS/macOS firmware, Mach-O, dyld_shared_cache, ObjC/Swift RE Swiss Army Knife.
+    pt_BR: Canivete suico de ER para iOS/macOS, Mach-O, dyld_shared_cache e ObjC/Swift.
+  caution: Large repository; use shallow clone (--depth 1) if mirroring locally.
+- id: samboycoding--cpp2il
+  full_name: SamboyCoding/Cpp2IL
+  owner: SamboyCoding
+  repo: Cpp2IL
+  url: https://github.com/SamboyCoding/Cpp2IL
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  - type-recovery
+  targets:
+  - unity-il2cpp
+  tags:
+  - analysis
+  - c
+  - decompiler
+  - ecosystems-dynamic
+  - il2cpp
+  - il2cpp-metadata
+  - reverse-engineering
+  - static-analysis
+  language: C#
+  license: MIT
+  stars: 3200
+  forks: 427
+  size_kb: 113720
+  pushed_at: '2026-12-24'
+  default_branch: development
+  archived: false
+  last_verified: '2026-12-28'
+  description: Work-in-progress tool to reverse unity's IL2CPP toolchain.
+  inference_impact:
+    en: Reconstructs managed assemblies from Unity IL2CPP builds.
+    pt_BR: Reconstroi assemblies gerenciados a partir de builds Unity IL2CPP.
+  caution: Large repository; use shallow clone (--depth 1) if mirroring locally.
+- id: p1sec--hermes-dec
+  full_name: P1sec/hermes-dec
+  owner: P1sec
+  repo: hermes-dec
+  url: https://github.com/P1sec/hermes-dec
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - flutter-rn
+  - native
+  tags:
+  - decompiler
+  - ecosystems-dynamic
+  - hermes
+  - javascript
+  - python
+  - react-native
+  - reverse-engineering
+  language: Python
+  license: AGPL-3.0
+  stars: 1276
+  forks: 102
+  size_kb: 33719
+  pushed_at: '2026-10-15'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A reverse engineering tool for decompiling and disassembling the React Native Hermes bytecode
+  inference_impact:
+    en: React Native Hermes bytecode (.hbc) disassembler and decompiler.
+    pt_BR: Disassembler e descompilador de bytecode Hermes (.hbc) do React Native.
+  caution: ''
+- id: google--fuzztest
+  full_name: google/fuzztest
+  owner: google
+  repo: fuzztest
+  url: https://github.com/google/fuzztest
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - all
+  tags:
+  - c++
+  - ecosystems-dynamic
+  language: C++
+  license: NOASSERTION
+  stars: 1091
+  forks: 0
+  size_kb: 7161
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: ''
+  inference_impact:
+    en: C++ property-based testing and fuzzing framework.
+    pt_BR: Framework C++ de testes baseados em propriedades e fuzzing.
+  caution: ''
+- id: netzob--netzob
+  full_name: netzob/netzob
+  owner: netzob
+  repo: netzob
+  url: https://github.com/netzob/netzob
+  category: ecosystems-dynamic
+  tier: extra
+  status: active
+  mcp_support: none
+  stages:
+  - protocol
+  - triage
+  targets:
+  - protocols-tls
+  tags:
+  - automata
+  - ecosystems-dynamic
+  - fuzzing
+  - network
+  - protocols
+  - python
+  - reverse-engineering
+  language: Python
+  license: GPL-3.0
+  stars: 842
+  forks: 171
+  size_kb: 27138
+  pushed_at: '2024-04-18'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: 'Netzob: Protocol Reverse Engineering, Modeling and Fuzzing'
+  inference_impact:
+    en: Protocol inference, modeling, and fuzzing toolkit.
+    pt_BR: Ferramenta para inferencia, modelagem e fuzzing de protocolos.
+  caution: ''
+- id: ibotpeaches--apktool
+  full_name: iBotPeaches/Apktool
+  owner: iBotPeaches
+  repo: Apktool
+  url: https://github.com/iBotPeaches/Apktool
+  category: ecosystems-dynamic
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - triage
+  targets:
+  - android-apk
+  tags:
+  - 9patch
+  - android
+  - apk
+  - apktool
+  - arsc
+  - ecosystems-dynamic
+  - java
+  - reverse-engineering
+  language: Java
+  license: Apache-2.0
+  stars: 27733
+  forks: 4324
+  size_kb: 361584
+  pushed_at: '2026-12-28'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A tool for reverse engineering Android apk files
+  inference_impact:
+    en: Android APK resource decoder/rebuilder (large repo; prefer JAR/package install).
+    pt_BR: Decodificador/reconstrutor de recursos APK (preferir JAR/pacote).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: konloch--bytecode-viewer
+  full_name: Konloch/bytecode-viewer
+  owner: Konloch
+  repo: bytecode-viewer
+  url: https://github.com/Konloch/bytecode-viewer
+  category: ecosystems-dynamic
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - decompile
+  - triage
+  targets:
+  - android-apk
+  - dotnet-jvm
+  tags:
+  - android
+  - apk
+  - baksmali
+  - bytecode
+  - bytecode-viewer
+  - cfr
+  - ecosystems-dynamic
+  - java
+  language: Java
+  license: GPL-3.0
+  stars: 15747
+  forks: 1305
+  size_kb: 648677
+  pushed_at: '2026-10-30'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
+  inference_impact:
+    en: All-in-one Java/APK RE suite (very large repo).
+    pt_BR: Suite Java/APK tudo-em-um (repo muito grande).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: pwndbg--pwndbg
+  full_name: pwndbg/pwndbg
+  owner: pwndbg
+  repo: pwndbg
+  url: https://github.com/pwndbg/pwndbg
+  category: ecosystems-dynamic
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  targets:
+  - native
+  tags:
+  - binary-ninja
+  - capture-the-flag
+  - ctf
+  - debugging
+  - disassembler
+  - ecosystems-dynamic
+  - exploit-development
+  - python
+  language: Python
+  license: MIT
+  stars: 11333
+  forks: 1361
+  size_kb: 168083
+  pushed_at: '2026-12-28'
+  default_branch: dev
+  archived: false
+  last_verified: '2026-12-28'
+  description: Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
+  inference_impact:
+    en: GDB & LLDB plugin for RE and binary inspection (large repo).
+    pt_BR: Plugin GDB/LLDB para ER e inspecao binaria (repo grande).
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: mandiant--flare-vm
+  full_name: mandiant/flare-vm
+  owner: mandiant
+  repo: flare-vm
+  url: https://github.com/mandiant/flare-vm
+  category: ecosystems-dynamic
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - ir-lift
+  - triage
+  targets:
+  - all
+  tags:
+  - ecosystems-dynamic
+  - flare
+  - malware-analysis
+  - powershell
+  - reverse-engineering
+  language: PowerShell
+  license: Apache-2.0
+  stars: 9467
+  forks: 1143
+  size_kb: 15776
+  pushed_at: '2026-10-07'
+  default_branch: main
+  archived: false
+  last_verified: '2026-12-28'
+  description: A collection of software installations scripts for Windows systems that allows you to easily setup
+    and maintain a reverse engineering environment on a VM.
+  inference_impact:
+    en: Windows RE lab provisioning scripts.
+    pt_BR: Scripts de provisionamento de laboratorio Windows de ER.
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: hasherezade--pe-sieve
+  full_name: hasherezade/pe-sieve
+  owner: hasherezade
+  repo: pe-sieve
+  url: https://github.com/hasherezade/pe-sieve
+  category: ecosystems-dynamic
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  - unpack
+  targets:
+  - native
+  tags:
+  - anti-malware
+  - c++
+  - ecosystems-dynamic
+  - hooking
+  - libpeconv
+  - malware-analysis
+  - memory-forensics
+  - pe-analyzer
+  language: C++
+  license: BSD-2-Clause
+  stars: 3995
+  forks: 495
+  size_kb: 168152
+  pushed_at: '2026-11-08'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected
+    PEs, shellcodes, hooks, in-memory patches).
+  inference_impact:
+    en: Scans running Windows processes and dumps injected/unpacked PE modules.
+    pt_BR: Escaneia processos Windows e faz dump de modulos PE injetados/desempacotados.
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: kevoreilly--capev2
+  full_name: kevoreilly/CAPEv2
+  owner: kevoreilly
+  repo: CAPEv2
+  url: https://github.com/kevoreilly/CAPEv2
+  category: ecosystems-dynamic
+  tier: heavy
+  status: active
+  mcp_support: none
+  stages:
+  - runtime
+  - triage
+  - unpack
+  targets:
+  - all
+  tags:
+  - ecosystems-dynamic
+  - python
+  language: Python
+  license: NOASSERTION
+  stars: 3779
+  forks: 0
+  size_kb: 265561
+  pushed_at: '2026-12-27'
+  default_branch: master
+  archived: false
+  last_verified: '2026-12-28'
+  description: Malware Configuration And Payload Extraction
+  inference_impact:
+    en: Automated dynamic analysis sandbox for payload/config extraction.
+    pt_BR: Sandbox automatizada de analise dinamica para extracao de payloads e configuracoes.
+  caution: Large source tree; prefer official release binaries or Nix packages over cloning full source.
+- id: de4dot--de4dot
+  full_name: de4dot/de4dot
+  owner: de4dot
+  repo: de4dot
+  url: https://github.com/de4dot/de4dot
+  category: ecosystems-dynamic
+  tier: archived
+  status: archived
+  mcp_support: none
+  stages:
+  - deobfuscate
+  - triage
+  - unpack
+  targets:
+  - dotnet-jvm
+  tags:
+  - c
+  - ecosystems-dynamic
+  language: C#
+  license: GPL-3.0
+  stars: 7412
+  forks: 2820
+  size_kb: 5753
+  pushed_at: '2020-08-29'
+  default_branch: master
+  archived: true
+  last_verified: '2026-12-28'
+  description: .NET deobfuscator and unpacker.
+  inference_impact:
+    en: Archived 2020 — classic .NET deobfuscator/unpacker reference.
+    pt_BR: Arquivado em 2020 — referencia classica de desofuscacao .NET.
+  caution: Archived upstream; keep for historical reference only.
+  replaced_by:
+  - icsharpcode--ilspy
+  - dnspyex--dnspy
+- id: mandiant--goresym
+  full_name: mandiant/GoReSym
+  owner: mandiant
+  repo: GoReSym
+  url: https://github.com/mandiant/GoReSym
+  category: ecosystems-dynamic
+  tier: archived
+  status: archived
+  mcp_support: none
+  stages:
+  - triage
+  - type-recovery
+  targets:
+  - go-rust
+  tags:
+  - ecosystems-dynamic
+  - go
+  - gsoc-2026
+  language: Go
+  license: MIT
+  stars: 1149
+  forks: 128
+  size_kb: 54916
+  pushed_at: '2026-12-02'
+  default_branch: master
+  archived: true
+  last_verified: '2026-12-28'
+  description: Go symbol recovery tool
+  inference_impact:
+    en: Archived Dec 2026 — classic Go symbol/metadata recovery reference (prefer goretk/redress or REA inspect_go_binary).
+    pt_BR: Arquivado em dez/2026 — referencia classica de recuperacao de simbolos Go (preferir redress ou REA).
+  caution: Archived upstream; keep for historical reference only.
+  replaced_by:
+  - goretk--redress
+  - morluto--rea

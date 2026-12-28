@@ -1,0 +1,44 @@
+name: Build Snapshot Release
+
+on:
+  schedule:
+    - cron: "15 6 2 * *"
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --frozen || uv sync
+      - name: Validate and build offline snapshots
+        run: |
+          uv run python scripts/validate_catalog.py
+          uv run python scripts/build_snapshot.py --out dist-release
+      - name: Determine release tag
+        id: tag
+        run: |
+          if [[ "${{ github.ref }}" == refs/tags/* ]]; then
+            echo "name=${GITHUB_REF#refs/tags/}" >> "$GITHUB_OUTPUT"
+          else
+            echo "name=snapshot-$(date -u +%Y.%m.%d)" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.name }}
+          name: "REAtlas ${{ steps.tag.outputs.name }}"
+          generate_release_notes: true
+          files: |
+            dist-release/reatlas-snapshot.json.gz
+            dist-release/reatlas.sqlite
+            dist-release/SHA256SUMS.txt

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedrobrantes.github.io/reatlas/schemas/target.schema.json",
+  "title": "REAtlas Targets Catalog",
+  "type": "object",
+  "required": ["schema_version", "targets"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "targets": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/target" }
+    }
+  },
+  "$defs": {
+    "target": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "summary",
+        "signals",
+        "first_pass",
+        "inference_boost",
+        "runtime_verify",
+        "pitfalls",
+        "playbook_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "name": {
+          "type": "object",
+          "required": ["en", "pt_BR"],
+          "additionalProperties": false,
+          "properties": {
+            "en": { "type": "string", "minLength": 2 },
+            "pt_BR": { "type": "string", "minLength": 2 }
+          }
+        },
+        "summary": {
+          "type": "object",
+          "required": ["en", "pt_BR"],
+          "additionalProperties": false,
+          "properties": {
+            "en": { "type": "string", "minLength": 10 },
+            "pt_BR": { "type": "string", "minLength": 10 }
+          }
+        },
+        "signals": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "first_pass": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "inference_boost": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "runtime_verify": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "pitfalls": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "playbook_ids": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+      }
+    }
+  }
+}

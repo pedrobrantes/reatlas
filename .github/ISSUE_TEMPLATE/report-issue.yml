@@ -1,0 +1,19 @@
+name: Report Broken Link / Incorrect Metadata
+description: Flag an archived repository, wrong license, misleading note, or broken API/doc link.
+title: "[fix] summary"
+labels: ["bug", "catalog"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Tool ID, URL, or Doc Path
+      placeholder: owner--repo or docs/tutorials/...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs fixing?
+      description: Include the observed issue and evidence link.
+    validations:
+      required: true

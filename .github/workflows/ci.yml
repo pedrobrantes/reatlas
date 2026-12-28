@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install dev dependencies
+        run: uv sync --frozen || uv sync
+      - name: Validate schemas and cross-references
+        run: uv run python scripts/validate_catalog.py
+      - name: Check generated docs drift
+        run: |
+          uv run python scripts/render_docs.py
+          git diff --exit-code CREDITS.md CREDITS.pt-BR.md docs/generated/
+      - name: Build static API v1 and explorer site
+        run: uv run python scripts/build_api.py
+      - name: Build release snapshot (smoke test)
+        run: uv run python scripts/build_snapshot.py
+      - name: Lint with ruff
+        run: uv run ruff check src scripts tests
+      - name: Run pytest suite
+        run: uv run pytest

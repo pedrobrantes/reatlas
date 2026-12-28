@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>REAtlas — Reverse-Engineering Atlas &amp; Agent API</title>
+  <meta name="description" content="Self-maintaining reverse-engineering catalog, target router, static JSON API v1, and MCP server for AI agents." />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo-dark.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="brand">
+        <img src="./assets/logo-dark.svg" alt="REAtlas logo" width="60" height="60" class="logo-img" />
+        <div>
+          <h1>REAtlas</h1>
+          <p class="subtitle">Reverse-engineering atlas, target router &amp; static JSON API for AI agents</p>
+        </div>
+      </div>
+      <div class="quick-links">
+        <a href="./api/v1/index.json" class="btn btn-primary">API v1 JSON</a>
+        <a href="./openapi.json" class="btn">OpenAPI 3.1</a>
+        <a href="./llms.txt" class="btn">llms.txt</a>
+        <a href="https://github.com/pedrobrantes/reatlas" class="btn" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-bar" id="stats-bar" aria-label="Catalog statistics">
+      <div class="stat"><span class="stat-val" id="stat-tools">-</span><span class="stat-lbl">Verified Repos</span></div>
+      <div class="stat"><span class="stat-val" id="stat-mcp">-</span><span class="stat-lbl">MCP-Capable</span></div>
+      <div class="stat"><span class="stat-val" id="stat-targets">-</span><span class="stat-lbl">Target Profiles</span></div>
+      <div class="stat"><span class="stat-val" id="stat-playbooks">-</span><span class="stat-lbl">Playbooks</span></div>
+      <div class="stat"><span class="stat-val" id="stat-date">-</span><span class="stat-lbl">Last Verified</span></div>
+    </section>
+
+    <section class="panel" aria-labelledby="router-heading">
+      <h2 id="router-heading">Target Router</h2>
+      <p class="muted">Paste a filename, extension (<code>.asar</code>, <code>.apk</code>, <code>.pcap</code>, <code>.wasm</code>), magic hex (<code>7f454c46</code>), or keyword to route straight to the highest-leverage workflow.</p>
+      <div class="router-row">
+        <input id="route-input" type="search" placeholder="e.g. app.asar, libapp.so, firmware.bin, 7f454c46..." aria-label="Target hint" />
+        <button id="route-btn" class="btn btn-primary" type="button">Route Target</button>
+      </div>
+      <div id="route-output" class="route-output" hidden></div>
+    </section>
+
+    <section class="panel" aria-labelledby="catalog-heading">
+      <div class="panel-head">
+        <h2 id="catalog-heading">Tool Index</h2>
+        <span class="muted" id="result-count">Loading...</span>
+      </div>
+      <div class="filters">
+        <input id="search-input" type="search" placeholder="Filter by repo, capability, stage, tag... (/ to focus)" aria-label="Search tools" />
+        <select id="category-select" aria-label="Filter by category"><option value="">All categories</option></select>
+        <select id="target-select" aria-label="Filter by target"><option value="">All targets</option></select>
+        <select id="tier-select" aria-label="Filter by tier">
+          <option value="">All tiers</option>
+          <option value="core">core</option>
+          <option value="extra">extra</option>
+          <option value="heavy">heavy</option>
+          <option value="archived">archived</option>
+        </select>
+        <label class="toggle"><input id="mcp-only" type="checkbox" /> MCP only</label>
+      </div>
+      <div id="tools-grid" class="grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>Independent synthesis by <a href="https://github.com/pedrobrantes">pedrobrantes</a> &amp; contributors. Code: MIT. Data &amp; docs: CC-BY-4.0. Upstream projects retain their own licenses (<a href="./api/v1/credits.json">credits.json</a>). Not affiliated with <code>morluto/rea</code>.</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

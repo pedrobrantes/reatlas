@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedrobrantes.github.io/reatlas/schemas/decision-tree.schema.json",
+  "title": "REAtlas Decision Tree",
+  "type": "object",
+  "required": ["schema_version", "rules", "default_target"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "default_target": { "type": "string" },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "target_id", "match_extensions", "match_keywords", "match_magics", "rationale", "recommended_tool_ids"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "target_id": { "type": "string" },
+          "match_extensions": { "type": "array", "items": { "type": "string" } },
+          "match_keywords": { "type": "array", "items": { "type": "string" } },
+          "match_magics": { "type": "array", "items": { "type": "string" } },
+          "rationale": { "type": "string", "minLength": 10 },
+          "recommended_tool_ids": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

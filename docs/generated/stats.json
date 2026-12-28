@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28",
+  "total_tools": 187,
+  "total_targets": 12,
+  "total_playbooks": 6,
+  "mcp_enabled_tools": 66,
+  "by_tier": {
+    "archived": 3,
+    "core": 129,
+    "extra": 37,
+    "heavy": 18
+  },
+  "by_category": {
+    "agent-frameworks": 25,
+    "analysis-diffing": 28,
+    "awesome-lists": 18,
+    "disasm-mcp": 28,
+    "ecosystems-dynamic": 38,
+    "llm-decompilation": 11,
+    "runtime-mobile-mcp": 25,
+    "skills": 8,
+    "web-js-wasm": 6
+  },
+  "by_mcp_support": {
+    "native": 53,
+    "none": 121,
+    "plugin": 13
+  },
+  "by_status": {
+    "active": 183,
+    "archived": 4
+  },
+  "top_licenses": {
+    "MIT": 65,
+    "Apache-2.0": 34,
+    "GPL-3.0": 21,
+    "NONE": 20,
+    "NOASSERTION": 19,
+    "AGPL-3.0": 7,
+    "GPL-2.0": 7,
+    "BSD-2-Clause": 4,
+    "CC0-1.0": 4,
+    "LGPL-3.0": 3,
+    "CC-BY-SA-4.0": 2,
+    "BSD-3-Clause": 1
+  }
+}

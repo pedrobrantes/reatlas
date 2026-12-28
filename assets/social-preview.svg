@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="REAtlas social preview">
+  <defs>
+    <pattern id="og-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="og-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="og-glow" cx="24%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#0B1220"/>
+  <rect width="1280" height="640" fill="url(#og-grid)" opacity="0.6"/>
+  <rect width="1280" height="640" fill="url(#og-glow)"/>
+  <rect x="28" y="28" width="1224" height="584" rx="28" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <g transform="translate(86, 190)">
+    <circle cx="130" cy="130" r="118" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <polygon points="130,22 206,54 238,130 206,206 130,238 54,206 22,130 54,54" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+    <ellipse cx="130" cy="130" rx="72" ry="31" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2" transform="rotate(-32 130 130)"/>
+    <ellipse cx="130" cy="130" rx="72" ry="31" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="2" transform="rotate(32 130 130)"/>
+    <polygon points="130,58 164,130 130,202 96,130" fill="#0B1220" stroke="#E2E8F0" stroke-width="3"/>
+    <polygon points="130,58 147,130 130,130" fill="#38BDF8"/>
+    <polygon points="130,202 113,130 130,130" fill="#64748B"/>
+    <circle cx="130" cy="22" r="6" fill="#38BDF8"/>
+    <circle cx="238" cy="130" r="6" fill="#38BDF8"/>
+    <circle cx="130" cy="238" r="6" fill="#38BDF8"/>
+    <circle cx="22" cy="130" r="6" fill="#38BDF8"/>
+    <circle cx="130" cy="130" r="10" fill="#F59E0B"/>
+    <circle cx="130" cy="130" r="4" fill="#0B1220"/>
+  </g>
+
+  <text x="396" y="245" fill="#F8FAFC" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="96" font-weight="700" letter-spacing="-2">REAtlas</text>
+  <rect x="400" y="268" width="210" height="6" rx="3" fill="url(#og-line)"/>
+  <text x="400" y="330" fill="#CBD5E1" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="31" font-weight="400">Better reverse-engineering inference</text>
+  <text x="400" y="370" fill="#CBD5E1" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="31" font-weight="400">for any software and any AI agent.</text>
+
+  <text x="400" y="445" fill="#38BDF8" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="21">pedrobrantes.github.io/reatlas/api/v1/index.json</text>
+  <text x="400" y="492" fill="#94A3B8" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18">187 repos  |  12 targets  |  6 playbooks  |  OpenAPI 3.1  |  MCP</text>
+</svg>

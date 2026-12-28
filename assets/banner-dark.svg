@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="REAtlas banner dark">
+  <defs>
+    <pattern id="grid-d" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="spot-d" cx="22%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="340" rx="20" fill="#0B1220"/>
+  <rect width="1280" height="340" rx="20" fill="url(#grid-d)" opacity="0.65"/>
+  <rect width="1280" height="340" rx="20" fill="url(#spot-d)"/>
+  <rect x="2" y="2" width="1276" height="336" rx="18" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Emblem -->
+  <g transform="translate(88, 60)">
+    <circle cx="110" cy="110" r="96" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="5 6"/>
+    <polygon points="110,20 174,46 200,110 174,174 110,200 46,174 20,110 46,46" fill="#0F172A" stroke="#38BDF8" stroke-width="3.5"/>
+    <ellipse cx="110" cy="110" rx="60" ry="26" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2" transform="rotate(-32 110 110)"/>
+    <ellipse cx="110" cy="110" rx="60" ry="26" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="2" transform="rotate(32 110 110)"/>
+    <polygon points="110,50 138,110 110,170 82,110" fill="#0B1220" stroke="#E2E8F0" stroke-width="2.5"/>
+    <polygon points="110,50 124,110 110,110" fill="#38BDF8"/>
+    <polygon points="110,170 96,110 110,110" fill="#64748B"/>
+    <circle cx="110" cy="20" r="5" fill="#38BDF8"/>
+    <circle cx="200" cy="110" r="5" fill="#38BDF8"/>
+    <circle cx="110" cy="200" r="5" fill="#38BDF8"/>
+    <circle cx="20" cy="110" r="5" fill="#38BDF8"/>
+    <circle cx="110" cy="110" r="8" fill="#F59E0B"/>
+    <circle cx="110" cy="110" r="3" fill="#0B1220"/>
+  </g>
+
+  <!-- Title & copy -->
+  <text x="346" y="138" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="78" font-weight="800" letter-spacing="-2">REAtlas</text>
+  <rect x="348" y="156" width="160" height="4" rx="2" fill="url(#accent-d)"/>
+  <text x="348" y="202" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="25" font-weight="500">Reverse-Engineering Atlas, Cloud JSON API &amp; MCP Server for AI Agents</text>
+  <text x="348" y="242" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16">187 verified repos  |  12 targets  |  6 playbooks  |  GitHub Pages + Actions  |  MIT / CC-BY-4.0</text>
+
+  <!-- Pills -->
+  <g transform="translate(348, 266)">
+    <rect x="0" y="0" width="164" height="30" rx="15" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="82" y="20" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">static api v1</text>
+    <rect x="178" y="0" width="134" height="30" rx="15" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="245" y="20" text-anchor="middle" fill="#FBBF24" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">zero-dep mcp</text>
+    <rect x="326" y="0" width="134" height="30" rx="15" fill="#0F172A" stroke="#475569" stroke-width="1.2"/>
+    <text x="393" y="20" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">llms.txt ready</text>
+    <rect x="474" y="0" width="164" height="30" rx="15" fill="#0F172A" stroke="#475569" stroke-width="1.2"/>
+    <text x="556" y="20" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">self-maintaining</text>
+  </g>
+</svg>
