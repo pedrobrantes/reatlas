@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="REAtlas logo dark">
+  <defs>
+    <linearGradient id="re-ring-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <radialGradient id="re-glow-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="44" fill="#0B1220"/>
+  <rect x="8" y="8" width="224" height="224" rx="38" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="120" cy="120" r="88" fill="url(#re-glow-d)"/>
+  <!-- subtle crosshair grid -->
+  <path d="M120 26 V214 M26 120 H214" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <!-- outer octagonal reticle -->
+  <polygon points="120,38 178,62 202,120 178,178 120,202 62,178 38,120 62,62" fill="none" stroke="url(#re-ring-d)" stroke-width="3.5"/>
+  <!-- meridian ellipse atlas rings -->
+  <ellipse cx="120" cy="120" rx="54" ry="24" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.8" transform="rotate(-32 120 120)"/>
+  <ellipse cx="120" cy="120" rx="54" ry="24" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.8" transform="rotate(32 120 120)"/>
+  <!-- inner compass diamond -->
+  <polygon points="120,66 146,120 120,174 94,120" fill="#0F172A" stroke="#E2E8F0" stroke-width="2.5"/>
+  <polygon points="120,66 132,120 120,120" fill="#38BDF8"/>
+  <polygon points="120,174 108,120 120,120" fill="#64748B"/>
+  <!-- node vertices -->
+  <circle cx="120" cy="38" r="5" fill="#38BDF8"/>
+  <circle cx="202" cy="120" r="5" fill="#38BDF8"/>
+  <circle cx="120" cy="202" r="5" fill="#38BDF8"/>
+  <circle cx="38" cy="120" r="5" fill="#38BDF8"/>
+  <circle cx="120" cy="120" r="7.5" fill="#F59E0B"/>
+  <circle cx="120" cy="120" r="3" fill="#0B1220"/>
+</svg>
