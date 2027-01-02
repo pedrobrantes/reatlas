@@ -1,27 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="REAtlas banner light">
-  <rect width="1280" height="340" rx="20" fill="#FFFFFF"/>
-  <rect x="2" y="2" width="1276" height="336" rx="18" fill="none" stroke="#000000" stroke-width="2"/>
-
-  <!-- Emblem: Unwrap Layers -->
-  <g transform="translate(80, 44) scale(2.1)" fill="none" stroke-linecap="square" stroke-linejoin="miter">
-    <path d="M24 38 V24 H38 M82 24 H96 V38 M96 82 V96 H82 M38 96 H24 V82" stroke="#000000" stroke-width="3.2"/>
-    <circle cx="60" cy="60" r="28" stroke="#0075FF" stroke-width="3.2"/>
-    <circle cx="60" cy="66" r="20" stroke="#FFB800" stroke-width="2.9"/>
-    <circle cx="60" cy="72" r="11" stroke="#04B700" stroke-width="2.8"/>
-    <circle cx="60" cy="72" r="3.4" fill="#FF1327" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="reatlas — repository cover (light)">
+  <title>reatlas — repository cover (light)</title>
+  <g transform="translate(86, 170) scale(0.76)">
+  <g fill="none" stroke="#000000" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 52 122 L 52 68 Q 52 52 68 52 L 122 52"/>
+    <path d="M 278 52 L 332 52 Q 348 52 348 68 L 348 122"/>
+    <path d="M 348 278 L 348 332 Q 348 348 332 348 L 278 348"/>
+    <path d="M 122 348 L 68 348 Q 52 348 52 332 L 52 278"/>
   </g>
-
-  <text x="366" y="74" fill="#525252" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15">&gt;/REAtlas_v1</text>
-
-  <text x="364" y="160" fill="#000000" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="88" font-weight="300" letter-spacing="-2">REAtlas</text>
-
-  <g transform="translate(366, 180)">
-    <rect x="0" y="0" width="90" height="4" fill="#0075FF"/>
-    <rect x="96" y="0" width="90" height="4" fill="#FFB800"/>
-    <rect x="192" y="0" width="90" height="4" fill="#04B700"/>
-    <rect x="288" y="0" width="44" height="4" fill="#FF1327"/>
+  <circle cx="200" cy="200" r="102" fill="none" stroke="#0075FF" stroke-width="20"/>
+  <circle cx="200" cy="222" r="70" fill="none" stroke="#FFB800" stroke-width="18"/>
+  <circle cx="200" cy="242" r="40" fill="none" stroke="#04B700" stroke-width="16"/>
+  <circle cx="200" cy="242" r="16" fill="#FF1327"/>
   </g>
-
-  <text x="366" y="226" fill="#171717" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" font-weight="300">Reverse-Engineering Atlas, Cloud JSON API &amp; MCP Server for AI Agents</text>
-  <text x="366" y="274" fill="#525252" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14">187 repos  |  12 targets  |  6 playbooks  |  Static JSON API v1  |  MIT / CC-BY-4.0</text>
+  <text x="452" y="280" font-family="'Roboto', 'Ubuntu Sans', 'DejaVu Sans', sans-serif" font-size="112" font-weight="700" letter-spacing="-3" fill="#000000">reatlas</text>
+  <rect x="550" y="294" width="236" height="10" rx="5" fill="#FF1327"/>
+  <text x="456" y="344" font-family="'Roboto', 'Ubuntu Sans', 'DejaVu Sans', sans-serif" font-size="30" font-weight="400" fill="#343A46">Reverse-engineering atlas · API v1 · MCP server</text>
+  <rect x="456" y="386" width="152" height="46" rx="23" fill="#FFB800"/>
+  <text x="532" y="416" text-anchor="middle" font-family="'Roboto Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#000000">187 repos</text>
+  <rect x="626" y="386" width="118" height="46" rx="23" fill="#0075FF"/>
+  <text x="685" y="416" text-anchor="middle" font-family="'Roboto Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#FFFFFF">API v1</text>
+  <rect x="762" y="386" width="102" height="46" rx="23" fill="#04B700"/>
+  <text x="813" y="416" text-anchor="middle" font-family="'Roboto Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#000000">MCP</text>
 </svg>

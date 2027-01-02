@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="REAtlas logo dark">
-  <rect width="240" height="240" rx="44" fill="#000000"/>
-  <rect x="4" y="4" width="232" height="232" rx="40" fill="none" stroke="#262626" stroke-width="2"/>
-  <g transform="scale(2)" fill="none" stroke-linecap="square" stroke-linejoin="miter">
-    <path d="M24 38 V24 H38 M82 24 H96 V38 M96 82 V96 H82 M38 96 H24 V82" stroke="#FFFFFF" stroke-width="3.2"/>
-    <circle cx="60" cy="60" r="28" stroke="#0075FF" stroke-width="3.2"/>
-    <circle cx="60" cy="66" r="20" stroke="#FFB800" stroke-width="2.9"/>
-    <circle cx="60" cy="72" r="11" stroke="#04B700" stroke-width="2.8"/>
-    <circle cx="60" cy="72" r="3.4" fill="#FF1327" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="reatlas icon (color)">
+  <title>reatlas icon (color)</title>
+  <g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 52 122 L 52 68 Q 52 52 68 52 L 122 52"/>
+    <path d="M 278 52 L 332 52 Q 348 52 348 68 L 348 122"/>
+    <path d="M 348 278 L 348 332 Q 348 348 332 348 L 278 348"/>
+    <path d="M 122 348 L 68 348 Q 52 348 52 332 L 52 278"/>
   </g>
+  <circle cx="200" cy="200" r="102" fill="none" stroke="#0075FF" stroke-width="20"/>
+  <circle cx="200" cy="222" r="70" fill="none" stroke="#FFB800" stroke-width="18"/>
+  <circle cx="200" cy="242" r="40" fill="none" stroke="#04B700" stroke-width="16"/>
+  <circle cx="200" cy="242" r="16" fill="#FF1327"/>
 </svg>

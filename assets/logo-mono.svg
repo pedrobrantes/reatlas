@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="reatlas icon (mono)">
+  <title>reatlas icon (mono)</title>
+  <g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 52 122 L 52 68 Q 52 52 68 52 L 122 52"/>
+    <path d="M 278 52 L 332 52 Q 348 52 348 68 L 348 122"/>
+    <path d="M 348 278 L 348 332 Q 348 348 332 348 L 278 348"/>
+    <path d="M 122 348 L 68 348 Q 52 348 52 332 L 52 278"/>
+  </g>
+  <circle cx="200" cy="200" r="102" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+  <circle cx="200" cy="222" r="70" fill="none" stroke="#FFFFFF" stroke-width="18"/>
+  <circle cx="200" cy="242" r="40" fill="none" stroke="#FFFFFF" stroke-width="16"/>
+  <circle cx="200" cy="242" r="16" fill="#FFFFFF"/>
+</svg>
